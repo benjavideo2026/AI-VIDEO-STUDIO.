@@ -17,6 +17,10 @@ AI Video Studio - Claude Code toolkit.
 
 En Windows usá `py` o `python`; en macOS/Linux, si `python` no existe, `python3`.
 
+**Importante:** cloná en una carpeta cuyo nombre no termine en punto. Con `AI-VIDEO-STUDIO.` Claude Code
+pide aprobación manual en cada lectura y los agentes pueden quedar bloqueados:
+`git clone https://github.com/benjavideo2026/AI-VIDEO-STUDIO. ai-video-studio`
+
 ## Estructura
 Claude Code lee skills, agentes y comandos desde la carpeta **oculta** `.claude/`
 (en macOS: Cmd+Shift+. en Finder).
