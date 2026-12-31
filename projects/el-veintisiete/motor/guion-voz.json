@@ -1,0 +1,185 @@
+{
+ "tempo": 1,
+ "escenas": [
+  {
+   "id": "e01a",
+   "quien": "N",
+   "inicio": 0,
+   "fin": 3,
+   "texto": "Este auto chocó el año que nací yo."
+  },
+  {
+   "id": "e01b",
+   "quien": "N",
+   "inicio": 3,
+   "fin": 6,
+   "texto": "Y adentro esconde algo que no es de un Fiat."
+  },
+  {
+   "id": "e02a",
+   "quien": "N",
+   "inicio": 6,
+   "fin": 9,
+   "texto": "Soy Nico. Diecinueve años, registro nuevo, cero pesos.",
+   "esperado": "Soy Nico, 19 años, registro nuevo, cero pesos"
+  },
+  {
+   "id": "e02b",
+   "quien": "N",
+   "inicio": 9,
+   "fin": 12,
+   "texto": "Y el bondi no me para."
+  },
+  {
+   "id": "e02c",
+   "quien": "N",
+   "inicio": 12,
+   "fin": 15,
+   "texto": "En mi barrio todos tienen auto. ¡Hasta el perro del kiosquero!"
+  },
+  {
+   "id": "e03a",
+   "quien": "N",
+   "inicio": 15,
+   "fin": 18,
+   "texto": "Ayer mi viejo me mandó al galpón a buscar una llave inglesa."
+  },
+  {
+   "id": "e03b",
+   "quien": "N",
+   "inicio": 18,
+   "fin": 21,
+   "texto": "Encontré otra cosa."
+  },
+  {
+   "id": "e04",
+   "quien": "N",
+   "inicio": 21,
+   "fin": 24,
+   "texto": "Un Fiat ciento cuarenta y siete.",
+   "esperado": "Un Fiat 147"
+  },
+  {
+   "id": "e05a",
+   "quien": "N",
+   "inicio": 24,
+   "fin": 27,
+   "texto": "Le falta un faro."
+  },
+  {
+   "id": "e05b",
+   "quien": "N",
+   "inicio": 27,
+   "fin": 30,
+   "texto": "El radiador. La batería."
+  },
+  {
+   "id": "e05c",
+   "quien": "N",
+   "inicio": 30,
+   "fin": 33,
+   "texto": "¿Y el motor?"
+  },
+  {
+   "id": "e06a",
+   "quien": "R",
+   "inicio": 33,
+   "fin": 36,
+   "texto": "Ahí no lo busques. Está atrás."
+  },
+  {
+   "id": "e07a",
+   "quien": "N",
+   "inicio": 36,
+   "fin": 39,
+   "texto": "Eso no es de un Fiat."
+  },
+  {
+   "id": "e07b",
+   "quien": "R",
+   "inicio": 39,
+   "fin": 42,
+   "texto": "Es un ve ocho. Se lo puse yo, para las picadas.",
+   "esperado": "Es un V8. Se lo puse yo para las picadas"
+  },
+  {
+   "id": "e07c",
+   "quien": "N",
+   "inicio": 42,
+   "fin": 45,
+   "texto": "¿Y anda?"
+  },
+  {
+   "id": "e07d",
+   "quien": "R",
+   "inicio": 45,
+   "fin": 48,
+   "texto": "Andaba. Hasta que choqué. El año que naciste vos."
+  },
+  {
+   "id": "e08a",
+   "quien": "N",
+   "inicio": 48,
+   "fin": 51,
+   "texto": "¿Y este veintisiete?",
+   "esperado": "¿Y este 27?"
+  },
+  {
+   "id": "e08b",
+   "quien": "R",
+   "inicio": 51,
+   "fin": 54,
+   "texto": "Eso dejalo como está."
+  },
+  {
+   "id": "e09a",
+   "quien": "R",
+   "inicio": 54,
+   "fin": 57,
+   "texto": "Si lo hacés andar, es tuyo."
+  },
+  {
+   "id": "e09b",
+   "quien": "N",
+   "inicio": 57,
+   "fin": 60,
+   "texto": "No sé nada de motores. Obvio que dije que sí."
+  },
+  {
+   "id": "e10a",
+   "quien": "N",
+   "inicio": 60,
+   "fin": 63,
+   "texto": "En la guantera había una foto."
+  },
+  {
+   "id": "e10b",
+   "quien": "N",
+   "inicio": 63,
+   "fin": 66,
+   "texto": "Mi viejo, el auto, y uno con la cara tachada."
+  },
+  {
+   "id": "e11a",
+   "quien": "N",
+   "inicio": 66,
+   "fin": 69,
+   "texto": "¿Qué hago?"
+  },
+  {
+   "id": "e11b",
+   "quien": "N",
+   "inicio": 69,
+   "fin": 72,
+   "texto": "¿Arreglo el ve ocho, o lo vendo y le pongo un motor común?",
+   "esperado": "¿Arreglo el V8 o lo vendo y le pongo un motor común?"
+  },
+  {
+   "id": "e11c",
+   "quien": "N",
+   "inicio": 72,
+   "fin": 75,
+   "texto": "Votá en los comentarios."
+  }
+ ]
+}

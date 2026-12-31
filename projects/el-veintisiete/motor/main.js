@@ -4,7 +4,7 @@ await Promise.all(['900 40px Barlow','700 40px Barlow','40px Marca'].map(f=>docu
 const cap=await(await fetch('capitulo1.json')).json(),voz=await(await fetch('voces.json')).json();
 const r=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});r.setSize(W,H,false);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFShadowMap;r.outputColorSpace=T.LinearSRGBColorSpace;
 const rt=new T.WebGLRenderTarget(W,H,{count:2,type:T.HalfFloatType,samples:4});rt.textures.forEach(t=>{t.minFilter=t.magFilter=T.LinearFilter});rt.textures[1].minFilter=rt.textures[1].magFilter=T.NearestFilter;
-const X=crear();
+const MF=q.has('foto');const X=crear(MF?null:await new T.TextureLoader().loadAsync('foto.jpg').then(t=>{t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t}));
 const fs=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:{c:{value:rt.textures[0]},g:{value:rt.textures[1]},r:{value:new T.Vector2(W,H)},e:{value:E},neg:{value:0},sem:{value:0}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',
 fragmentShader:`varying vec2 u;uniform sampler2D c,g;uniform vec2 r;uniform float e,neg,sem;
 float h(vec2 p){return fract(sin(dot(p,vec2(12.98,78.23)))*43758.5);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
@@ -37,9 +37,9 @@ function subs(T0){for(const v of LIN){if(T0<v.a||T0>v.b+.22)continue;const ps=v.
     let bl=[[]],ac=0;ps.forEach((p,i)=>{bl.at(-1).push({p,a:v.a+(v.b-v.a)*ac/tot});ac+=p.length+1.5;bl.at(-1).f=v.a+(v.b-v.a)*ac/tot;if(i<ps.length-1&&(/[.,?!]$/.test(p)||(bl.at(-1).length>=4&&ps.length-i-1>1)))bl.push([])});
     const b=bl.find((x,i)=>T0<x.f||i==bl.length-1);c.font='900 92px Barlow';c.letterSpacing='1px';c.textAlign='left';const w=b.map(o=>c.measureText(o.p.toUpperCase()).width),es=26;let fil=[[]],an=0;b.forEach((o,i)=>{if(an+w[i]>860&&fil.at(-1).length){fil.push([]);an=0}fil.at(-1).push(i);an+=w[i]+es});
     fil.forEach((f,j)=>{const t=f.reduce((s,i)=>s+w[i]+es,-es);let x=540-t/2;const y=1478+j*100-(fil.length-1)*0;f.forEach(i=>{const o=b[i],n=b[i+1]?b[i+1].a:b.f+9,on=T0>=o.a&&T0<n;c.lineJoin='round';c.strokeStyle=TINTA;c.lineWidth=20;c.strokeText(o.p.toUpperCase(),x,y);c.fillStyle=on?OCRE:(v.quien=='R'?'#cfe0d2':CREMA);c.fillText(o.p.toUpperCase(),x,y);x+=w[i]+es})});return}}
-function fin(k){if(k<=0)return;c.save();c.globalAlpha=k;c.textAlign='center';c.fillStyle=CREMA;c.font='150px Marca';c.save();c.translate(540,880);c.rotate(-.03);c.fillText('El 27',0,0);c.restore();c.fillStyle=OCRE;c.font='900 74px Barlow';c.fillText('EL CAPÍTULO 2 LO DECIDÍS VOS',540,1010);c.fillStyle=CREMA;c.font='700 50px Barlow';c.fillText('A · ABRIR EL MOTOR     B · BUSCAR REPUESTOS',540,1090);c.restore()}
+function fin(k){if(k<=0)return;c.save();c.globalAlpha=k;c.textAlign='center';c.fillStyle=CREMA;c.font='150px Marca';c.save();c.translate(540,880);c.rotate(-.03);c.fillText('El 27',0,0);c.restore();c.fillStyle=OCRE;c.font='900 74px Barlow';c.fillText('EL CAPÍTULO 2 LO DECIDÍS VOS',540,1010);c.fillStyle=CREMA;c.font='700 50px Barlow';c.fillText('A · ARREGLAR EL V8     B · VENDER EL V8',540,1090);c.restore()}
 // ---- linea de tiempo ----
-const LIN=[],PL=[];let t0=0;for(const[id,d,vo]of cap.planos){PL.push({id,d,a:t0});for(const[k,o]of vo)LIN.push({...voz[k],k,a:t0+o,b:t0+o+voz[k].dur});t0+=d}
+if(MF)cap.planos=[['FOTO',1,[]]];const LIN=[],PL=[];let t0=0;for(const[id,d,vo]of cap.planos){PL.push({id,d,a:t0});for(const[k,o]of vo)LIN.push({...voz[k],k,a:t0+o,b:t0+o+voz[k].dur});t0+=d}
 window.TOTAL=Math.round(t0*cap.fps);window.PLANOS=PL;
 const boca=(T0,w)=>{const v=LIN.find(v=>v.quien==w&&T0>=v.a&&T0<v.b);if(!v)return 0;const i=(T0-v.a)*24,e=v.env;return clamp(mix(e[Math.floor(i)]||0,e[Math.ceil(i)]||0,i%1))};
 window.cuadro=(f,cal=.94)=>{const T0=(f+.01)/cap.fps,P=PL.findLast(p=>p.a<=T0+1e-6),t=T0-P.a;
@@ -48,6 +48,6 @@ window.cuadro=(f,cal=.94)=>{const T0=(f+.01)/cap.fps,P=PL.findLast(p=>p.a<=T0+1e
   fs.material.uniforms.neg.value=s.negro;fs.material.uniforms.sem.value=Math.floor(T0*8)*3.7;r.autoClear=true;r.render(sp,co);
   if(s.negro<.98&&(s.fx.polvo||s.fx.rayos)){r.autoClear=false;r.clearDepth();const C=X.cam,dir=V();C.getWorldDirection(dir);const o=C.position;for(let i=0;i<NP;i++){const z=.7+3.2*rnd(i),a=.42*z;const v=V((rnd(i+50)-.5)*2*a+.05*Math.sin(T0*.5+i),(((rnd(i+90)+T0*.012*(1+rnd(i)))%1)-.5)*3*a,-z).applyMatrix4(C.matrixWorld);pp.set([v.x,v.y,v.z],i*3)}pg.attributes.position.needsUpdate=true;pm.opacity=clamp(.5*s.fx.polvo)*(1-s.negro);pts.visible=s.fx.polvo>0;rm.uniforms.a.value=s.fx.rayos*(1-s.negro);rs.visible=s.fx.rayos>0;r.render(fx,C);r.autoClear=true}
   c.setTransform(1,0,0,1,0,0);c.drawImage(r.domElement,0,0);c.setTransform(E,0,0,E,0,0);c.letterSpacing='0px';
-  hud(s.hud);if(s.cartas){carta(56,s.cartas[0],'A','ABRIR','EL MOTOR',OXI,s.cartas[2]*Math.sin(T0*9));carta(562,s.cartas[1],'B','BUSCAR','REPUESTOS','#2F6A4A',-s.cartas[2]*Math.sin(T0*9))}
+  hud(s.hud);if(s.cartas){carta(56,s.cartas[0],'A','ARREGLAR','EL V8',OXI,s.cartas[2]*Math.sin(T0*9));carta(562,s.cartas[1],'B','VENDER','EL V8','#2F6A4A',-s.cartas[2]*Math.sin(T0*9))}
   fin(s.fin);subs(T0);return cv.toDataURL('image/jpeg',cal)};
 window.LISTO=1;

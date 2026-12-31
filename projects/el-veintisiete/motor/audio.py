@@ -37,29 +37,46 @@ def crujido(d=1.0):
 def paso():return filt(ru(.16)*env(.16,.002,.03),[120,900],"band")*1.4+golpe(85,.16)*.35
 # ---- ambiente ----
 amb=filt(ru(DUR+1),220,"low")*.5;pon("amb",amb,0,.10)
-calle=filt(ru(7),[200,1400],"band")*np.clip(np.minimum(T(7)*4,(7-T(7))*4),0,1);pon("amb",calle,A["E02-P01"],.16)
+dc=A["E03-P01"]-A["E02-P01"];calle=filt(ru(dc),[200,1400],"band")*np.clip(np.minimum(T(dc)*4,(dc-T(dc))*4),0,1);pon("amb",calle,A["E02-P01"],.16)
 for tt in np.arange(A["E02-P01"]+.4,A["E03-P01"]-.4,.83):
     f0=rng.uniform(3000,4200);pi=np.sin(2*np.pi*np.cumsum(f0+700*np.sin(T(.12)*90))/FS)*np.sin(np.pi*T(.12)/.12);pon("amb",pi,tt+rng.random()*.3,.035,rng.uniform(-.8,.8))
-nb=A["E10-P01"];gr=np.sin(2*np.pi*4350*T(4.05))*(np.sin(2*np.pi*31*T(4.05))>0)*(np.sin(2*np.pi*1.7*T(4.05))>-.1);pon("amb",gr,nb,.014,.5)
+nb=A["E12-P01"];gr=np.sin(2*np.pi*4350*T(4.4))*(np.sin(2*np.pi*31*T(4.4))>0)*(np.sin(2*np.pi*1.7*T(4.4))>-.1);pon("amb",gr,nb,.014,.5)
 # ---- efectos en su lugar ----
 P=lambda s,k,o,g=1,pan=0:pon("fx",k,A[s]+o,g,pan)
 P("E01-P01",crujido(1.3),.1,.10,-.3);P("E01-P01",golpe(48,1.2),.0,.55);P("E01-P02",tela(1.8),.4,.22)
-m=T(4.6);mt=sum(np.sin(2*np.pi*np.cumsum(38*h*(1+.7*np.minimum(1,m/3.2)))/FS+h)/h**.8 for h in range(1,9))*(1+.3*np.sin(2*np.pi*19*m));mt=(filt(mt,900,"low")*.30+filt(ru(4.6),[300,1500],"band")*.35)*np.exp(-((m-.5)/1.9)**2);P("E02-P01",mt,.0,.55,.45);P("E02-P01",soplo(.7,2500,6000),0,.25,.4)
-for i in range(12):
-    if i*.273<3.9:P("E02-P01",paso(),.12+i*.273,.30,-.2)
+m=T(4.6);mt=sum(np.sin(2*np.pi*np.cumsum(38*h*(1+.7*np.minimum(1,m/3.2)))/FS+h)/h**.8 for h in range(1,9))*(1+.3*np.sin(2*np.pi*19*m));mt=(filt(mt,900,"low")*.30+filt(ru(4.6),[300,1500],"band")*.35)*np.exp(-((m-.5)/1.9)**2);P("E02-P01",mt,.8,.60,.35);P("E02-P01",soplo(.7,2500,6000),0,.25,-.3)
+for i in range(24):
+    if i*.273<6.4:P("E02-P01",paso(),.12+i*.273,.30,-.1)
+for i in range(6):P("E02-P04",paso(),.15+i*.58,.34)
+def ladrido(f=420):
+    d=.17;x=np.sign(np.sin(2*np.pi*np.cumsum(f*(1+.5*np.exp(-T(d)*30)-1.3*T(d)))/FS))*.6+ru(d)*.35;return filt(x,[350,2300],"band")*np.sin(np.pi*T(d)/d)**.7
+def bocina(d=.28):return filt(sum(np.sign(np.sin(2*np.pi*f*T(d))) for f in(415,523)),[300,2500],"band")*env(d,.01,9)*np.minimum(1,(d-T(d))/.03)*.25
+P("E02-P05",ladrido(),1.25,.8,.1);P("E02-P05",ladrido(395),1.55,.9,.1)
+P("E02-P02",bocina(),1.7,.35,-.6);P("E02-P02",bocina(.16),2.1,.3,-.6);P("E02-P04",filt(ru(.9)*(.5+.5*np.sign(np.sin(2*np.pi*13*T(.9)))),[600,3000],"band")*env(.9,.05,.4),.5,.30,.3)
+def v8(d,rpm=820,g=1.0):
+    # cigueñal cruzado: golpes parejos en total, desparejos por banco
+    rp=np.broadcast_to(np.asarray(rpm,float),(int(d*FS),));fase=np.cumsum(rp/60/FS*4);am=np.array([1,.55,.9,.35,.75,1,.45,.7]);k=np.floor(fase).astype(int);u=fase-k
+    x=am[k%8]*np.exp(-u*5.5)*np.sin(2*np.pi*u*1.0)+.5*am[(k+3)%8]*np.exp(-u*9)*np.sin(2*np.pi*u*2.0)+ru(d)[:len(u)]*np.exp(-u*8)*.10*am[k%8]
+    return np.tanh((filt(x,[38,900],"band")*1.6+filt(x,120,"low")*1.2)*1.5)*g
 for i in range(6):P("E03-P01",filt(ru(.2)*env(.2,.003,.04),[250,2200],"band"),.25+i*.52+rng.random()*.15,.42,.3)
 P("E03-P02",soplo(1.1,250,700),.25,.35);P("E03-P02",crujido(.5),1.0,.10);P("E03-P03",golpe(80,.4),.12,.5);P("E03-P03",tela(1.6),.1,1.0)
 P("E04-P01",golpe(42,2.2),.05,1.0);P("E04-P01",metal(98,2.6,.5),.05,.28)
-P("E05-P01",metal(330),0,.42,-.2);P("E05-P02",metal(262,.8),0,.26,.4);P("E05-P02",metal(392,.6),1.05,.12,.5);P("E05-P03",metal(196,1.8),0,.5)
+P("E05-P01",metal(330),0,.42,-.2);P("E05-P02",metal(262,.8),0,.26,.4);P("E05-P02",metal(392,.6),1.05,.12,.5);P("E05-P03",crujido(.7),.0,.10)
+mi=np.sin(2*np.pi*np.cumsum(520+330*np.sin(np.pi*T(.55)/.55))/FS)+.5*np.sin(4*np.pi*np.cumsum(520+330*np.sin(np.pi*T(.55)/.55))/FS);P("E05-P03",filt(mi,[500,3500],"band")*np.sin(np.pi*T(.55)/.55)**.8,1.75,.30,-.4)
 P("E06-P01",golpe(55,.8),.0,.55);P("E06-P01",filt(ru(.5)*np.sin(np.pi*T(.5)/.5)*(np.sin(2*np.pi*27*T(.5))>0),[700,2600],"band"),.1,.14)
-for i in range(3):P("E07-P01",soplo(.72,900,2600),.35+i*.78,.40,(-1)**i*.35)
-P("E07-P01",golpe(46,1.4),2.0,.55);P("E07-P03",golpe(70,.5),.40,1.0);P("E07-P03",filt(ru(.12)*env(.12,.001,.02),[500,3500],"band"),.40,.8)
-for i in range(4):P("E08-P01",paso(),.2+i*.60,.42)
-P("E08-P01",llaves(.4,4),.5,.18);P("E08-P01",soplo(.7,600,2600),2.6,.45,.2);P("E08-P01",llaves(.7,8),2.68,.4,.2)
-P("E08-P02",llaves(.6,10),.44,.7);P("E08-P02",golpe(95,.3),.46,.7)
-P("E09-P02",metal(440,.8),.50,.25,-.4);P("E09-P02",golpe(90,.4),.50,.7);P("E09-P02",metal(554,.8),1.40,.25,.4);P("E09-P02",golpe(90,.4),1.40,.7)
-P("E10-P01",filt(ru(.25)*env(.25,.01,.05),[90,700],"band"),1.05,.8);P("E10-P01",crujido(.6),1.2,.05)
-sw=filt(ru(.05)*env(.05,.0005,.006),1500,"high");P("E10-P02",sw,1.41,1.3);P("E10-P02",sw,1.45,1.6);P("E10-P02",golpe(40,1.8),1.95,.8);P("E10-P02",metal(98,2.2,.5),1.95,.22)
+P("E07-P01",crujido(.8),.1,.12);P("E07-P01",golpe(90,.3),.75,.4);P("E07-P01",tela(1.4),1.5,1.0)
+P("E07-P02",golpe(40,2.4),.0,1.1);P("E07-P02",metal(82,2.8,.6),.0,.35)
+fa=v8(3.4,820+500*np.exp(-((T(3.4)-1.2)/.5)**2))*np.sin(np.pi*T(3.4)/3.4)**1.2;P("E07-P03",filt(fa,500,"low"),.6,.55)   # recuerdo del motor, lejano
+P("E07-P05",golpe(55,.8),1.4,.5);P("E10-P01",filt(ru(.25)*env(.25,.01,.06),[1200,6000],"band"),.2,.30);P("E10-P02",golpe(44,1.8),2.6,.7)
+for i in range(3):P("E08-P01",soplo(.72,900,2600),.35+i*.78,.40,(-1)**i*.35)
+P("E08-P01",golpe(46,1.4),2.0,.55);P("E08-P03",golpe(70,.5),.40,1.0);P("E08-P03",filt(ru(.12)*env(.12,.001,.02),[500,3500],"band"),.40,.8)
+for i in range(4):P("E09-P01",paso(),.2+i*.60,.42)
+P("E09-P01",llaves(.4,4),.5,.18);P("E09-P01",soplo(.7,600,2600),2.6,.45,.2);P("E09-P01",llaves(.7,8),2.68,.4,.2)
+P("E09-P02",llaves(.6,10),.44,.7);P("E09-P02",golpe(95,.3),.46,.7)
+P("E11-P02",metal(440,.8),.50,.25,-.4);P("E11-P02",golpe(90,.4),.50,.7);P("E11-P02",metal(554,.8),1.75,.25,.4);P("E11-P02",golpe(90,.4),1.75,.7)
+P("E12-P01",filt(ru(.25)*env(.25,.01,.05),[90,700],"band"),1.05,.8);P("E12-P01",crujido(.6),1.2,.05)
+fi=v8(3.4,np.interp(T(3.4),[0,1.2,2.2,3.4],[780,860,1900,4200]))*np.linspace(0,1,int(3.4*FS))**1.6;P("E12-P01",filt(fi,1400,"low"),1.04,1.05)   # sube y lo corta el interruptor
+sw=filt(ru(.05)*env(.05,.0005,.006),1500,"high");P("E12-P02",sw,1.41,1.3);P("E12-P02",sw,1.45,1.6);P("E12-P02",golpe(40,1.8),1.95,.8);P("E12-P02",metal(98,2.2,.5),1.95,.22)
 # ---- musica: guitarra criolla sintetizada, 3-3-2, La menor ----
 nota=lambda n:440*2**((n-69)/12)
 def cuerda(n,d=2.0,br=.5):
@@ -85,24 +102,30 @@ def pad(t0,t1,ns,g):
     for n in ns:pon("mus",filt(sum(np.sin(2*np.pi*nota(n)*(1+x)*T(d))+.4*np.sin(4*np.pi*nota(n)*(1+x)*T(d)) for x in(-.002,.0023)),1200,"low")*e,t0,g*.026)
 pad(0,A["E02-P01"]+.2,[33,45,52,60],1.0)
 for i,(n,o) in enumerate([(57,.3),(60,1.5),(64,2.7),(63,4.2),(59,5.2)]):pon("mus",cuerda(n,2.6),o,.26,.2*(-1)**i)
-mus(A["E02-P01"],A["E03-P02"]+.2,["Am","G","F","E"],.186,.20,1,1)          # humor
+mus(A["E02-P01"],A["E03-P02"]+.2,["Am","G","F","E","Am","C","G","E"],.186,.20,1,1)          # humor
 pad(A["E03-P02"],A["E03-P03"]+1.4,[40,52,53],1.1)
 mus(A["E04-P01"]+1.45,A["E06-P01"]-.1,["Am","F","Dm","E"],.215,.24,1,0)       # revelacion
 pad(A["E04-P01"]+1.2,A["E06-P01"],[45,52,57],.8)
-pad(A["E06-P01"],A["E07-P01"]+.3,[38,45,53],1.0)
-for n,o in[(62,.1),(65,2.6),(57,4.9),(56,6.6)]:pon("mus",cuerda(n,3.0),A["E06-P01"]+o,.24,.2)
-pad(A["E07-P01"],A["E07-P03"]+.38,[40,47,52,56],1.1)                          # corta en seco con la mano
-for n,o in[(57,.3),(60,3.0),(45,4.6)]:pon("mus",cuerda(n,3.2),A["E08-P01"]+o,.2,-.2)
-mus(A["E08-P03"]+.2,A["E09-P02"]+5.5,["C","G","Am","F"],.186,.21,1,1)         # vuelve la energia
-for n,o in[(57,.2),(60,1.2),(64,2.2),(68,3.2)]:pon("mus",cuerda(n,3.4),A["E10-P01"]+o,.26,.15*(-1)**n)
-for n in(33,45,52,57,60):pon("mus",cuerda(n,2.2),A["E10-P02"]+1.95+.012*(n-33)/5,.24)
+pad(A["E06-P01"],A["E07-P01"]+1.6,[38,45,53],1.0)
+mus(A["E07-P02"]+.25,A["E07-P04"]+.3,["Am","Am","F","G"],.17,.27,1,1)          # el V8
+pad(A["E07-P04"],A["E08-P01"]+.3,[38,45,53],1.0)
+for n,o in[(62,.2),(57,1.6),(56,3.2)]:pon("mus",cuerda(n,3.0),A["E07-P05"]+o,.24,.2)
+for n,o in[(62,.1),(65,2.4),(57,4.0)]:pon("mus",cuerda(n,3.0),A["E06-P01"]+o,.24,.2)
+pad(A["E08-P01"],A["E08-P03"]+.38,[40,47,52,56],1.1)                          # corta en seco con la mano
+for n,o in[(57,.3),(60,3.0),(45,4.6)]:pon("mus",cuerda(n,3.2),A["E09-P01"]+o,.2,-.2)
+mus(A["E09-P03"]+.2,A["E10-P01"]-.1,["C","G"],.186,.21,1,1)
+pad(A["E10-P01"],A["E11-P01"]+.2,[45,52,57,59],1.1)
+for n,o in[(69,.2),(68,1.4),(64,2.7),(65,3.9),(63,5.4)]:pon("mus",cuerda(n,3.2),A["E10-P01"]+o,.22,.2*(-1)**n)
+mus(A["E11-P01"]+.1,A["E11-P02"]+6.5,["Am","F","C","G"],.186,.21,1,1)         # vuelve la energia
+for n,o in[(57,.2),(60,1.2),(64,2.2),(68,3.2)]:pon("mus",cuerda(n,3.4),A["E12-P01"]+o,.26,.15*(-1)**n)
+for n in(33,45,52,57,60):pon("mus",cuerda(n,2.2),A["E12-P02"]+1.95+.012*(n-33)/5,.24)
 # ---- voces ----
 quien={}
 for k,t0 in L:
-    x,fs=sf.read(f"{D}/{k}.wav");x=resample_poly(x,2,1) if fs==22050 else x
+    x,fs=sf.read(f"{D}/{k}.wav");x=resample_poly(x,FS//300,fs//300) if fs!=FS else x
     x=filt(x,80,"high");x=x+.35*filt(x,[2200,5200],"band");x=x/np.sqrt((x**2)[abs(x)>.02].mean())*.17
     r=ru(.22)*np.exp(-T(.22)*26)*.035;r[0]=0
-    if k!="e02a" and k!="e02b":x=np.concatenate([x,np.zeros(len(r))])+np.concatenate([fftconvolve(x,filt(r,3500,"low")),[0]])[:len(x)+len(r)]*.6
+    if not k.startswith("e02"):x=np.concatenate([x,np.zeros(len(r))])+np.concatenate([fftconvolve(x,filt(r,3500,"low")),[0]])[:len(x)+len(r)]*.6
     pon("voz",np.tanh(x*1.3)/1.3,t0,1)
 # ---- mezcla ----
 v=np.abs(bus["voz"]).max(1);w=int(.18*FS);e=np.sqrt(np.convolve(v**2,np.ones(w)/w,"same"));duck=1-.55*np.clip(e/.09,0,1)
