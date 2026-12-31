@@ -1,10 +1,12 @@
 {
   "nombre": "El Veintisiete",
-  "etapa": "04-storyboard",
+  "etapa": "06-generacion",
   "completadas": [
     "00-brief",
     "01-investigacion",
     "02-historia",
-    "03-guion"
+    "03-guion",
+    "04-storyboard",
+    "05-prompts"
   ]
 }
