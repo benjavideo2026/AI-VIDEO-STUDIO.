@@ -5,6 +5,7 @@ model: sonnet
 tools: Read, Write, Edit, Glob, Grep, Bash
 skills:
   - voiceover-narration
+  - voz-argentina
   - sound-design
   - music-direction
   - editing-timeline

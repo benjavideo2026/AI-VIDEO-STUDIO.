@@ -12,7 +12,7 @@
 
 Renombrar, validar, SRT y manifiestos se hacen con scripts, sin agente. No abras un agente para una respuesta corta.
 
-## Las 28 skills
+## Las 29 skills
 
 01. `creative-brief`: Convierte una idea en un brief audiovisual. Usar al empezar cualquier video o cuando la idea es vaga.
 02. `story-development`: Crea historias, personajes, conflictos, misterios, giros y capítulos. Usar antes de escribir el guion de cualquier pieza narrativa.
@@ -42,3 +42,4 @@ Renombrar, validar, SRT y manifiestos se hacen con scripts, sin agente. No abras
 26. `computer-use-eyes-hands`: Observa la pantalla y opera aplicaciones reales con permisos. Usar solo si la herramienta está disponible.
 27. `platform-delivery`: Configura resolución, aspecto y formato y verifica requisitos vigentes.
 28. `troubleshooting`: Diagnostica errores de herramientas, scripts y generaciones.
+29. `voz-argentina`: Locutor argentino gratis y local para ponerle voz a un video según sus subtítulos.

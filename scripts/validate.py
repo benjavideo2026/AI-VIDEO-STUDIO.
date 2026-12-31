@@ -8,7 +8,7 @@ def validate():
     skills = sorted((ROOT / ".claude/skills").glob("*/SKILL.md"))
     agents = sorted((ROOT / ".claude/agents").glob("*.md"))
     names = {p.parent.name for p in skills}
-    if len(skills) != 28: e.append(f"{len(skills)} skills (se esperaban 28)")
+    if len(skills) != 29: e.append(f"{len(skills)} skills (se esperaban 29)")
     if len(agents) != 7: e.append(f"{len(agents)} agentes (se esperaban 7)")
     for p in skills:
         t = p.read_text(encoding="utf-8")
@@ -27,10 +27,10 @@ def validate():
         if not t.strip(): e.append(f"Vacío: {p}")
         if re.search(r"\b(TODO|TBD|FIXME|Lorem ipsum)\b", t): e.append(f"Incompleto: {p}")
         for ref in re.findall(r"(?:docs|scripts|references)/[\w\-/]+\.(?:md|py)", t):
-            if not (ROOT / ref).exists(): e.append(f"Referencia rota en {p.name}: {ref}")
+            if not (ROOT / ref).exists() and not (p.parent / ref).exists(): e.append(f"Referencia rota en {p.name}: {ref}")
     return e
 
 if __name__ == "__main__":
     e = validate()
-    print("\n".join(e) if e else "OK: 28 skills, 7 agentes, referencias válidas")
+    print("\n".join(e) if e else "OK: 29 skills, 7 agentes, referencias válidas")
     sys.exit(bool(e))

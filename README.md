@@ -1,7 +1,7 @@
 # AI-VIDEO-STUDIO.
 AI Video Studio - Claude Code toolkit.
 
-28 skills, 6 agentes especializados + coordinador, 6 comandos, plantillas y scripts.
+29 skills, 6 agentes especializados + coordinador, 6 comandos, plantillas y scripts.
 
 ## Requisitos
 - Claude Code (con tu cuenta)
