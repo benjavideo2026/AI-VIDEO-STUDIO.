@@ -19,8 +19,8 @@ Nico (quiere el auto y entender a su viejo), Rubén (entrega el auto y esconde e
 | 1 | Que el padre le dé el auto | Lo encuentra y le insiste |
 | 2 | Saber qué está roto | Tutoriales y herramientas prestadas |
 | 3 | Radiador y faro | Trabaja en un desarmadero para pagarlos |
-| 4 | Arreglar el V8 (o reemplazarlo, según la votación) | Un mecánico lo ayuda a cambio de limpiar el taller |
+| 4 | Arreglar el V8 | Un mecánico lo ayuda a cambio de limpiar el taller |
 | 5 | Una pieza que no aparece | La tiene el amigo del padre |
 | 6 | Que arranque | Rubén y su amigo se reencuentran y le dan arranque juntos |
 
-La votación del capítulo 1 decide si Nico arregla el V8 o lo vende para poner un motor común. Idea para el 2: aparece un rival que reconoce el auto y ofrece plata por el motor. Regla de Rubén: en la calle no se corre. Marcadores fijos: plata gastada y estado del auto.
+La votación del capítulo 1 la eligió el usuario: A «Prenderlo a escondidas» o B «Pedirle ayuda a Rubén». Idea para el 2: aparece un rival que reconoce el auto y ofrece plata por el motor. Regla de Rubén: en la calle no se corre. Marcadores fijos: plata gastada y estado del auto.

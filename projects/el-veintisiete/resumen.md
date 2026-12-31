@@ -6,4 +6,4 @@ Etapa: 11-entrega. Capítulo 1 versión 2 enviado al usuario; espera su opinión
 - Versión 2: barrio con árboles y negocios, V8, foto con el amigo tachado, voz elegida por el usuario.
 - Se hace con `motor/` (0 créditos). Ver `motor/README.md`. Los mp4 no están en git.
 - Abierto: escuchar la mezcla; «Es un V8» se entiende poco.
-- Sigue: capítulo 2 según la votación (A arreglar el V8 / B venderlo). Idea: aparece un rival que quiere comprar el motor.
+- Sigue: capítulo 2 según la votación (A prenderlo a escondidas / B pedirle ayuda a Rubén). Idea: aparece un rival que quiere comprar el motor.

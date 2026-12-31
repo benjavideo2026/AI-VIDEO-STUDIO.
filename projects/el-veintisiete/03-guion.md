@@ -14,7 +14,7 @@ Responsable: scriptwriter. Skill: scriptwriting. Cambios pedidos por el usuario:
 | E08 El 27 | Limpia la puerta y aparece el número. Rubén le frena la mano | NICO: ¿Y este veintisiete? / RUBÉN: Eso dejalo como está. |
 | E09 La llave | Se la tira sin mirar | RUBÉN: Si lo hacés andar, es tuyo. / NICO: No sé nada de motores. Obvio que dije que sí. |
 | E10 La foto | Atrás dice «la última». Adelante, Rubén joven, el 27 y un amigo con la cara tachada | NICO: En la guantera había una foto. Mi viejo, el auto, y uno con la cara tachada. |
-| E11 Votación | Nico delante del V8, tarjetas A y B | NICO: ¿Qué hago? ¿Arreglo el V8, o lo vendo y le pongo un motor común? Votá en los comentarios. |
+| E11 Votación | Nico delante del V8, tarjetas A y B | NICO: ¿Qué hago? ¿Lo prendo a escondidas, o le pido ayuda a Rubén, mi viejo? Votá en los comentarios. |
 | E12 Cierre | Noche. Rubén apoya la mano en el choque, el V8 suena en su memoria y lo corta el interruptor | (sin voz) |
 
 ## Notas

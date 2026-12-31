@@ -171,8 +171,7 @@
    "quien": "N",
    "inicio": 69,
    "fin": 72,
-   "texto": "¿Arreglo el ve ocho, o lo vendo y le pongo un motor común?",
-   "esperado": "¿Arreglo el V8 o lo vendo y le pongo un motor común?"
+   "texto": "¿Lo prendo a escondidas, o le pido ayuda a Rubén, mi viejo?"
   },
   {
    "id": "e11c",
