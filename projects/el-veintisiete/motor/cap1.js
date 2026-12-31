@@ -80,7 +80,7 @@ export function crear(foto){
   'E06-P02'(t,d,b){luz(1);ver(G,A,N.root);const k=ss(0,.45,t);pon(N,2.35,-1.45,mix(PI*1.02,PI*.76,k));
     N.pose({cab:[.12*(1-k),-.25*(1-k)-.10*k,.03],mira:[-.35*k,0],ojo:1+.12*k,ceja:[.8*k,.35],parp:pest(t,.9),boca:b.N,md:{p:[-.25,.82,.06]},mi:{p:[.24,.84,.08]}});
     camara([2.75,1.48,-3.05],[2.38,1.36,-1.45],41);st.hud=1;st.fx={rayos:0,polvo:.7}},
-  'E07-P01'(t,d){luz(1);lam.intensity=5;lam.position.set(-2.7,2.7,-1.6);ver(G,A,N.root);A.v8.visible=A.fraz.visible=true;const p=ss(.1,.8,t),k=ss(1.55,2.7,t);A.porton(p);A.fraz.poner(k*.92,t);pon(N,-2.42,-.10,PI/2);
+  'E07-P01'(t,d){luz(1);lam.intensity=5;lam.position.set(-2.7,2.7,-1.6);ver(G,A,N.root);A.v8.visible=A.fraz.visible=true;const p=ss(.1,.8,t),k=ss(1.55,2.7,t);A.porton(p);A.fraz.poner(k*.92,t);A.fraz.scale.y=mix(.52,1,ss(.15,.7,p));A.v8.visible=p>.7;pon(N,-2.42,-.10,PI/2);
     const h=ss(.9,1.3,t),mz=mix(.62,.34,k),my=mix(1.02,1.16,k)+.10*Math.sin(k*PI);N.pose({cad:[0,.88,-.05*k],inc:.16*h-.24*k,cab:[.22*h-.05*k,.05,0],mira:[0,-.5],ceja:[.5,.2],ojo:1+.2*k,sonrisa:-.2,md:h<.02?{p:[-.18,mix(1.1,1.85,p),.45],dir:[0,1,.3],puno:.3}:{p:[-.19,mix(1.85,my,h),mix(.45,mz,h)],dir:[0,.1,1],puno:.8,giro:PI},mi:{p:[.19,mix(.9,my,h),mix(.2,mz,h)],dir:[0,.1,1],puno:.8,giro:PI}});
     camara(M3([-3.35,1.72,-2.55],[-3.2,1.62,-2.35],t/d),[-1.72,1.08,-.05],46);st.hud=1;st.fx={rayos:0,polvo:1+k}},
   'E07-P02'(t,d){luz(1);lam.intensity=6;lam.position.set(-2.5,2.6,-1.3);ver(G,A);A.porton(1);A.v8.visible=true;const k=ss(0,1,t/d);camara(M3([-2.35,1.42,-.30],[-3.25,1.60,-.62],k),M3([-1.2,1.0,0],[-1.25,.95,0],k),44);st.hud=1;st.fx={rayos:0,polvo:1.4*(1-.5*k)}},
