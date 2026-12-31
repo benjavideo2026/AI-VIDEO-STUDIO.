@@ -1,6 +1,6 @@
 # 03-guion: capítulo 1, «Eso dejalo como está»
 
-Responsable: scriptwriter. Skill: scriptwriting. Estado: BORRADOR, espera aprobación.
+Responsable: scriptwriter. Skill: scriptwriting. Estado: APROBADO por el usuario.
 
 | Escena | Acción | Voz | Sonido | Duración |
 |---|---|---|---|---|

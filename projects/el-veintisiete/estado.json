@@ -1,9 +1,10 @@
 {
   "nombre": "El Veintisiete",
-  "etapa": "03-guion",
+  "etapa": "04-storyboard",
   "completadas": [
     "00-brief",
     "01-investigacion",
-    "02-historia"
+    "02-historia",
+    "03-guion"
   ]
 }
