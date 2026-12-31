@@ -26,6 +26,9 @@ Campos del guion:
 
 ## Reglas
 - Escribí siglas y números como se pronuncian: "ele ese tres", "dos jota zeta".
+- Palabras difíciles: escribí "sigüeñal" por "cigüeñal" y poné el original en `esperado`. El transcriptor tampoco la reconoce bien: una marca REGRABAR por esa palabra puede ser falsa.
+- En frases cortas el puntaje de voz puede bajar a 0.45 siendo la misma voz: compará también los Hz (entre 100 y 150).
+- Mantené la sesión activa al grabar: si el entorno se reinicia, repetí el comando y continúa.
 - La emoción sale de la puntuación: ¡remate!, ¿pregunta?, puntos suspensivos para el suspenso.
 - Usar siempre la referencia: sin ella el modelo cambia de locutor entre frases.
 - No reemplazar la referencia por la voz de una persona real sin su consentimiento.
