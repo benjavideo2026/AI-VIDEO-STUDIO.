@@ -1,9 +1,8 @@
 # 07-voz
 
-Responsable: editor. Skill: voiceover-narration.
+Responsable: editor. Skill: `voz-argentina` (rama `claude/lucid-archimedes-xxsw63`, todavía fuera de `main`).
 
-- **Modelo:** Piper `es_AR-daniela-high`, español argentino, una sola voz de mujer.
-- **Licencia del dataset:** CC BY-SA 4.0 (OpenSLR 61). Hay que dar crédito al publicar. Texto sugerido: «Voz: Piper es_AR daniela, datos OpenSLR 61, CC BY-SA 4.0».
-- **Nico:** formantes ×0,87, tono medio 130 Hz. **Rubén:** formantes ×0,79, 94 Hz, más lento.
-- **Selección:** hasta 7 tomas por frase; queda la que mejor reconoce un transcriptor automático.
-- **Limitación:** es voz sintética y en algunas palabras pronuncia flojo («radiador», «galpón», «inglesa»). Nadie la escuchó todavía: falta el oído del usuario.
+- **Voz:** la de referencia que el usuario eligió para el video anterior. Nico la usa tal cual; Rubén es la misma, un 20 % más grave y más pausada (`motor/voces.py`).
+- **Licencia:** modelo Llama 3.2; revisarla antes de un uso comercial. Ya no se usa Piper, así que no hace falta ese crédito.
+- **Flojas en la mezcla según el transcriptor:** «Es un V8. Se lo puse yo, para las picadas», «kiosquero», «registro», «galpón».
+- Falta que el usuario la escuche.

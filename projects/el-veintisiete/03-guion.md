@@ -4,7 +4,7 @@ Responsable: scriptwriter. Skill: scriptwriting. Cambios pedidos por el usuario:
 
 | Escena | Acción | Voz |
 |---|---|---|
-| E01 Gancho | La trompa rota asoma bajo la lona | NICO: Este auto chocó el año que nací yo. Y adentro esconde algo que no es de un Fiat. |
+| E01 Gancho | La trompa rota asoma bajo la lona | NICO: Este auto chocó el mismo año que nací. Y adentro esconde algo que no es de un Fiat. |
 | E02 Barrio | Avenida con jacarandás, negocios, autos y vecinos. Nico corre el 152 y lo pierde. Vuelve caminando; el perro del kiosquero lo mira desde un auto | NICO: Soy Nico. Diecinueve años, registro nuevo, cero pesos. Y el bondi no me para. En mi barrio todos tienen auto. ¡Hasta el perro del kiosquero! |
 | E03 Galpón | Tira de una caja y se le viene la lona encima | NICO: Ayer mi viejo me mandó al galpón a buscar una llave inglesa. Encontré otra cosa. |
 | E04 Revelación | El 147 destrozado. Aparecen los marcadores | NICO: Un Fiat ciento cuarenta y siete. |

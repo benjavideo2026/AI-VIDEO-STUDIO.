@@ -1,12 +1,11 @@
 # Motor del capítulo 1
-Animación 3D con tinta hecha con three.js y Chromium, sin servicios pagos ni imágenes ajenas.
+Animación 3D con tinta hecha con three.js y Chromium, sin servicios pagos.
 
 1. `npm install`
-2. Bajar el modelo de voz `es_AR-daniela-high` (.onnx y .onnx.json) de huggingface.co/rhasspy/piper-voices.
-3. `pip install piper-tts praat-parselmouth soundfile scipy faster-whisper`
-4. Voces: `python tomas.py <modelo.onnx> <dir whisper> <salida> 0 1`, juntar los .json en `voces.json` y correr `python boca.py <salida> voces.json`. Con más de 20 frases, repartir en partes (`0 4`, `1 4`...): cada parte corta a los 85 s.
-5. Audio: `python audio.py <salida> mezcla.wav`
-6. Cuadros: `node render.cjs <carpeta> 1080 todo 0/1` (se puede repartir: `0/4`, `1/4`...). Muestra rápida: `node render.cjs <carpeta> 540 muestra:.5`
-7. Unir cuadros y audio con ffmpeg.
+2. Voces: grabar `guion-voz.json` con la skill `voz-argentina` (`voz.py grabar` y `voz.py revisar`), luego `python voces.py <skill/scripts> guion-voz.json <tomas> <salida>` y `python boca.py <salida> voces.json`. `voces.py` alarga los planos si una frase no entra. Requiere praat-parselmouth y soundfile.
+3. Audio: `python audio.py <salida> mezcla.wav`
+4. Foto de la guantera (ya está en `foto.jpg`): `node render.cjs <carpeta> 1080 foto` y `python foto.py <carpeta>/00000.jpg .785 .295`
+5. Cuadros: `node render.cjs <carpeta> 1080 todo 0/1` (se reparte: `0/3`, `1/3`...). Muestra: `node render.cjs <carpeta> 540 E07-P02@.5`
+6. Unir cuadros y audio con ffmpeg.
 
-- `capitulo1.json`: tiempos de planos y voces. `cap1.js`: actuación y cámaras. `auto.js`, `lugares.js`, `lib.js`: auto, lugares y personajes, reutilizables en otros capítulos.
+`cap1.js`: actuación y cámaras. `ciudad.js`: barrio. `auto.js` y `v8.js`: auto y motor. `lugares.js`, `lib.js`: galpón y personajes.

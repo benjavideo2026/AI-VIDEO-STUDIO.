@@ -1,10 +1,10 @@
 # 06-generacion
 
-Responsable: prompt-engineer. El usuario pidió usar otra herramienta en lugar de Flashloop y hacer el capítulo 1.
+Responsable: prompt-engineer. Motor propio en three.js (`motor/`), 0 créditos.
 
-| ID | Herramienta | Archivo | Costo | Estado |
-|---|---|---|---|---|
-| 24 planos | Motor propio en three.js (`motor/`) | `renders/el-veintisiete-cap01.mp4` | 0 créditos | Hecho |
+| Versión | Planos | Archivo | Estado |
+|---|---|---|---|
+| 1 | 24, 70 s | `renders/el-veintisiete-cap01.mp4` | Entregada |
+| 2 | 33, 104,5 s | `renders/el-veintisiete-cap01-v2.mp4` | Entregada |
 
-- Los prompts de `05-prompts.md` no se usaron: sirven si se quiere pasar a un generador con IA.
-- Presupuesto de Flashloop consultado el 2026-12-31, por si se retoma: 45.150 créditos con Veo 3 a un intento por plano; 86.450 con dos.
+`05-prompts.md` es de la versión 1 y no se usó.
