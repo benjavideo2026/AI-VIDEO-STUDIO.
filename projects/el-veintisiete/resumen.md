@@ -1,9 +1,10 @@
 # El Veintisiete
 
-Etapa: 06-generacion (presupuesto escrito, NADA generado; espera aprobación del usuario)
+Etapa: 11-entrega. Capítulo 1 hecho y enviado al usuario; espera su opinión.
 
 - Versión propia, en argentino, inspirada en la estructura de `../el-cupra-dormido-referencia/`.
-- Aprobado: idea, auto (Fiat 147 Spazio blanco chocado), historia. Nombres provisorios.
-- NO generar imagen, video ni audio hasta que el usuario lo pida.
-- Guion aprobado. Estilo elegido: animación 3D con contornos (`assets/estilo.md`). Prompts escritos.
-- Bloqueo: Flashloop tiene 0 créditos. Sigue: decidir presupuesto y, con el OK explícito, generar las 4 hojas de referencia.
+- Fiat 147 Spazio blanco chocado. Nombres provisorios (Nico, Rubén).
+- El usuario pidió otra herramienta en vez de Flashloop: se hizo con `motor/` (three.js, 0 créditos). Ver `motor/README.md`.
+- El mp4 no está en git; se rehace con el motor.
+- Abierto: voz sintética con palabras flojas, mezcla sin escuchar.
+- Sigue: ajustes del usuario y capítulo 2 según la votación (A abrir el motor / B buscar repuestos).

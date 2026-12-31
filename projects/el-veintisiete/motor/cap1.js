@@ -79,14 +79,14 @@ export function crear(){
   'E08-P01'(t,d,b){luz(1);ver(G,A,R.root,llave);const w=ss(0,1.9,t);pon(R,mix(3.75,4.8,w),-.75,PI/2);const c=ss(2.1,2.5,t),l=ss(2.5,2.72,t);
     const md=t<2.1?{p:[-.33,.84,.05+.10*Math.sin(t*5.2)*(1-ss(1.6,2,t))],puno:.6}:{p:[mix(-.33,-.30,c),mix(.84,1.16,c)+.42*l,mix(.05,.26,c)-.36*l],dir:l>.4?[0,.8,-.6]:[0,.7,.7],puno:mix(.6,.05,l),giro:.3,codo:[-1,-.2,.3]};
     caminar(R,t<1.9?t*5.2:1.9*5.2,{cab:[0,0,0],md,mi:{p:[.33,.82,.05]}});
-    if(t<2.68){enMano(R,0,llave,.07,.03)}else{const u=(t-2.68)/.62,a=V(4.6,1.72,-.50),e=V(2.5,1.52,-1.28);llave.position.lerpVectors(a,e,u);llave.position.y+=.55*4*u*(1-u)*.6;llave.rotation.set(u*11,u*7,u*4)}
+    if(t<2.68){enMano(R,0,llave,.07,.03)}else{const u=(t-2.68)/.62,a=V(4.48,1.66,-.42),e=V(3.02,1.20,-1.02);llave.position.lerpVectors(a,e,u);llave.position.y+=.17*4*u*(1-u);llave.rotation.set(.4,PI/2+.4,u*9)}
     camara([2.15,1.42,-1.35],[4.6,1.22,-.72],40);st.hud=1;st.fx={rayos:.4,polvo:.8}},
   'E08-P02'(t){luz(1);ver(G,A,N.root,llave);pon(N,2.2,-1.75,PI/2);const c=ss(.30,.52,t),z=ss(.52,.75,t),tm=Math.sin(t*30)*(1-ss(.5,.95,t))*c;
     N.pose({cad:[.02*tm,.89-.05*c+.03*z,0],inc:-.05*c+.10*z,cab:[-.12*(1-c)+.30*z,0,.05*tm],mira:[0,mix(.6,-.8,c)],ojo:1.25,ceja:[1.1,.2],boca:.55*(1-z*.7),md:{p:[-.075,mix(1.05,1.22,c),mix(.36,.215,c)],dir:[.75,.55,-.1],puno:mix(.05,.5,c),giro:.9,codo:[-1,-.4,0]},mi:{p:[.075,mix(1.02,1.17,c),mix(.36,.225,c)],dir:[-.75,.55,-.1],puno:mix(.05,.5,c),giro:-.9,codo:[1,-.4,0]}});
     const u=clamp(t/.46);if(u<1){llave.position.lerpVectors(V(3.5,2.25,-1.62),V(2.40,1.24,-1.75),u);llave.position.y+=.25*u*(1-u);llave.rotation.set(u*12,u*5,2)}else{llave.position.set(2.425,1.245-.005*tm,-1.75);llave.rotation.set(.2,PI/2,2.5)}
     camara([4.05,1.45,-1.68],[2.2,1.30,-1.75],40);st.hud=1;st.fx={rayos:0,polvo:.6}},
   'E08-P03'(t,d){luz(1);ver(G,A,N.root,llave);pon(N,2.2,-1.75,PI/2);const s=ss(1.0,2.3,t);
-    N.pose({cab:[.20-.10*s,-.10,.04],mira:[-.15,-.85],parp:pest(t,2.1),ceja:[.2+.4*s,.1],sonrisa:-.15+1.35*s,md:{p:[-.095,1.29,.26],dir:[.12,.95,.22],puno:.72,giro:PI*.9,codo:[-1,-.7,0]},mi:{p:[.24,.82,.06]}});
+    N.pose({cab:[.20-.10*s,-.10,.04],mira:[-.15,-.85],parp:pest(t,2.1),ceja:[.2+.4*s,.1],sonrisa:-.15+1.35*s,md:{p:[-.185,1.20,.25],dir:[.12,.95,.22],puno:.72,giro:PI*.9,codo:[-1,-.7,0]},mi:{p:[.24,.82,.06]}});
     enMano(N,0,llave,.125,-.004);llave.quaternion.setFromEuler(new T.Euler(0,PI/2,-.25,'YXZ'));llave.scale.setScalar(1.15);
     camara(M3([3.75,1.60,-1.62],[3.52,1.58,-1.64],t/d),[2.2,1.47,-1.74],33);st.hud=1;st.fx={rayos:0,polvo:.6}},
   'E09-P01'(t,d,b){luz(1);ver(G,A,N.root);A.limpiar(1,1);pon(N,2.35,-.80,PI*.40);N.pose({cad:[0,.90,0],inc:.03,lado:-.03,cab:[.10,-.95,.12],mira:[-.5,-.3],ceja:[.4,.3],boca:b.N,mi:{p:[.215,1.66+.012*Math.sin(t*16),.02],dir:[-.6,.6,-.1],puno:.4,giro:0,codo:[1,.1,.1]},md:{p:[-.20,.93,.10],puno:.6}});
