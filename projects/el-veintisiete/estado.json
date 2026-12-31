@@ -1,0 +1,9 @@
+{
+  "nombre": "El Veintisiete",
+  "etapa": "03-guion",
+  "completadas": [
+    "00-brief",
+    "01-investigacion",
+    "02-historia"
+  ]
+}
