@@ -42,3 +42,4 @@ Renombrar, validar, SRT y manifiestos se hacen con scripts, sin agente. No abras
 26. `computer-use-eyes-hands`: Observa la pantalla y opera aplicaciones reales con permisos. Usar solo si la herramienta está disponible.
 27. `platform-delivery`: Configura resolución, aspecto y formato y verifica requisitos vigentes.
 28. `troubleshooting`: Diagnostica errores de herramientas, scripts y generaciones.
+29. `render-3d-blender`: Mejora el diseño 3D con Blender y crea portadas de alta calidad.
