@@ -1,0 +1,3 @@
+import {THREE,scene,V,H} from './kit.js';import {DR,poseD,AM,SET,P,EX} from './mundo.js';
+import {RB,poseR,MK,usar,M2} from './robots.js';import {iniciar} from './motor.js';
+window.K={THREE,scene,V,H,DR,poseD,AM,SET,P,EX,RB,poseR,MK,usar,M2};await iniciar();
