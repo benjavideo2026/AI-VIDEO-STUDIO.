@@ -1,6 +1,6 @@
 {
   "nombre": "La máscara en blanco",
-  "etapa": "03-guion",
-  "completadas": ["00-brief", "02-historia"],
-  "nota": "Guion y prueba de diseño enviados; falta aprobación del usuario"
+  "etapa": "11-entrega",
+  "completadas": ["00-brief", "02-historia", "03-guion", "04-storyboard", "06-generacion", "07-voz", "08-sonido", "09-edicion", "10-qa"],
+  "nota": "Parte 1 terminada; falta opinión del usuario"
 }

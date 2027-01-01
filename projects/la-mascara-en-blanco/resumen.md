@@ -1,3 +1,3 @@
 # La máscara en blanco
 
-Etapa: 03-guion. Historia, guion y prueba visual listos, esperando aprobación. Motor con pueblo, robots y máscaras en `motor/web`.
+Etapa: 11-entrega. Parte 1 terminada (2:31, robots grandes con armadura). Falta la opinión del usuario. Final abierto: una montaña abre los ojos (otro robot gigante). Motor en `motor/`.
