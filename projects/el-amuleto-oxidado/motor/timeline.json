@@ -1,0 +1,1810 @@
+[
+{
+"id": "gancho",
+"who": "teo",
+"text": "En este pueblo, todos tienen un *dragón*... menos *yo*.",
+"t": 0.12,
+"voice": 3.072,
+"dur": 3.3667,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.24
+],
+[
+"pueblo,",
+0.42
+],
+[
+"todos",
+0.76
+],
+[
+"tienen",
+1.28
+],
+[
+"un",
+1.68
+],
+[
+"*dragón*...",
+1.9
+],
+[
+"menos",
+2.42
+],
+[
+"*yo*.",
+2.68
+]
+]
+},
+{
+"id": "diez",
+"who": "teo",
+"text": "Acá, cuando cumplís *diez años*, te dan un *amuleto*.",
+"t": 3.4867,
+"voice": 2.952,
+"dur": 3.1,
+"mood": "epico",
+"w": [
+[
+"Acá,",
+3.487
+],
+[
+"cuando",
+3.76
+],
+[
+"cumplís",
+4.06
+],
+[
+"*diez",
+4.38
+],
+[
+"años*,",
+4.7
+],
+[
+"te",
+5.0
+],
+[
+"dan",
+5.34
+],
+[
+"un",
+5.54
+],
+[
+"*amuleto*.",
+5.82
+]
+]
+},
+{
+"id": "sale",
+"who": "teo",
+"text": "Y de ese amuleto, sale tu *dragón*.",
+"t": 6.5867,
+"voice": 2.196,
+"dur": 2.5,
+"mood": "epico",
+"w": [
+[
+"Y",
+6.587
+],
+[
+"de",
+6.68
+],
+[
+"ese",
+6.78
+],
+[
+"amuleto,",
+6.98
+],
+[
+"sale",
+7.5
+],
+[
+"tu",
+8.06
+],
+[
+"*dragón*.",
+8.28
+]
+]
+},
+{
+"id": "nivel",
+"who": "teo",
+"text": "Mientras más *nivel* tiene, más *fuerza* tiene.",
+"t": 9.0867,
+"voice": 2.865,
+"dur": 3.0667,
+"mood": "feliz",
+"w": [
+[
+"Mientras",
+9.087
+],
+[
+"más",
+9.32
+],
+[
+"*nivel*",
+9.54
+],
+[
+"tiene,",
+9.78
+],
+[
+"más",
+10.7
+],
+[
+"*fuerza*",
+10.94
+],
+[
+"tiene.",
+11.3
+]
+]
+},
+{
+"id": "vela",
+"who": "teo",
+"text": "Un dragón nivel *cinco*, te prende una *velita*.",
+"t": 12.1533,
+"voice": 2.912,
+"dur": 3.2,
+"mood": "feliz",
+"w": [
+[
+"Un",
+12.153
+],
+[
+"dragón",
+12.26
+],
+[
+"nivel",
+12.62
+],
+[
+"*cinco*,",
+12.99
+],
+[
+"te",
+13.36
+],
+[
+"prende",
+13.86
+],
+[
+"una",
+14.28
+],
+[
+"*velita*.",
+14.46
+]
+]
+},
+{
+"id": "auto",
+"who": "teo",
+"text": "Uno nivel *cincuenta*, te derrite un *auto*.",
+"t": 15.3533,
+"voice": 2.41,
+"dur": 2.7,
+"mood": "feliz",
+"w": [
+[
+"Uno",
+15.353
+],
+[
+"nivel",
+15.52
+],
+[
+"*cincuenta*,",
+15.8
+],
+[
+"te",
+16.08
+],
+[
+"derrite",
+16.78
+],
+[
+"un",
+17.12
+],
+[
+"*auto*.",
+17.32
+]
+]
+},
+{
+"id": "sol",
+"who": "teo",
+"text": "Y el de *Bruno*, nivel *noventa*... ¡te tapa el *sol*!",
+"t": 18.0533,
+"voice": 3.396,
+"dur": 3.8,
+"mood": "feliz",
+"w": [
+[
+"Y",
+18.053
+],
+[
+"el",
+18.2
+],
+[
+"de",
+18.32
+],
+[
+"*Bruno*,",
+18.46
+],
+[
+"nivel",
+19.12
+],
+[
+"*noventa*...",
+19.6
+],
+[
+"¡te",
+20.08
+],
+[
+"tapa",
+20.56
+],
+[
+"el",
+20.88
+],
+[
+"*sol*!",
+21.12
+]
+]
+},
+{
+"id": "plata",
+"who": "teo",
+"text": "Pero cuando *yo* cumplí diez, mi familia no tenía *plata* para comprarme uno.",
+"t": 21.8533,
+"voice": 4.68,
+"dur": 4.9667,
+"mood": "triste",
+"w": [
+[
+"Pero",
+21.853
+],
+[
+"cuando",
+22.0
+],
+[
+"*yo*",
+22.28
+],
+[
+"cumplí",
+22.46
+],
+[
+"diez,",
+23.02
+],
+[
+"mi",
+23.58
+],
+[
+"familia",
+23.66
+],
+[
+"no",
+24.1
+],
+[
+"tenía",
+24.48
+],
+[
+"*plata*",
+24.8
+],
+[
+"para",
+25.24
+],
+[
+"comprarme",
+25.6
+],
+[
+"uno.",
+26.16
+]
+]
+},
+{
+"id": "cajon",
+"who": "teo",
+"text": "Entonces mi *abuelo* abrió un cajón, y me dio el *suyo*.",
+"t": 26.82,
+"voice": 3.134,
+"dur": 3.4333,
+"mood": "triste",
+"w": [
+[
+"Entonces",
+26.82
+],
+[
+"mi",
+27.12
+],
+[
+"*abuelo*",
+27.54
+],
+[
+"abrió",
+27.81
+],
+[
+"un",
+28.08
+],
+[
+"cajón,",
+28.26
+],
+[
+"y",
+28.68
+],
+[
+"me",
+29.0
+],
+[
+"dio",
+29.14
+],
+[
+"el",
+29.34
+],
+[
+"*suyo*.",
+29.48
+]
+]
+},
+{
+"id": "oxido",
+"who": "teo",
+"text": "Era viejo, estaba todo rayado, y completamente *oxidado*.",
+"t": 30.2533,
+"voice": 3.526,
+"dur": 3.8333,
+"mood": "triste",
+"w": [
+[
+"Era",
+30.253
+],
+[
+"viejo,",
+30.4
+],
+[
+"estaba",
+31.14
+],
+[
+"todo",
+31.44
+],
+[
+"rayado,",
+31.74
+],
+[
+"y",
+32.26
+],
+[
+"completamente",
+32.52
+],
+[
+"*oxidado*.",
+33.06
+]
+]
+},
+{
+"id": "cuidalo",
+"who": "abuelo",
+"text": "Cuidalo mucho, Teo. Este amuleto *elige* a su dueño.",
+"t": 34.0867,
+"voice": 3.622,
+"dur": 4.0333,
+"mood": "triste",
+"w": [
+[
+"Cuidalo",
+34.087
+],
+[
+"mucho,",
+34.38
+],
+[
+"Teo.",
+35.14
+],
+[
+"Este",
+35.8
+],
+[
+"amuleto",
+36.06
+],
+[
+"*elige*",
+36.54
+],
+[
+"a",
+36.88
+],
+[
+"su",
+37.0
+],
+[
+"dueño.",
+37.12
+]
+]
+},
+{
+"id": "escuela",
+"who": "teo",
+"text": "Al otro día, lo llevé a la *escuela*.",
+"t": 38.12,
+"voice": 2.108,
+"dur": 2.3,
+"mood": "feliz",
+"w": [
+[
+"Al",
+38.12
+],
+[
+"otro",
+38.26
+],
+[
+"día,",
+38.46
+],
+[
+"lo",
+38.82
+],
+[
+"llevé",
+39.18
+],
+[
+"a",
+39.48
+],
+[
+"la",
+39.68
+],
+[
+"*escuela*.",
+39.76
+]
+]
+},
+{
+"id": "humo",
+"who": "teo",
+"text": "Lo froté delante de toda la clase, y salió... una nubecita de *humo*.",
+"t": 40.42,
+"voice": 4.4,
+"dur": 4.9,
+"mood": "feliz",
+"w": [
+[
+"Lo",
+40.42
+],
+[
+"froté",
+40.56
+],
+[
+"delante",
+40.94
+],
+[
+"de",
+41.36
+],
+[
+"toda",
+41.54
+],
+[
+"la",
+41.7
+],
+[
+"clase,",
+41.9
+],
+[
+"y",
+42.24
+],
+[
+"salió...",
+42.74
+],
+[
+"una",
+43.14
+],
+[
+"nubecita",
+43.72
+],
+[
+"de",
+44.3
+],
+[
+"*humo*.",
+44.46
+]
+]
+},
+{
+"id": "cero",
+"who": "teo",
+"text": "Nivel *cero*.",
+"t": 45.32,
+"voice": 0.723,
+"dur": 1.1333,
+"mood": "nada",
+"w": [
+[
+"Nivel",
+45.32
+],
+[
+"*cero*.",
+45.681
+]
+]
+},
+{
+"id": "basura",
+"who": "bruno",
+"text": "¡Ese amuleto es una *basura*! ¡Igual que tu *abuelo*!",
+"t": 46.4533,
+"voice": 3.139,
+"dur": 3.4333,
+"mood": "triste",
+"w": [
+[
+"¡Ese",
+46.453
+],
+[
+"amuleto",
+46.68
+],
+[
+"es",
+47.14
+],
+[
+"una",
+47.38
+],
+[
+"*basura*!",
+47.58
+],
+[
+"¡Igual",
+48.26
+],
+[
+"que",
+48.62
+],
+[
+"tu",
+48.84
+],
+[
+"*abuelo*!",
+48.98
+]
+]
+},
+{
+"id": "risas",
+"who": "teo",
+"text": "Todos se *rieron* de mí. Todos, menos *Luna*.",
+"t": 49.8867,
+"voice": 2.926,
+"dur": 3.2333,
+"mood": "triste",
+"w": [
+[
+"Todos",
+49.887
+],
+[
+"se",
+50.12
+],
+[
+"*rieron*",
+50.42
+],
+[
+"de",
+50.7
+],
+[
+"mí.",
+51.02
+],
+[
+"Todos,",
+51.52
+],
+[
+"menos",
+51.8
+],
+[
+"*Luna*.",
+52.24
+]
+]
+},
+{
+"id": "escrito",
+"who": "luna",
+"text": "Mirá, Teo. Abajo del óxido, hay algo *dibujado*.",
+"t": 53.12,
+"voice": 2.949,
+"dur": 3.2333,
+"mood": "misterio",
+"w": [
+[
+"Mirá,",
+53.12
+],
+[
+"Teo.",
+53.48
+],
+[
+"Abajo",
+54.14
+],
+[
+"del",
+54.4
+],
+[
+"óxido,",
+54.64
+],
+[
+"hay",
+55.04
+],
+[
+"algo",
+55.2
+],
+[
+"*dibujado*.",
+55.4
+]
+]
+},
+{
+"id": "limpie",
+"who": "teo",
+"text": "Esa noche, lo limpié durante *horas*.",
+"t": 56.3533,
+"voice": 2.292,
+"dur": 2.5,
+"mood": "misterio",
+"w": [
+[
+"Esa",
+56.353
+],
+[
+"noche,",
+56.62
+],
+[
+"lo",
+56.88
+],
+[
+"limpié",
+57.38
+],
+[
+"durante",
+57.76
+],
+[
+"*horas*.",
+58.0
+]
+]
+},
+{
+"id": "corona",
+"who": "teo",
+"text": "Y debajo del óxido, apareció una *corona*.",
+"t": 58.8533,
+"voice": 2.876,
+"dur": 3.2333,
+"mood": "misterio",
+"w": [
+[
+"Y",
+58.853
+],
+[
+"debajo",
+58.96
+],
+[
+"del",
+59.3
+],
+[
+"óxido,",
+59.52
+],
+[
+"apareció",
+59.98
+],
+[
+"una",
+60.88
+],
+[
+"*corona*.",
+61.14
+]
+]
+},
+{
+"id": "late",
+"who": "teo",
+"text": "De repente, el amuleto empezó a *latir*, como si fuera un *corazón*.",
+"t": 62.0867,
+"voice": 4.103,
+"dur": 4.4667,
+"mood": "misterio",
+"w": [
+[
+"De",
+62.087
+],
+[
+"repente,",
+62.2
+],
+[
+"el",
+62.66
+],
+[
+"amuleto",
+63.24
+],
+[
+"empezó",
+63.64
+],
+[
+"a",
+64.02
+],
+[
+"*latir*,",
+64.12
+],
+[
+"como",
+64.44
+],
+[
+"si",
+64.88
+],
+[
+"fuera",
+65.04
+],
+[
+"un",
+65.28
+],
+[
+"*corazón*.",
+65.42
+]
+]
+},
+{
+"id": "gato",
+"who": "teo",
+"text": "Y salió un dragón... del tamaño de un *gato*.",
+"t": 66.5533,
+"voice": 2.59,
+"dur": 3.0,
+"mood": "feliz",
+"w": [
+[
+"Y",
+66.553
+],
+[
+"salió",
+66.66
+],
+[
+"un",
+66.96
+],
+[
+"dragón...",
+67.1
+],
+[
+"del",
+67.62
+],
+[
+"tamaño",
+68.04
+],
+[
+"de",
+68.46
+],
+[
+"un",
+68.6
+],
+[
+"*gato*.",
+68.72
+]
+]
+},
+{
+"id": "chispa",
+"who": "teo",
+"text": "Nivel *uno*. Le puse *Chispa*.",
+"t": 69.5533,
+"voice": 1.737,
+"dur": 2.0333,
+"mood": "feliz",
+"w": [
+[
+"Nivel",
+69.553
+],
+[
+"*uno*.",
+69.817
+],
+[
+"Le",
+70.08
+],
+[
+"puse",
+70.48
+],
+[
+"*Chispa*.",
+70.74
+]
+]
+},
+{
+"id": "raro",
+"who": "teo",
+"text": "Pero pasaba algo muy *raro*. Cada vez que otro dragón lo veía, bajaba la *cabeza*.",
+"t": 71.5867,
+"voice": 4.77,
+"dur": 5.0333,
+"mood": "misterio",
+"w": [
+[
+"Pero",
+71.587
+],
+[
+"pasaba",
+71.74
+],
+[
+"algo",
+72.24
+],
+[
+"muy",
+72.52
+],
+[
+"*raro*.",
+72.74
+],
+[
+"Cada",
+73.25
+],
+[
+"vez",
+73.76
+],
+[
+"que",
+73.94
+],
+[
+"otro",
+74.08
+],
+[
+"dragón",
+74.28
+],
+[
+"lo",
+74.72
+],
+[
+"veía,",
+74.88
+],
+[
+"bajaba",
+75.28
+],
+[
+"la",
+75.62
+],
+[
+"*cabeza*.",
+75.78
+]
+]
+},
+{
+"id": "sueno",
+"who": "teo",
+"text": "Yo pensé que tenían *sueño*.",
+"t": 76.62,
+"voice": 1.667,
+"dur": 2.0667,
+"mood": "misterio",
+"w": [
+[
+"Yo",
+76.62
+],
+[
+"pensé",
+76.72
+],
+[
+"que",
+77.08
+],
+[
+"tenían",
+77.3
+],
+[
+"*sueño*.",
+77.52
+]
+]
+},
+{
+"id": "desafio",
+"who": "teo",
+"text": "Hasta que un día, Bruno me desafió en el *patio*.",
+"t": 78.6867,
+"voice": 2.831,
+"dur": 3.0667,
+"mood": "pelea",
+"w": [
+[
+"Hasta",
+78.687
+],
+[
+"que",
+78.823
+],
+[
+"un",
+78.96
+],
+[
+"día,",
+79.18
+],
+[
+"Bruno",
+79.72
+],
+[
+"me",
+79.94
+],
+[
+"desafió",
+80.26
+],
+[
+"en",
+80.72
+],
+[
+"el",
+80.88
+],
+[
+"*patio*.",
+81.02
+]
+]
+},
+{
+"id": "lagartija",
+"who": "bruno",
+"text": "¡Hoy se termina tu *lagartija*!",
+"t": 81.7533,
+"voice": 1.747,
+"dur": 2.0,
+"mood": "pelea",
+"w": [
+[
+"¡Hoy",
+81.753
+],
+[
+"se",
+81.96
+],
+[
+"termina",
+82.12
+],
+[
+"tu",
+82.54
+],
+[
+"*lagartija*!",
+82.7
+]
+]
+},
+{
+"id": "fuego",
+"who": "teo",
+"text": "Su dragón abrió la boca, y nos tiró una bola de fuego *gigante*.",
+"t": 83.7533,
+"voice": 3.804,
+"dur": 4.0667,
+"mood": "pelea",
+"w": [
+[
+"Su",
+83.753
+],
+[
+"dragón",
+83.88
+],
+[
+"abrió",
+84.32
+],
+[
+"la",
+84.64
+],
+[
+"boca,",
+84.78
+],
+[
+"y",
+85.06
+],
+[
+"nos",
+85.64
+],
+[
+"tiró",
+85.82
+],
+[
+"una",
+86.08
+],
+[
+"bola",
+86.2
+],
+[
+"de",
+86.42
+],
+[
+"fuego",
+86.62
+],
+[
+"*gigante*.",
+86.82
+]
+]
+},
+{
+"id": "adelante",
+"who": "teo",
+"text": "Chispa se puso *adelante* mío. Era chiquitito... pero no se *movió*.",
+"t": 87.82,
+"voice": 4.253,
+"dur": 4.6,
+"mood": "pelea",
+"w": [
+[
+"Chispa",
+87.82
+],
+[
+"se",
+88.18
+],
+[
+"puso",
+88.38
+],
+[
+"*adelante*",
+88.7
+],
+[
+"mío.",
+89.24
+],
+[
+"Era",
+90.02
+],
+[
+"chiquitito...",
+90.3
+],
+[
+"pero",
+91.12
+],
+[
+"no",
+91.32
+],
+[
+"se",
+91.52
+],
+[
+"*movió*.",
+91.66
+]
+]
+},
+{
+"id": "apago",
+"who": "teo",
+"text": "Y el fuego, al tocarlo, se *apagó*.",
+"t": 92.42,
+"voice": 2.3,
+"dur": 2.8,
+"mood": "nada",
+"w": [
+[
+"Y",
+92.42
+],
+[
+"el",
+92.5
+],
+[
+"fuego,",
+92.64
+],
+[
+"al",
+93.12
+],
+[
+"tocarlo,",
+93.3
+],
+[
+"se",
+94.06
+],
+[
+"*apagó*.",
+94.14
+]
+]
+},
+{
+"id": "oro",
+"who": "teo",
+"text": "El óxido del amuleto se rompió en pedazos. ¡Y abajo, era todo de *oro*!",
+"t": 95.22,
+"voice": 4.373,
+"dur": 4.6667,
+"mood": "rey",
+"w": [
+[
+"El",
+95.22
+],
+[
+"óxido",
+95.36
+],
+[
+"del",
+95.7
+],
+[
+"amuleto",
+95.88
+],
+[
+"se",
+96.32
+],
+[
+"rompió",
+96.5
+],
+[
+"en",
+96.88
+],
+[
+"pedazos.",
+96.98
+],
+[
+"¡Y",
+97.48
+],
+[
+"abajo,",
+97.94
+],
+[
+"era",
+98.26
+],
+[
+"todo",
+98.66
+],
+[
+"de",
+99.0
+],
+[
+"*oro*!",
+99.24
+]
+]
+},
+{
+"id": "crece",
+"who": "teo",
+"text": "Chispa empezó a *crecer*. Más grande que la *escuela*. ¡Más grande que las *nubes*!",
+"t": 99.8867,
+"voice": 4.709,
+"dur": 5.0,
+"mood": "rey",
+"w": [
+[
+"Chispa",
+99.887
+],
+[
+"empezó",
+100.28
+],
+[
+"a",
+100.82
+],
+[
+"*crecer*.",
+100.92
+],
+[
+"Más",
+101.24
+],
+[
+"grande",
+101.66
+],
+[
+"que",
+102.1
+],
+[
+"la",
+102.26
+],
+[
+"*escuela*.",
+102.38
+],
+[
+"¡Más",
+103.08
+],
+[
+"grande",
+103.24
+],
+[
+"que",
+103.66
+],
+[
+"las",
+103.78
+],
+[
+"*nubes*!",
+103.94
+]
+]
+},
+{
+"id": "infinito",
+"who": "teo",
+"text": "Nivel cien. Nivel *mil*. ¡Nivel *infinito*!",
+"t": 104.8867,
+"voice": 3.237,
+"dur": 3.6,
+"mood": "rey",
+"w": [
+[
+"Nivel",
+104.887
+],
+[
+"cien.",
+105.403
+],
+[
+"Nivel",
+105.92
+],
+[
+"*mil*.",
+106.53
+],
+[
+"¡Nivel",
+107.14
+],
+[
+"*infinito*!",
+107.3
+]
+]
+},
+{
+"id": "arrodillan",
+"who": "teo",
+"text": "Y todos los dragones del pueblo, se *arrodillaron*.",
+"t": 108.4867,
+"voice": 2.952,
+"dur": 3.3,
+"mood": "rey",
+"w": [
+[
+"Y",
+108.487
+],
+[
+"todos",
+108.58
+],
+[
+"los",
+108.84
+],
+[
+"dragones",
+109.12
+],
+[
+"del",
+109.56
+],
+[
+"pueblo,",
+109.78
+],
+[
+"se",
+110.16
+],
+[
+"*arrodillaron*.",
+110.6
+]
+]
+},
+{
+"id": "rey",
+"who": "teo",
+"text": "Mi lagartija... ¡era el *Rey* de los *Dragones*!",
+"t": 111.7867,
+"voice": 2.814,
+"dur": 3.3,
+"mood": "rey",
+"w": [
+[
+"Mi",
+111.787
+],
+[
+"lagartija...",
+111.92
+],
+[
+"¡era",
+112.56
+],
+[
+"el",
+113.14
+],
+[
+"*Rey*",
+113.32
+],
+[
+"de",
+113.58
+],
+[
+"los",
+113.68
+],
+[
+"*Dragones*!",
+113.84
+]
+]
+},
+{
+"id": "mudo",
+"who": "teo",
+"text": "Bruno se quedó *mudo*.",
+"t": 115.0867,
+"voice": 1.57,
+"dur": 1.9667,
+"mood": "rey",
+"w": [
+[
+"Bruno",
+115.087
+],
+[
+"se",
+115.3
+],
+[
+"quedó",
+115.56
+],
+[
+"*mudo*.",
+115.82
+]
+]
+},
+{
+"id": "casa",
+"who": "teo",
+"text": "Corrí a contarle a mi *abuelo*. Pero en su casa, no había *nadie*.",
+"t": 117.0533,
+"voice": 3.974,
+"dur": 4.2667,
+"mood": "miedo",
+"w": [
+[
+"Corrí",
+117.053
+],
+[
+"a",
+117.237
+],
+[
+"contarle",
+117.42
+],
+[
+"a",
+118.22
+],
+[
+"mi",
+118.3
+],
+[
+"*abuelo*.",
+118.4
+],
+[
+"Pero",
+119.14
+],
+[
+"en",
+119.24
+],
+[
+"su",
+119.36
+],
+[
+"casa,",
+119.46
+],
+[
+"no",
+119.78
+],
+[
+"había",
+120.28
+],
+[
+"*nadie*.",
+120.5
+]
+]
+},
+{
+"id": "carta",
+"who": "teo",
+"text": "Solamente una *carta*, que decía:",
+"t": 121.32,
+"voice": 1.987,
+"dur": 2.3,
+"mood": "miedo",
+"w": [
+[
+"Solamente",
+121.32
+],
+[
+"una",
+121.7
+],
+[
+"*carta*,",
+122.02
+],
+[
+"que",
+122.48
+],
+[
+"decía:",
+122.72
+]
+]
+},
+{
+"id": "otro",
+"who": "abuelo",
+"text": "Teo... si el rey *despertó*, entonces *él*, también.",
+"t": 123.62,
+"voice": 3.618,
+"dur": 4.1333,
+"mood": "miedo",
+"w": [
+[
+"Teo...",
+123.62
+],
+[
+"si",
+124.0
+],
+[
+"el",
+124.26
+],
+[
+"rey",
+124.42
+],
+[
+"*despertó*,",
+124.56
+],
+[
+"entonces",
+125.58
+],
+[
+"*él*,",
+126.06
+],
+[
+"también.",
+126.44
+]
+]
+},
+{
+"id": "ojos",
+"who": "teo",
+"text": "Y atrás mío, se abrieron dos *ojos rojos*.",
+"t": 127.7533,
+"voice": 2.908,
+"dur": 3.4,
+"mood": "miedo",
+"w": [
+[
+"Y",
+127.753
+],
+[
+"atrás",
+127.88
+],
+[
+"mío,",
+128.14
+],
+[
+"se",
+128.54
+],
+[
+"abrieron",
+128.7
+],
+[
+"dos",
+129.16
+],
+[
+"*ojos",
+129.36
+],
+[
+"rojos*.",
+129.6
+]
+]
+},
+{
+"id": "parte2",
+"who": "teo",
+"text": "*Parte dos*, próximamente.",
+"t": 131.1533,
+"voice": 1.626,
+"dur": 3.2333,
+"mood": "miedo",
+"w": [
+[
+"*Parte",
+131.153
+],
+[
+"dos*,",
+131.4
+],
+[
+"próximamente.",
+131.8
+]
+]
+}
+]
