@@ -6,8 +6,10 @@ K="$(cd "$(dirname "$0")" && pwd)"; M="$K/../../../projects/la-mascara-en-blanco
 [ -e "$D" ] && { echo "Ya existe: $D"; exit 1; }
 mkdir -p "$D/a"; cp -r "$M/." "$D/"; cp "$K/laminas.js" "$D/"; cd "$D"
 # nombres de archivo que espera tts.py
-for p in milo:teo sofi:luna ramiro:bruno2 nona:nona gigante:gig; do cp "$K/voces/${p%%:*}.wav" "a/p_${p##*:}.wav"; done
+for p in milo:teo sofi:luna ramiro:bruno2 nona:nona gigante:gig abuelo:abuelo2; do cp "$K/voces/${p%%:*}.wav" "a/p_${p##*:}.wav"; done
 sed -i "s#\.\./v/ve/bin/python#ve/bin/python#" tts.py
+# el elenco del amuleto usa las mismas muestras: Teo=Milo, Luna=Sofi, Bruno=Ramiro
+sed -i "s#^CF={#CF={'teo':('a/p_teo.wav',.85,.35),'luna':('a/p_luna.wav',.7,.4),'bruno':('a/p_bruno2.wav',1.0,.3),'abuelo':('a/p_abuelo2.wav',.6,.4),#" tts.py
 npm i --silent --no-audit --no-fund three@0.188.0 @fontsource/lilita-one@6.0.0 @fontsource/poppins@6.0.0
 if [ "${2:-}" = voz ]; then
   python3 -m venv cb; cb/bin/pip -q install chatterbox-tts==0.1.7 setuptools==80.10.2 &

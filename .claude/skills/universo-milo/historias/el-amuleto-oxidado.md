@@ -1,6 +1,6 @@
 # El amuleto oxidado, parte 1
 
-Dura 2:14. Elenco de ese video: Teo, Luna, Bruno, el abuelo y Chispa (no son Milo, Sofi ni Ramiro). Proyecto: `projects/el-amuleto-oxidado`.
+Dura 2:14. Elenco: Teo, Luna, Bruno, el abuelo y Chispa. Proyecto: `projects/el-amuleto-oxidado`.
 
 ## Historia
 
@@ -63,4 +63,4 @@ Texto final. En negrita, las palabras que salen en amarillo.
 ## Para la parte 2
 
 - Quedó abierto: quién es "él", el de los ojos rojos, y dónde está el abuelo.
-- Antes de escribirla, preguntar si siguen Teo, Luna y Bruno o pasan a ser Milo, Sofi y Ramiro.
+- Decidido por el usuario: siguen Teo, Luna y Bruno.

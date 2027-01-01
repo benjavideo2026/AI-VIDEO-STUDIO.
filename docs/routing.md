@@ -43,4 +43,4 @@ Renombrar, validar, SRT y manifiestos se hacen con scripts, sin agente. No abras
 27. `platform-delivery`: Configura resolución, aspecto y formato y verifica requisitos vigentes.
 28. `troubleshooting`: Diagnostica errores de herramientas, scripts y generaciones.
 29. `render-3d-blender`: Mejora el diseño 3D con Blender y crea portadas de alta calidad.
-30. `universo-milo`: Milo, Sofi y Ramiro con su ropa y voces, más las historias guardadas.
+30. `universo-milo`: los dos elencos (Milo, Sofi y Ramiro; Teo, Luna y Bruno) con vestuario y voces, más las historias guardadas.

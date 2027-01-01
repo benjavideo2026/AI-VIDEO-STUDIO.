@@ -1,6 +1,13 @@
 # Personajes fijos
 
-Aprobados por el usuario en "La máscara en blanco". La ropa no cambia entre historias. Los colores son los del motor (`web/robots.js`, objeto `M2`); en pantalla la luz los aclara un poco.
+Hay dos elencos y no se mezclan ni se reemplazan, salvo pedido del usuario:
+- **Las máscaras:** Milo, Sofi, Ramiro, Nona, Pulga y Titán (motor: `M2`, `RB` y `RM` en `web/robots.js`).
+- **El amuleto:** Teo, Luna, Bruno, el abuelo, Chispa y los dragones (motor: `P` y `DR` en `web/mundo.js`).
+
+**Fijo siempre:** cara, piel, pelo, ojos, anteojos, tamaño, carácter y voz.
+**Puede cambiar:** la ropa. La que figura acá es la de base de cada uno; ver "Vestuario" al final. Los colores son los del motor; en pantalla la luz los aclara un poco.
+
+# Elenco de las máscaras
 
 ## Milo (protagonista y narrador)
 Lámina: `laminas/milo.jpg`. Voz: `voces/milo.wav`.
@@ -40,9 +47,54 @@ Se usan si la historia los necesita.
 - **Gigante:** robot de piedra y musgo con el pueblo encima. `voces/gigante.wav`.
 - **Robots del pueblo:** panadero (naranja), farolero (verde azulado), jardinero (verde) y el de Sofi (violeta, nivel 20).
 
-## Qué puede cambiar
-- **Tema nuevo sin máscaras:** la ropa queda igual; solo cambia el objeto mágico (amuleto, guante, llave). Cada uno conserva su color: Milo blanco o gastado, Sofi violeta, Ramiro rojo.
-- **Ropa distinta:** solo si el usuario la pide. Se guarda como versión nueva y no pisa esta.
+# Elenco del amuleto
+
+Teo, Luna y Bruno usan el **uniforme de la Escuela Dragón:** saco azul oscuro #3a3d4c con borde violeta #8d7ae0, camisa blanca, corbata violeta a rayas #6a55c8, escudo dorado en el pecho y zapatos negros.
+
+## Teo (protagonista y narrador)
+Lámina: `laminas/teo.jpg`. Voz: `voces/milo.wav` (la misma muestra que Milo).
+- **Piel** #f3c7a0. **Pelo** castaño rojizo, liso con flequillo, #6a3a1c. **Ojos** marrones #6b3f1c.
+- **Ropa base:** uniforme con pantalón oscuro #2b2d3a. Lleva el amuleto oxidado del abuelo.
+- **Carácter:** humilde y noble; quiere mucho a su abuelo.
+
+Bloque canónico: Teo, chico de unos 10 años en estilo de bloques, piel clara, pelo castaño rojizo liso con flequillo, ojos marrones, uniforme escolar de saco azul oscuro con borde violeta, camisa blanca, corbata violeta a rayas, escudo dorado, pantalón oscuro, zapatos negros.
+
+## Luna (la mejor amiga)
+Lámina: `laminas/luna.jpg`. Voz: `voces/sofi.wav` (la misma muestra que Sofi).
+- **Piel** #f8d8bc. **Pelo** negro, lacio y largo hasta la espalda, #1d1a26. **Ojos** violetas #4b3aa8.
+- **Ropa base:** uniforme con pollera gris azulada #565a72 y medias blancas.
+- **Carácter:** observadora; la única que no se rió de Teo.
+
+Bloque canónico: Luna, chica de unos 10 años en estilo de bloques, piel clara, pelo negro lacio y muy largo, ojos violetas, uniforme escolar de saco azul oscuro con borde violeta, camisa blanca, corbata violeta a rayas, escudo dorado, pollera gris azulada, medias blancas, zapatos negros.
+
+## Bruno (el rival)
+Lámina: `laminas/bruno.jpg`. Voz: `voces/ramiro.wav` (la misma muestra que Ramiro).
+- **Piel** #c98d60. **Pelo** negro con puntas paradas, #15131a. **Ojos** marrones #3a2418. Grandote (escala 1,2).
+- **Ropa base:** uniforme con pantalón oscuro #2b2d3a.
+- **Carácter:** presumido y burlón.
+- **Cuidado:** de cara es muy parecido a Ramiro. Lo distingue la ropa, así que no deben compartir vestuario.
+
+Bloque canónico: Bruno, chico grandote en estilo de bloques, piel morena, pelo negro con puntas paradas, ojos marrones, sonrisa burlona, uniforme escolar de saco azul oscuro con borde violeta, camisa blanca, corbata violeta a rayas, escudo dorado, pantalón oscuro, zapatos negros.
+
+## Secundarios del amuleto
+- **Abuelo:** pelado arriba con pelo blanco a los costados, bigote, barba corta y anteojos. Cárdigan marrón rojizo #8a4a34, pantalón gris #5a5f70. `laminas/abuelo.jpg`, `voces/abuelo.wav`.
+- **Chispa:** dragoncito naranja #ffa41f de ojos celestes enormes. `laminas/chispa.jpg`.
+- **Chispa Rey:** la forma gigante y dorada, con corona. `laminas/rey.jpg`.
+- **Dragón de Bruno:** rojo oscuro, ojos amarillos, nivel 90. `laminas/dragonbruno.jpg`.
+- **Otros dragones:** azul, verde, rosa, violeta y el enemigo de ojos rojos (`sombra`).
+
+# Vestuario
+
+El usuario quiere conservar la ropa de base y a la vez ir cambiándola.
+1. En cada historia nueva, proponé un vestuario que siga el tema (invierno, disfraz, equipo de deporte) y mostralo en una lámina antes de hacer el video.
+2. Dentro de un mismo video no cambia, salvo que la historia lo cuente.
+3. Cada uno conserva algo que lo haga reconocible: Milo amarillo, Sofi verde azulado, Ramiro negro y rojo; Teo, Luna y Bruno, el violeta de la escuela.
+4. La ropa nueva se agrega a la tabla con su lámina. Nunca se pisa la de base.
+
+| Versión | Personajes | Ropa | Historia |
+|---|---|---|---|
+| base | Milo, Sofi, Ramiro | Camperas, remeras a rayas y máscaras | La máscara en blanco |
+| base | Teo, Luna, Bruno | Uniforme de la Escuela Dragón | El amuleto oxidado |
 
 ## Voces
 Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a ninguna persona real. Intensidad y ritmo de cada una: diccionario `CF` en `motor/tts.py`.
