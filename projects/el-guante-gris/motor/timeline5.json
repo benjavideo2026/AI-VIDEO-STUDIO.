@@ -1,0 +1,960 @@
+[
+{
+"id": "e_gancho",
+"who": "milo",
+"text": "En este pueblo, todos corren con ruedas *nuevas*... menos *yo*.",
+"t": 0.12,
+"voice": 3.554,
+"dur": 3.8,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.24
+],
+[
+"pueblo,",
+0.44
+],
+[
+"todos",
+1.16
+],
+[
+"corren",
+1.32
+],
+[
+"con",
+1.84
+],
+[
+"ruedas",
+2.02
+],
+[
+"*nuevas*...",
+2.42
+],
+[
+"menos",
+3.04
+],
+[
+"*yo*.",
+3.28
+]
+]
+},
+{
+"id": "e_lija",
+"who": "milo",
+"text": "Yo, la noche antes, les lijé *todo* el dibujo. Ras. Ras. *Ras*.",
+"t": 3.92,
+"voice": 4.403,
+"dur": 4.7667,
+"mood": "nada",
+"w": [
+[
+"Yo,",
+3.92
+],
+[
+"la",
+4.46
+],
+[
+"noche",
+4.52
+],
+[
+"antes,",
+4.74
+],
+[
+"les",
+5.3
+],
+[
+"lijé",
+5.4
+],
+[
+"*todo*",
+5.72
+],
+[
+"el",
+6.0
+],
+[
+"dibujo.",
+6.2
+],
+[
+"Ras.",
+6.731
+],
+[
+"Ras.",
+7.261
+],
+[
+"*Ras*.",
+7.792
+]
+]
+},
+{
+"id": "e_taller",
+"who": "milo",
+"text": "Si perdía, vendían el taller de mi *papá*.",
+"t": 8.6867,
+"voice": 2.564,
+"dur": 2.9,
+"mood": "triste",
+"w": [
+[
+"Si",
+8.687
+],
+[
+"perdía,",
+8.82
+],
+[
+"vendían",
+9.62
+],
+[
+"el",
+10.02
+],
+[
+"taller",
+10.22
+],
+[
+"de",
+10.44
+],
+[
+"mi",
+10.68
+],
+[
+"*papá*.",
+10.8
+]
+]
+},
+{
+"id": "e_sofi",
+"who": "sofi",
+"text": "Milo... ¿vos viste el *pronóstico*?",
+"t": 11.5867,
+"voice": 2.115,
+"dur": 2.8667,
+"mood": "misterio",
+"w": [
+[
+"Milo...",
+11.587
+],
+[
+"¿vos",
+12.36
+],
+[
+"viste",
+12.52
+],
+[
+"el",
+12.76
+],
+[
+"*pronóstico*?",
+12.94
+]
+]
+},
+{
+"id": "e_ramiro",
+"who": "ramiro",
+"text": "¡Ey, campeón! ¡Eso no es una rueda! ¡Es una *rosquilla*!",
+"t": 14.4533,
+"voice": 3.253,
+"dur": 3.5,
+"mood": "feliz",
+"w": [
+[
+"¡Ey,",
+14.453
+],
+[
+"campeón!",
+14.92
+],
+[
+"¡Eso",
+15.62
+],
+[
+"no",
+15.78
+],
+[
+"es",
+15.92
+],
+[
+"una",
+16.02
+],
+[
+"rueda!",
+16.16
+],
+[
+"¡Es",
+16.68
+],
+[
+"una",
+16.84
+],
+[
+"*rosquilla*!",
+17.0
+]
+]
+},
+{
+"id": "e_rien",
+"who": "milo",
+"text": "Y todo el pueblo, me tiró *rosquillas*.",
+"t": 17.9533,
+"voice": 2.71,
+"dur": 3.1667,
+"mood": "feliz",
+"w": [
+[
+"Y",
+17.953
+],
+[
+"todo",
+18.08
+],
+[
+"el",
+18.42
+],
+[
+"pueblo,",
+18.7
+],
+[
+"me",
+19.0
+],
+[
+"tiró",
+19.26
+],
+[
+"*rosquillas*.",
+19.5
+]
+]
+},
+{
+"id": "e_larga",
+"who": "milo",
+"text": "Semáforo en *verde*. Y justo ahí... empezó a *llover*.",
+"t": 21.12,
+"voice": 3.554,
+"dur": 3.9667,
+"mood": "pelea",
+"w": [
+[
+"Semáforo",
+21.12
+],
+[
+"en",
+21.76
+],
+[
+"*verde*.",
+21.96
+],
+[
+"Y",
+22.72
+],
+[
+"justo",
+22.82
+],
+[
+"ahí...",
+23.08
+],
+[
+"empezó",
+23.42
+],
+[
+"a",
+24.2
+],
+[
+"*llover*.",
+24.3
+]
+]
+},
+{
+"id": "e_trompo",
+"who": "milo",
+"text": "Mi auto dio una vuelta. Dio *otra*. Y quedó mirando para *atrás*.",
+"t": 25.0867,
+"voice": 3.91,
+"dur": 4.3,
+"mood": "miedo",
+"w": [
+[
+"Mi",
+25.087
+],
+[
+"auto",
+25.24
+],
+[
+"dio",
+25.5
+],
+[
+"una",
+25.72
+],
+[
+"vuelta.",
+25.9
+],
+[
+"Dio",
+26.7
+],
+[
+"*otra*.",
+26.88
+],
+[
+"Y",
+27.64
+],
+[
+"quedó",
+27.68
+],
+[
+"mirando",
+27.92
+],
+[
+"para",
+28.26
+],
+[
+"*atrás*.",
+28.48
+]
+]
+},
+{
+"id": "e_ultimo",
+"who": "milo",
+"text": "Me pasaron *todos*. Quedé *último*.",
+"t": 29.3867,
+"voice": 1.987,
+"dur": 2.3,
+"mood": "triste",
+"w": [
+[
+"Me",
+29.387
+],
+[
+"pasaron",
+29.48
+],
+[
+"*todos*.",
+29.9
+],
+[
+"Quedé",
+30.58
+],
+[
+"*último*.",
+30.88
+]
+]
+},
+{
+"id": "e_chau",
+"who": "ramiro",
+"text": "¡Chau, *rosquilla*!",
+"t": 31.6867,
+"voice": 1.059,
+"dur": 1.5,
+"mood": "triste",
+"w": [
+[
+"¡Chau,",
+31.687
+],
+[
+"*rosquilla*!",
+32.216
+]
+]
+},
+{
+"id": "e_box",
+"who": "sofi",
+"text": "¡Milo! ¡Entrá, que te cambio las *ruedas*!",
+"t": 33.1867,
+"voice": 2.564,
+"dur": 2.8667,
+"mood": "miedo",
+"w": [
+[
+"¡Milo!",
+33.187
+],
+[
+"¡Entrá,",
+33.84
+],
+[
+"que",
+34.5
+],
+[
+"te",
+34.62
+],
+[
+"cambio",
+34.76
+],
+[
+"las",
+34.98
+],
+[
+"*ruedas*!",
+35.2
+]
+]
+},
+{
+"id": "e_no",
+"who": "milo",
+"text": "Yo miré el cielo... y dije que *no*.",
+"t": 36.0533,
+"voice": 2.18,
+"dur": 2.6667,
+"mood": "misterio",
+"w": [
+[
+"Yo",
+36.053
+],
+[
+"miré",
+36.16
+],
+[
+"el",
+36.48
+],
+[
+"cielo...",
+36.62
+],
+[
+"y",
+36.98
+],
+[
+"dije",
+37.4
+],
+[
+"que",
+37.64
+],
+[
+"*no*.",
+37.84
+]
+]
+},
+{
+"id": "e_sol",
+"who": "milo",
+"text": "Faltaban tres vueltas. Y salió el *sol*.",
+"t": 38.72,
+"voice": 2.506,
+"dur": 3.0,
+"mood": "heroe",
+"w": [
+[
+"Faltaban",
+38.72
+],
+[
+"tres",
+39.18
+],
+[
+"vueltas.",
+39.5
+],
+[
+"Y",
+40.1
+],
+[
+"salió",
+40.42
+],
+[
+"el",
+40.7
+],
+[
+"*sol*.",
+40.86
+]
+]
+},
+{
+"id": "e_pasa",
+"who": "milo",
+"text": "Pasé a uno. Pasé a *otro*. Pasé a *cinco* más.",
+"t": 41.72,
+"voice": 3.552,
+"dur": 3.9,
+"mood": "pelea",
+"w": [
+[
+"Pasé",
+41.72
+],
+[
+"a",
+42.18
+],
+[
+"uno.",
+42.32
+],
+[
+"Pasé",
+42.73
+],
+[
+"a",
+43.14
+],
+[
+"*otro*.",
+43.2
+],
+[
+"Pasé",
+43.6
+],
+[
+"a",
+44.0
+],
+[
+"*cinco*",
+44.04
+],
+[
+"más.",
+44.28
+]
+]
+},
+{
+"id": "e_surco",
+"who": "milo",
+"text": "Mirá. El dibujo de la rueda, está para sacar el *agua*.",
+"t": 45.62,
+"voice": 3.397,
+"dur": 3.7333,
+"mood": "misterio",
+"w": [
+[
+"Mirá.",
+45.62
+],
+[
+"El",
+46.38
+],
+[
+"dibujo",
+46.52
+],
+[
+"de",
+47.0
+],
+[
+"la",
+47.06
+],
+[
+"rueda,",
+47.18
+],
+[
+"está",
+47.48
+],
+[
+"para",
+47.82
+],
+[
+"sacar",
+48.08
+],
+[
+"el",
+48.4
+],
+[
+"*agua*.",
+48.64
+]
+]
+},
+{
+"id": "e_seco",
+"who": "milo",
+"text": "Pero en seco, cada dibujo es goma que *no toca* el piso.",
+"t": 49.3533,
+"voice": 3.462,
+"dur": 3.7667,
+"mood": "misterio",
+"w": [
+[
+"Pero",
+49.353
+],
+[
+"en",
+49.52
+],
+[
+"seco,",
+49.72
+],
+[
+"cada",
+50.18
+],
+[
+"dibujo",
+50.56
+],
+[
+"es",
+51.18
+],
+[
+"goma",
+51.32
+],
+[
+"que",
+51.58
+],
+[
+"*no",
+51.82
+],
+[
+"toca*",
+51.96
+],
+[
+"el",
+52.16
+],
+[
+"piso.",
+52.36
+]
+]
+},
+{
+"id": "e_lisa",
+"who": "milo",
+"text": "La mía tocaba *entera*. Por eso agarraba *más*.",
+"t": 53.12,
+"voice": 2.694,
+"dur": 3.0333,
+"mood": "heroe",
+"w": [
+[
+"La",
+53.12
+],
+[
+"mía",
+53.26
+],
+[
+"tocaba",
+53.46
+],
+[
+"*entera*.",
+53.88
+],
+[
+"Por",
+54.6
+],
+[
+"eso",
+54.76
+],
+[
+"agarraba",
+54.96
+],
+[
+"*más*.",
+55.42
+]
+]
+},
+{
+"id": "e_curva",
+"who": "milo",
+"text": "Última curva. Ramiro se abrió... y yo me metí por *adentro*.",
+"t": 56.1533,
+"voice": 3.87,
+"dur": 4.3667,
+"mood": "pelea",
+"w": [
+[
+"Última",
+56.153
+],
+[
+"curva.",
+56.46
+],
+[
+"Ramiro",
+56.9
+],
+[
+"se",
+57.76
+],
+[
+"abrió...",
+57.9
+],
+[
+"y",
+58.18
+],
+[
+"yo",
+58.56
+],
+[
+"me",
+58.8
+],
+[
+"metí",
+58.94
+],
+[
+"por",
+59.26
+],
+[
+"*adentro*.",
+59.48
+]
+]
+},
+{
+"id": "e_gana",
+"who": "milo",
+"text": "¡Primero! ¡Con rosquilla y *todo*!",
+"t": 60.52,
+"voice": 2.084,
+"dur": 2.7,
+"mood": "rey",
+"w": [
+[
+"¡Primero!",
+60.52
+],
+[
+"¡Con",
+61.3
+],
+[
+"rosquilla",
+61.42
+],
+[
+"y",
+61.98
+],
+[
+"*todo*!",
+62.1
+]
+]
+},
+{
+"id": "e_noche",
+"who": "milo",
+"text": "Esa noche, golpearon la puerta del *taller*.",
+"t": 63.22,
+"voice": 2.692,
+"dur": 3.0333,
+"mood": "misterio",
+"w": [
+[
+"Esa",
+63.22
+],
+[
+"noche,",
+63.48
+],
+[
+"golpearon",
+63.74
+],
+[
+"la",
+64.64
+],
+[
+"puerta",
+64.82
+],
+[
+"del",
+65.12
+],
+[
+"*taller*.",
+65.46
+]
+]
+},
+{
+"id": "e_rami",
+"who": "ramiro",
+"text": "Ey, campeón... yo también lijé las *mías*.",
+"t": 66.2533,
+"voice": 2.41,
+"dur": 2.9,
+"mood": "feliz",
+"w": [
+[
+"Ey,",
+66.253
+],
+[
+"campeón...",
+66.54
+],
+[
+"yo",
+67.28
+],
+[
+"también",
+67.38
+],
+[
+"lijé",
+67.7
+],
+[
+"las",
+68.0
+],
+[
+"*mías*.",
+68.16
+]
+]
+},
+{
+"id": "e_final",
+"who": "milo",
+"text": "Y justo ahí... empezó a *llover*.",
+"t": 69.1533,
+"voice": 1.987,
+"dur": 4.9,
+"mood": "nada",
+"w": [
+[
+"Y",
+69.153
+],
+[
+"justo",
+69.28
+],
+[
+"ahí...",
+69.54
+],
+[
+"empezó",
+69.86
+],
+[
+"a",
+70.58
+],
+[
+"*llover*.",
+70.72
+]
+]
+}
+]

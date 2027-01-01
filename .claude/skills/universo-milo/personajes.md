@@ -114,5 +114,7 @@ Personajes de Pueblo Fama (`web/ciudad.js`; lámina `laminas/pueblo-fama.jpg`): 
 
 Cámara: el usuario pidió que se mueva y que no esté siempre de frente, y pueblos grandes con las cosas separadas. Usarlo en las historias nuevas.
 
+Autos de carrera (`web/pista.js`; lámina `laminas/carrera.jpg`): Milo, celeste con parches, número 7 y una rosquilla rosa en la trompa; Ramiro, dorado, número 1. Los dos con antiparras. El taller "Papá e hijo" es de la familia de Milo.
+
 ## Voces
 Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a ninguna persona real. Intensidad y ritmo de cada una: diccionario `CF` en `motor/tts.py`.
