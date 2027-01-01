@@ -1,0 +1,929 @@
+[
+{
+"id": "d_gancho",
+"who": "milo",
+"text": "En este pueblo, todos saben qué día se van a hacer *famosos*. Y el mío, es *hoy*.",
+"t": 0.12,
+"voice": 4.639,
+"dur": 4.9333,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.24
+],
+[
+"pueblo,",
+0.44
+],
+[
+"todos",
+0.76
+],
+[
+"saben",
+1.16
+],
+[
+"qué",
+1.64
+],
+[
+"día",
+1.91
+],
+[
+"se",
+2.18
+],
+[
+"van",
+2.36
+],
+[
+"a",
+2.5
+],
+[
+"hacer",
+2.6
+],
+[
+"*famosos*.",
+2.8
+],
+[
+"Y",
+3.36
+],
+[
+"el",
+3.7
+],
+[
+"mío,",
+3.84
+],
+[
+"es",
+4.2
+],
+[
+"*hoy*.",
+4.46
+]
+]
+},
+{
+"id": "d_fecha",
+"who": "milo",
+"text": "La fecha te sale en la muñeca, el día que *nacés*.",
+"t": 5.0533,
+"voice": 3.349,
+"dur": 3.6,
+"mood": "misterio",
+"w": [
+[
+"La",
+5.053
+],
+[
+"fecha",
+5.18
+],
+[
+"te",
+5.6
+],
+[
+"sale",
+5.76
+],
+[
+"en",
+6.02
+],
+[
+"la",
+6.14
+],
+[
+"muñeca,",
+6.24
+],
+[
+"el",
+7.14
+],
+[
+"día",
+7.3
+],
+[
+"que",
+7.56
+],
+[
+"*nacés*.",
+7.74
+]
+]
+},
+{
+"id": "d_pan",
+"who": "milo",
+"text": "El panadero hizo un pan de diez metros. *Famoso*.",
+"t": 8.6533,
+"voice": 3.034,
+"dur": 3.3,
+"mood": "feliz",
+"w": [
+[
+"El",
+8.653
+],
+[
+"panadero",
+8.78
+],
+[
+"hizo",
+9.26
+],
+[
+"un",
+9.66
+],
+[
+"pan",
+9.86
+],
+[
+"de",
+10.02
+],
+[
+"diez",
+10.24
+],
+[
+"metros.",
+10.46
+],
+[
+"*Famoso*.",
+11.1
+]
+]
+},
+{
+"id": "d_torta",
+"who": "milo",
+"text": "La vecina se cayó adentro de una torta. *Famosa* igual.",
+"t": 11.9533,
+"voice": 3.662,
+"dur": 3.9667,
+"mood": "feliz",
+"w": [
+[
+"La",
+11.953
+],
+[
+"vecina",
+12.1
+],
+[
+"se",
+12.44
+],
+[
+"cayó",
+12.68
+],
+[
+"adentro",
+13.06
+],
+[
+"de",
+13.64
+],
+[
+"una",
+13.78
+],
+[
+"torta.",
+13.96
+],
+[
+"*Famosa*",
+14.72
+],
+[
+"igual.",
+15.14
+]
+]
+},
+{
+"id": "d_ramiro",
+"who": "ramiro",
+"text": "¡A mí me tocó a los tres años! ¡Tengo *estatua*!",
+"t": 15.92,
+"voice": 2.802,
+"dur": 3.1667,
+"mood": "feliz",
+"w": [
+[
+"¡A",
+15.92
+],
+[
+"mí",
+16.04
+],
+[
+"me",
+16.18
+],
+[
+"tocó",
+16.32
+],
+[
+"a",
+16.68
+],
+[
+"los",
+16.8
+],
+[
+"tres",
+16.9
+],
+[
+"años!",
+17.12
+],
+[
+"¡Tengo",
+17.78
+],
+[
+"*estatua*!",
+18.04
+]
+]
+},
+{
+"id": "d_listo",
+"who": "milo",
+"text": "Yo me bañé dos veces, me peiné... y me fui a la *plaza*, a esperar.",
+"t": 19.0867,
+"voice": 4.198,
+"dur": 4.5333,
+"mood": "heroe",
+"w": [
+[
+"Yo",
+19.087
+],
+[
+"me",
+19.18
+],
+[
+"bañé",
+19.32
+],
+[
+"dos",
+19.64
+],
+[
+"veces,",
+19.8
+],
+[
+"me",
+20.48
+],
+[
+"peiné...",
+20.58
+],
+[
+"y",
+20.92
+],
+[
+"me",
+21.44
+],
+[
+"fui",
+21.58
+],
+[
+"a",
+21.74
+],
+[
+"la",
+21.86
+],
+[
+"*plaza*,",
+21.96
+],
+[
+"a",
+22.4
+],
+[
+"esperar.",
+22.76
+]
+]
+},
+{
+"id": "d_ahora",
+"who": "milo",
+"text": "¿Ahora? *No*. ¿Ahora? *No*.",
+"t": 23.62,
+"voice": 3.069,
+"dur": 3.5333,
+"mood": "nada",
+"w": [
+[
+"¿Ahora?",
+23.62
+],
+[
+"*No*.",
+24.6
+],
+[
+"¿Ahora?",
+25.54
+],
+[
+"*No*.",
+26.18
+]
+]
+},
+{
+"id": "d_hago",
+"who": "milo",
+"text": "Bailé. Me paré de cabeza. Me tiré a la *fuente*.",
+"t": 27.1533,
+"voice": 2.816,
+"dur": 3.0667,
+"mood": "heroe",
+"w": [
+[
+"Bailé.",
+27.153
+],
+[
+"Me",
+27.74
+],
+[
+"paré",
+27.9
+],
+[
+"de",
+28.18
+],
+[
+"cabeza.",
+28.26
+],
+[
+"Me",
+28.94
+],
+[
+"tiré",
+29.02
+],
+[
+"a",
+29.26
+],
+[
+"la",
+29.36
+],
+[
+"*fuente*.",
+29.46
+]
+]
+},
+{
+"id": "d_nada",
+"who": "milo",
+"text": "No me miró *nadie*. Ni la paloma.",
+"t": 30.22,
+"voice": 1.987,
+"dur": 2.3333,
+"mood": "triste",
+"w": [
+[
+"No",
+30.22
+],
+[
+"me",
+30.36
+],
+[
+"miró",
+30.5
+],
+[
+"*nadie*.",
+30.76
+],
+[
+"Ni",
+31.34
+],
+[
+"la",
+31.52
+],
+[
+"paloma.",
+31.66
+]
+]
+},
+{
+"id": "d_noche",
+"who": "milo",
+"text": "Y se hizo de *noche*.",
+"t": 32.5533,
+"voice": 1.22,
+"dur": 1.5667,
+"mood": "triste",
+"w": [
+[
+"Y",
+32.553
+],
+[
+"se",
+32.7
+],
+[
+"hizo",
+32.82
+],
+[
+"de",
+33.14
+],
+[
+"*noche*.",
+33.28
+]
+]
+},
+{
+"id": "d_sofi",
+"who": "sofi",
+"text": "Milo... te queda un *minuto*.",
+"t": 34.12,
+"voice": 1.731,
+"dur": 2.1333,
+"mood": "triste",
+"w": [
+[
+"Milo...",
+34.12
+],
+[
+"te",
+34.9
+],
+[
+"queda",
+35.09
+],
+[
+"un",
+35.28
+],
+[
+"*minuto*.",
+35.4
+]
+]
+},
+{
+"id": "d_llora",
+"who": "milo",
+"text": "Y ahí, escuché a alguien *llorando*.",
+"t": 36.2533,
+"voice": 2.18,
+"dur": 2.5333,
+"mood": "misterio",
+"w": [
+[
+"Y",
+36.253
+],
+[
+"ahí,",
+36.38
+],
+[
+"escuché",
+36.58
+],
+[
+"a",
+37.36
+],
+[
+"alguien",
+37.48
+],
+[
+"*llorando*.",
+37.72
+]
+]
+},
+{
+"id": "d_nene",
+"who": "milo",
+"text": "Era un nene. Estaba *perdido*.",
+"t": 38.7867,
+"voice": 2.283,
+"dur": 2.5667,
+"mood": "misterio",
+"w": [
+[
+"Era",
+38.787
+],
+[
+"un",
+39.02
+],
+[
+"nene.",
+39.4
+],
+[
+"Estaba",
+40.14
+],
+[
+"*perdido*.",
+40.48
+]
+]
+},
+{
+"id": "d_elige",
+"who": "milo",
+"text": "Mi minuto... o *él*.",
+"t": 41.3533,
+"voice": 1.286,
+"dur": 2.0,
+"mood": "nada",
+"w": [
+[
+"Mi",
+41.353
+],
+[
+"minuto...",
+41.48
+],
+[
+"o",
+41.96
+],
+[
+"*él*.",
+42.32
+]
+]
+},
+{
+"id": "d_corro",
+"who": "milo",
+"text": "Lo subí a mis hombros, y crucé corriendo *todo* el pueblo.",
+"t": 43.3533,
+"voice": 3.374,
+"dur": 4.6667,
+"mood": "epico",
+"w": [
+[
+"Lo",
+43.353
+],
+[
+"subí",
+43.48
+],
+[
+"a",
+43.8
+],
+[
+"mis",
+43.9
+],
+[
+"hombros,",
+44.04
+],
+[
+"y",
+44.48
+],
+[
+"crucé",
+44.82
+],
+[
+"corriendo",
+45.14
+],
+[
+"*todo*",
+45.74
+],
+[
+"el",
+46.04
+],
+[
+"pueblo.",
+46.24
+]
+]
+},
+{
+"id": "d_doce",
+"who": "milo",
+"text": "Dieron las doce. Y mi fecha, se *borró*.",
+"t": 48.02,
+"voice": 2.436,
+"dur": 3.0333,
+"mood": "triste",
+"w": [
+[
+"Dieron",
+48.02
+],
+[
+"las",
+48.26
+],
+[
+"doce.",
+48.52
+],
+[
+"Y",
+48.88
+],
+[
+"mi",
+49.2
+],
+[
+"fecha,",
+49.32
+],
+[
+"se",
+49.74
+],
+[
+"*borró*.",
+50.06
+]
+]
+},
+{
+"id": "d_mama",
+"who": "milo",
+"text": "Pero el nene, encontró a su *mamá*.",
+"t": 51.0533,
+"voice": 2.115,
+"dur": 2.5667,
+"mood": "triste",
+"w": [
+[
+"Pero",
+51.053
+],
+[
+"el",
+51.18
+],
+[
+"nene,",
+51.36
+],
+[
+"encontró",
+51.62
+],
+[
+"a",
+52.4
+],
+[
+"su",
+52.56
+],
+[
+"*mamá*.",
+52.72
+]
+]
+},
+{
+"id": "d_puerta",
+"who": "milo",
+"text": "Al otro día abrí la puerta... y estaba *todo* el pueblo.",
+"t": 53.62,
+"voice": 3.253,
+"dur": 3.7667,
+"mood": "rey",
+"w": [
+[
+"Al",
+53.62
+],
+[
+"otro",
+53.76
+],
+[
+"día",
+53.98
+],
+[
+"abrí",
+54.28
+],
+[
+"la",
+54.68
+],
+[
+"puerta...",
+54.82
+],
+[
+"y",
+55.14
+],
+[
+"estaba",
+55.58
+],
+[
+"*todo*",
+55.88
+],
+[
+"el",
+56.24
+],
+[
+"pueblo.",
+56.42
+]
+]
+},
+{
+"id": "d_filmo",
+"who": "sofi",
+"text": "¡Milo! ¡Alguien te *filmó*!",
+"t": 57.3867,
+"voice": 1.836,
+"dur": 3.0,
+"mood": "rey",
+"w": [
+[
+"¡Milo!",
+57.387
+],
+[
+"¡Alguien",
+58.16
+],
+[
+"te",
+58.46
+],
+[
+"*filmó*!",
+58.66
+]
+]
+},
+{
+"id": "d_foto",
+"who": "ramiro",
+"text": "Ey, famoso... ¿me das una *foto*?",
+"t": 60.3867,
+"voice": 1.867,
+"dur": 2.2333,
+"mood": "feliz",
+"w": [
+[
+"Ey,",
+60.387
+],
+[
+"famoso...",
+60.76
+],
+[
+"¿me",
+61.08
+],
+[
+"das",
+61.46
+],
+[
+"una",
+61.62
+],
+[
+"*foto*?",
+61.76
+]
+]
+},
+{
+"id": "d_final",
+"who": "milo",
+"text": "Y esa noche, en mi muñeca... apareció *otra* fecha.",
+"t": 62.62,
+"voice": 3.219,
+"dur": 4.9333,
+"mood": "misterio",
+"w": [
+[
+"Y",
+62.62
+],
+[
+"esa",
+62.7
+],
+[
+"noche,",
+62.88
+],
+[
+"en",
+63.2
+],
+[
+"mi",
+63.6
+],
+[
+"muñeca...",
+63.7
+],
+[
+"apareció",
+64.2
+],
+[
+"*otra*",
+65.02
+],
+[
+"fecha.",
+65.28
+]
+]
+}
+]

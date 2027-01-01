@@ -110,5 +110,9 @@ Personajes propios de El ninja sin rango: el panadero (`laminas/ninja-panadero.j
 
 Personajes de Villa Coraza (motor: `web/coraza.js` y `web/extra.js`; láminas `laminas/coraza-*.jpg`): el panadero de fuego (`pan`), la vecina de hielo (`veci`), el cartero de rayo (`carte`), el papá de Milo con armadura dorada y un guante gris en la mano izquierda (`papa`, voz `voces/gigante.wav`) y su versión apagada (`papao`), Ollita, un casco abollado con patas (`ollita`), el Coloso (`coloso`) y el gigante de la escoba (`gigante`).
 
+Personajes de Pueblo Fama (`web/ciudad.js`; lámina `laminas/pueblo-fama.jpg`): el nene de campera celeste (`M2.nene`), su mamá de campera fucsia (`M2.mama`), ocho vecinos (`M2.ve0` a `M2.ve7`) y la estatua dorada de Ramiro con chupete (`M2.estatua`). Milo, Sofi y Ramiro van con su ropa de base.
+
+Cámara: el usuario pidió que se mueva y que no esté siempre de frente, y pueblos grandes con las cosas separadas. Usarlo en las historias nuevas.
+
 ## Voces
 Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a ninguna persona real. Intensidad y ritmo de cada una: diccionario `CF` en `motor/tts.py`.
