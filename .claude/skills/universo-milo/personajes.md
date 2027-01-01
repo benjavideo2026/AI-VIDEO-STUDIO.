@@ -95,6 +95,12 @@ El usuario quiere conservar la ropa de base y a la vez ir cambiándola.
 |---|---|---|---|
 | base | Milo, Sofi, Ramiro | Camperas, remeras a rayas y máscaras | La máscara en blanco |
 | base | Teo, Luna, Bruno | Uniforme de la Escuela Dragón | El amuleto oxidado |
+| ninja | Milo | Traje beige remendado, bufanda amarilla, vincha con "?" y un palo. `laminas/ninja-milo.jpg` | El ninja sin rango |
+| ninja, final | Milo | Traje negro y dorado, hombreras y vincha con "F" dorada. `laminas/ninja-milo-f.jpg` | El ninja sin rango, desde el minuto 2:26 |
+| ninja | Sofi | Traje verde azulado, faja y vincha violetas con "B", dos abanicos. `laminas/ninja-sofi.jpg` | El ninja sin rango |
+| ninja | Ramiro | Traje negro y rojo con hombreras, vincha con "A", espada de fuego. `laminas/ninja-ramiro.jpg` | El ninja sin rango |
+
+Personajes propios de esa historia: el panadero (`laminas/ninja-panadero.jpg`, voz `voces/abuelo.wav`), el ninja de rango S, blanco y violeta, con la cara de Milo (`laminas/ninja-rango-s.jpg`) y Ñoqui, un carpincho con vincha amarilla.
 
 ## Voces
 Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a ninguna persona real. Intensidad y ritmo de cada una: diccionario `CF` en `motor/tts.py`.

@@ -4,4 +4,4 @@
 - **Elenco:** Milo, Sofi y Ramiro con vestuario ninja nuevo. Compañero nuevo: Ñoqui, un carpincho.
 - **Público:** se entiende con 10 años. Vertical 1080x1920, unos 2:40 (estimación).
 - **Costo:** $0, todo local.
-- **Estado:** historia y prueba de diseño enviadas; falta aprobación.
+- **Estado:** historia, guion y diseño aprobados por el usuario.

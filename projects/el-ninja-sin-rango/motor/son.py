@@ -144,31 +144,46 @@ def bip(ns=(84,88,91),L=.09):
 def campana():t=tt(2.6);return sum(np.sin(2*np.pi*q*t)*np.exp(-t*k)*g for q,k,g in((220,1.2,1),(262,1.6,.5),(440,2,.6),(554,2.6,.4),(880,4,.25)))*.5
 def agua(D):t=tt(D);return filt(rng.standard_normal(len(t)),[900,5000],'band')*(1+.3*np.sin(2*np.pi*7*t))*np.minimum(1,t*6)*np.minimum(1,(D-t)*6)*.7
 def paf():t=tt(.16);return np.sin(2*np.pi*(220*t+900*t*t))*np.exp(-t*20)
-E=[(pisada(),at('gancho',None,.02),.9),(rugido(1.5,58),at('gancho',None,.05),.35),(servo(.6),at('gancho',None,.3),.3),(sad(),at('gancho','menos',.3),.22),
-(coro([60,64,67,72],2),at('tuerca',None,.1),.2),(ding(),at('tuerca','Villa'),.35),(whoosh(1.3),at('tuerca',None,.6),.4),
-(ding(),at('panadero','pan',-.35),.35),(servo(),at('panadero',None,.1),.25),(prende(.7),at('farolero',None,.3),.2),
-(agua(d('jardinero')-.3),at('jardinero',None,.1),.4),(servo(.4),at('jardinero','también',-.1),.35),(boom(.9),at('raras','tres',-.05),.4),
-(campana(),at('nueve','nueve',-.1),.5),(rumble(d('nueve')-(at('nueve','tiembla')-at('nueve'))),at('nueve','tiembla'),.8),(steps(1.1),at('puerta',None,.2),.25),(boom(.9),at('puerta','puerta'),.4),(servo(.8,70,110),at('quien',None,.2),.3),(boom(1.4),at('quien','construyó',-.1),.5),
-(ding(),at('mascara','diez'),.35),(rise(1),at('mascara','te',-.2),.3),(ding(),at('mascara','máscara'),.35),(whoosh(.35),at('despierta',None,.3),.4),(prende(1),at('despierta','se',-.5),.4),(boom(1.3),at('despierta','despierta',-.2),.7),(crack(),at('despierta','despierta',-.2),.5),(servo(.7),at('despierta','despierta',.2),.35),
-(whoosh(.8),at('sofi','despertó',-.3),.6),(pisada(),at('sofi','despertó',.4),.8),(pop(),at('sofi','veinte'),.5),
-(whoosh(.6),at('titan','Titán',-.5),.6),(pisada(),at('titan','Titán',-.05),1.1),(boom(1.8),at('titan','Titán',-.05),.9),(rugido(1.7,50),at('titan','Titán',.25),.45),(boom(1),at('titan','noventa'),.5),
-(ding()[::-1],at('blanco',None,.2),.15),(sad(),at('blanco','blanco',.1),.25),(pop(),at('abuela','Vieja'),.4),(crack(),at('abuela','rajada'),.35),(pop(),at('abuela','dibujo'),.4),(ding(),at('esperando','esperando'),.4),(latido(),at('esperando','esperando',.3),.5),
-(servo(.5),at('pongo',None,.2),.25),(whoosh(.5),at('pongo',None,.5),.35),(rise(1.2),at('pongo','todo',-.5),.3),(cluck(),at('nada','nada',.35),.22),
-(metal(),at('plato','plato',-.1),.5),(ding(),at('plato','plato'),.3),(laugh(),at('rieron',None,.05),.5),(laugh(),at('rieron',None,.8),.3),(servo(.3,200,500),at('rieron','panadero'),.3),(servo(.3,200,500),at('rieron','panadero',.3),.3),
-(steps(.5),at('basural',None,.2),.25),(metal(),at('basural','basural'),.25),(metal(),at('ojos',None,.5),.3),(crack(),at('ojos','algo'),.25),(bip((72,79,84,91)),at('ojos','ojos',-.1),.55),
-(servo(.3,250,500),at('tornillo',None,.3),.25),(metal(),at('tornillo','tornillo',.2),.45),(pop(),at('tornillo','tornillo',-.1),.4),(pop(),at('pulga','uno'),.45),(bip((84,88,91,96)),at('pulga','Pulga',.15),.6),(ding(),at('pulga','Pulga',.1),.3),
-(apagon(.7),at('miran','frenaban',-.15),.4),(servo(.8,90,160),at('miran','miraban',-.35),.45),(boom(.8),at('miran','miraban'),.35),(apagon(.8),at('pilas','pilas',-.1),.3),(sad(),at('pilas','pilas',.15),.15),
-(campana(),at('tiembla','nueve'),.4),(rumble(2),at('tiembla','tiembla'),.7),(bip((60,61,60,61,60,61)),at('tiembla','Pulga'),.4),
-(rugido(1.6,46),at('ramiro','Ramiro'),.45),(servo(1.1,70,260),at('aplasta',None,.1),.5),(rugido(1.2,55),at('aplasta','aplastá'),.3),(servo(d('puno'),60,200),at('puno'),.45),(rise(1.5),at('puno','grande',-.3),.35),
-(rise(1.2),at('basta','grité',-.6),.35),(boom(2),at('basta','basta',-.1),1),(whoosh(1.2),at('basta','basta',-.1),.8),(coro([62,69,74,77],1.6),at('basta','basta'),.35),(apagon(1.5),at('apago','apagó',-.35),.9),(pisada(),at('apago','apagó',.35),.6),
-(apagon(.8),at('todos','panadero'),.6),(apagon(.8),at('todos','farolero'),.6),(apagon(1.6),at('todos','Todos'),.8),(boom(1.5),at('todos','pueblo'),.5),
-(rise(1),at('poder','Era',-.9),.35),(boom(1.8),at('poder','Era',-.2),.8),(coro([62,65,69,74],3),at('poder','Era',-.1),.5),(prende(1),at('poder','poder',-.5),.45),(prende(1),at('poder','todas'),.45),(ding(),at('poder','demás'),.5),
-(chatter(),at('reloj',None,.3),.35),(campana(),at('reloj','nueve',-.05),.9),(campana(),at('corre',None,.6),.5),(steps(1.5),at('corre',None,.1),.4),(bip((84,91)),at('corre',None,.5),.4),(metal(),at('corre','tamaño',-.1),.6),(prende(1.1),at('corre','tamaño',-.1),.6),(boom(1.6),at('corre','tamaño'),.7),
-(rumble(d('temblo')),at('temblo'),1),(crack(),at('temblo','tembló'),.6),(boom(1.6),at('temblo','paró'),.8),(rumble(d('sube')),at('sube'),1),(boom(1.2),at('sube','subieron'),.6),(boom(1.2),at('sube','subió'),.6),(boom(2.4),at('sube','Todo',-.1),1),(servo(1.9,45,120),at('sube','Todo'),.6),(rugido(2.2,40),at('sube','Todo',.1),.4),
-(bip((91,91,91),.16),at('antena','antena'),.45),(bip((91,91,91),.16),at('antena','antena',.5),.3),(boom(1),at('antena','antena',-.2),.6),(boom(2),at('gigante','gigante',-.2),.9),(rugido(2.4,38),at('gigante','gigante',-.1),.5),(coro([62,69,74,78],3),at('gigante','gigante'),.5),(bip((84,88,91,96)),at('gigante','corazón',.3),.5),
-(servo(1.8,40,90),at('mano',None,.1),.6),(whoosh(1.5),at('mano','nubes',-.6),.5),(boom(1.6),at('otro','otro',-.1),.7),(rumble(d('montana')),at('montana'),.7),(boom(2.4),at('montana','ojos',-.45),1),(rugido(2,36),at('montana','ojos',-.2),.55),(pisada(),at('parte2',None,.02),1),(boom(2),at('parte2'),.8),(rugido(3,40),at('parte2',None,.4),.75),(servo(1.5,50,120),at('parte2',None,1.4),.4)]
-E+=[(paf(),at('panadero','pan',-.3+i*.42),.55) for i in range(4)]+[(bip((76+i*2,)),at('farolero','luces',-.4+i*.13),.45) for i in range(8)]
-E+=[(pisada(),at('miran')+k,.45) for k in np.arange(.2,at('miran','frenaban')-at('miran')-.2,.75)]+[(pisada(),at('ramiro','apareció')+.45*k,.9) for k in range(4)]+[(latido(),at('gigante','Pulga')+.55*k,.9) for k in range(5)]
+def gongazo(D=4):t=tt(D);return np.tanh(sum(np.sin(2*np.pi*q*t*(1+.004*np.exp(-t*3)))*np.exp(-t*k)*g for q,k,g in((62,.7,1),(93,.9,.8),(147,1.1,.7),(208,1.5,.5),(311,2,.4),(467,2.8,.3),(733,4,.2)))*.8+filt(rng.standard_normal(len(t)),[1500,6000],'band')*np.exp(-t*3)*.25)
+def golpe():t=tt(.22);return np.sin(2*np.pi*(170*t-260*t*t))*np.exp(-t*22)+filt(rng.standard_normal(len(t)),[700,3000],'band')*np.exp(-t*60)*.8
+def fantasma(D=1.2):t=tt(D);f=180+90*np.sin(2*np.pi*.8*t)+12*np.sin(2*np.pi*5*t);return (np.sin(2*np.pi*np.cumsum(f)/sr)*.4+filt(rng.standard_normal(len(t)),[250,900],'band')*.9)*np.sin(np.pi*t/D)**1.5
+def grillos(D):t=tt(D);return np.sin(2*np.pi*4300*t)*(np.sin(2*np.pi*22*t)>0)*(np.sin(2*np.pi*1.7*t)>.2)*np.minimum(1,t*3)*np.minimum(1,(D-t)*3)*.12
+def pajaros(D):
+    o=np.zeros(int(D*sr)+sr//2)
+    for k in range(int(D*1.6)):x=chirp()*(.2+.25*rng.random());a=int(rng.random()*D*sr);o[a:a+len(x)]+=x[:len(o)-a]
+    return o*.5
+w=whoosh
+E=[(boom(1.2),at('gancho',None,.3),.7),(w(.6),at('gancho',None,.02),.5),(metal(),at('gancho','ninjas'),.3),(sad(),at('gancho','menos',.35),.22),
+(w(1.6),at('farol',None,.1),.4),(ding(),at('farol','Villa'),.35),(prende(1),at('farol','noche',-.3),.35),(ding(),at('farol','bueno'),.25),
+(pop(),at('rango','rango'),.45),(metal(),at('rango','arma',-.05),.55),(ding(),at('panadero','F'),.3),
+(ding(),at('peluquera','D'),.3),(w(.3),at('peluquera','segundo',-.35),.7),(metal(),at('peluquera','segundo',-.25),.55),(crack(),at('peluquera','remera',-.15),.5),
+(ding(),at('cartero','C'),.3),(w(.3),at('cartero','ventana',-.3),.5),(w(.3),at('cartero','ventana',-.02),.5),(crack(),at('cartero','cerrada',-.12),.9),(boom(.7),at('cartero','cerrada',-.12),.35),
+(boom(.9),at('raras','tres',-.05),.4),(gongazo(2.5),at('gong','gong',-.1),.25),(pop(),at('gong','tocarlo'),.3),(apagon(.8),at('apaga','farol',-.05),.5),(puff(),at('apaga','farol',-.02),.35),(boom(.9),at('nunca','nunca',-.1),.4),
+(campana(),at('diez','campana',-.1),.9),(rise(1),at('diez','desbloquea',-.2),.35),(pop(),at('diez','rango'),.45),(metal(),at('diez','arma'),.5),(ding(),at('diez','traje'),.45),
+(ding(),at('sofi','B'),.35),(metal(),at('sofi','dos',-.1),.3),(w(1.1,1800),at('sofi','viento',-.5),.9),(ding(),at('ramiroa','A'),.3),(fire(1.4),at('ramiroa','Con',-.1),.9),(boom(1.2),at('ramiroa','Con',-.1),.5),
+(rise(.9),at('palo',None,.05),.3),(w(.3),at('palo','palo',-.45),.4),(golpe(),at('palo','palo',-.1),.9),(sad(),at('palo','palo',.3),.25),(ding()[::-1],at('pregunta','pregunta',-.5),.2),
+(laugh(),at('barrer','barrer',.1),.4),(laugh(),at('rieron',None,.05),.55),(laugh(),at('rieron',None,.7),.25),
+(grillos(d('selva')),at('selva'),.5),(pajaros(d('arbol')+d('noqui')+d('troncos')),at('arbol'),.35),(pajaros(d('pan')+d('caia')),at('pan'),.35),
+(golpe(),at('arbol','pegué',.15),1.1),(w(.3),at('arbol','pegué',-.05),.4),(golpe(),at('arbol','pegó',.37),1.2),(bip((88,84,88,84,88)),at('arbol','pegó',.5),.3),
+(pop(),at('noqui','Ñoqui'),.45),(boom(.8),at('noqui','nada',-.25),.6),(cluck(),at('noqui','nada',.3),.2),
+(agua(d('cascada')),at('cascada'),.55),(pop(),at('cascada','gota',-.5),.35),(pop(),at('cascada','gota',-.2),.3),(ding(),at('pan','pan',-.3),.35),(chirp(),at('caia','caía'),.3),
+(boom(1.4),at('cien',None,.1),.6),(latido(),at('mira','Queda'),.7),(latido(),at('mira','prendido',-.3),.7),(boom(1),at('escobita',None,.33),.8),(fire(d('escobita')),at('escobita',None,.2),.5),
+(fire(1.5),at('ultimo'),.5),(chatter(),at('ultimo','justo'),.2),(apagon(1.5),at('ultimo','último',-.05),1),(boom(1.6),at('ultimo','último',.05),.6),
+(fantasma(1.8),at('sombras',None,.2),.8),(rugido(1.6,44),at('sombras','sombras',-.3),.4),(w(.35),at('largo','pegó',-.05),.6),(fire(.6),at('largo','pegó'),.5),(w(.4),at('largo','pasó',-.15),.7),(fantasma(.9),at('largo','pasó'),.6),
+(fantasma(1.1),at('cerrados',None,.1),.4),(bip((96,),.2),at('cerrados','cerrados',-.2),.3),
+(w(.9),at('freno','todas',-.5),.6),(boom(1.2),at('freno','todas',-.05),.8),(golpe(),at('salve',None,.5),1),(puff(),at('salve',None,.52),.6),(golpe(),at('salve','también',.15),1),(puff(),at('salve','también',.17),.6),
+(fantasma(1.8),at('muchas',None,.05),.7),(rumble(d('muchas')),at('muchas'),.7),(rise(.5),at('mango','sacó',-.3),.3),(pop(),at('mango','sacó',.1),.8),(golpe(),at('mango','sacó',.12),.6),
+(ding(),at('cuarenta','palo',-.2),.3),(rise(.8),at('justo','justo',-.95),.4),(golpe(),at('justo','justo',-.2),1.1),(ding(),at('justo','justo',-.15),.5),(coro([62,69,74,77],1.8),at('justo','justo',-.15),.45),(boom(1.5),at('justo','justo',-.2),.6),
+(boom(1.2),at('fundador','Fundador',-.35),.6),(coro([62,65,69,74],2),at('fundador','Fundador',-.3),.4),
+(steps(.7),at('corri',None,.02),.5),(w(.7),at('corri','Salté',-.1),.7),(rise(1.1),at('corri','todo',-1.2),.35),(gongazo(4.5),at('corri','todo',-.12),1.9),(boom(2),at('corri','todo',-.12),1),
+(fantasma(1.2)[::-1],at('luces',None,.1),.6),(prende(1),at('luces','prendieron',-.3),.5),(ding(),at('luces','prendieron'),.45),(coro([65,69,72,77],2),at('luces','prendieron'),.4),
+(rise(.8),at('traje',None,.1),.3),(boom(1.2),at('traje','cambió',-.15),.7),(ding(),at('traje','cambió',-.1),.5),(ding(),at('traje','F',-.1),.4),
+(boom(1.2),at('alguien','alguien',-.1),.6),(w(1.4),at('alguien','ninja',-.3),.5),(boom(2),at('rangos','S',-.1),.9),(metal(),at('rangos','S'),.3),(w(.5),at('cara','máscara',-.3),.5),(latido(),at('cara','tenía'),.9),(latido(),at('cara','tenía',.6),.9),(boom(2.2),at('cara','misma',-.2),1),(coro([50,56,62],2),at('cara','misma'),.35),
+(boom(1.6),at('parte2',None,.02),.7),(campana(),at('parte2','próximamente',.3),.5)]
+q=at('panadero','mazo',-.3);E+=[(x,q+(k+.72)/1.55,g) for k in range(int((at('panadero')+d('panadero')-q)*1.55-.72)+1) for x,g in((golpe(),.9),(puff(),.45))]
+E+=[(x,at('freno',k,o),g) for k,o in(('una',.05),('dos',.05),('todas',-.05)) for x,g in((golpe(),1),(puff(),.7),(w(.25),.5))]
+E+=[(golpe(),at('troncos','caí',-.2+.42*k+.26),.9) for k in range(3)]+[(w(.3),at('troncos',None,.05+(at('troncos','caí',-.2)-at('troncos'))/3*k),.35) for k in range(3)]
+E+=[(pop(),at('largo',None,.02),.0)]
 for x,t,g in E:add(F,x,t,g)
 w=wave.open('a/voz.wav');v=np.frombuffer(w.readframes(10**9),np.int16)/32768;V=np.zeros(N);V[:min(N,len(v))]=v[:N]
 env=filt(np.abs(V),6);duck=1-.5*np.clip(env/.08,0,1)

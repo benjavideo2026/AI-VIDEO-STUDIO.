@@ -1,4 +1,4 @@
-# 03-guion (propuesta, falta aprobación)
+# 03-guion (aprobado)
 
 | # | Voz | Texto |
 |---|---|---|

@@ -1,6 +1,6 @@
 {
   "nombre": "El ninja sin rango",
-  "etapa": "03-guion",
-  "completadas": ["00-brief", "02-historia"],
-  "nota": "Historia, guion y prueba de diseño listos; falta aprobación del usuario"
+  "etapa": "06-generacion",
+  "completadas": ["00-brief", "02-historia", "03-guion", "04-storyboard", "07-voz", "08-sonido"],
+  "nota": "Aprobado por el usuario. Voces, sonido y escenas listos; render final en curso"
 }

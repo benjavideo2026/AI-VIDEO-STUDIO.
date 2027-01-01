@@ -44,6 +44,7 @@ export function face(e,open,o={}){const br=o.brow??'#3a2416',iris=o.iris??'#3b2a
  const oval=(w,h,y=378)=>{g.fillStyle='#6b1420';g.beginPath();g.ellipse(256,y,w,h,0,0,7);g.fill();g.fillStyle='#f0727f';g.beginPath();g.ellipse(256,y+h*.5,w*.62,h*.36,0,0,7);g.fill();g.strokeStyle=K;g.lineWidth=8;g.beginPath();g.ellipse(256,y,w,h,0,0,7);g.stroke()};
  if(e=='happy'){eye();brow(6,2,166);open?grin(54,352,50):smile()}
  if(e=='blink'){X.forEach(x=>L(K,11,x-36,248,x,268,x+36,248));brow(6,2,172);smile()}
+ if(e=='zen'){X.forEach(x=>L(K,11,x-36,240,x,262,x+36,240));brow(-4,8,172);L(K,10,226,376,256,380,286,376)}
  if(e=='laugh'){X.forEach(x=>L(K,13,x-38,258,x,206,x+38,258));brow(8,0,160);grin(70,336,open?92:76)}
  if(e=='smug'){eye(28,30,254);g.fillStyle=o.skin;X.forEach(x=>g.fillRect(x-44,200,88,26));X.forEach(x=>L(K,12,x-40,230,x,222,x+40,230));brow(-14,16,178,19);open?grin(48,358,42):L(K,10,206,378,262,404,316,354)}
  if(e=='sad'){eye(28,38,252);brow(16,-16,172);open?oval(24,16,386):L(K,10,214,394,256,362,298,394);g.fillStyle='#7fd4ff';g.beginPath();g.ellipse(128,312,10,18,0,0,7);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(125,306,3,0,7);g.fill()}

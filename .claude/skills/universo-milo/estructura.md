@@ -1,6 +1,6 @@
 # Estructura que funciona
 
-Sacada de las dos historias guardadas. Dura entre 2:10 y 2:35, con 40 a 44 frases cortas.
+Sacada de las historias guardadas. Dura entre 2:10 y 2:45, con 40 a 45 frases cortas.
 
 1. **Gancho (0 a 3 s):** "En este pueblo, todos tienen un ___... menos yo."
 2. **Mundo:** dos o tres ejemplos graciosos de cómo se usa eso, y dos o tres rarezas que se explican al final.

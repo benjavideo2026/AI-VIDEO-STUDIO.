@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Arma una carpeta de trabajo con el motor, los personajes y sus voces. Gratis, todo local.
 # bash preparar.sh <carpeta nueva> [voz]     "voz" instala también lo necesario para narrar (varios GB)
+# HISTORIA=el-ninja-sin-rango usa el motor de esa historia (incluye todo lo anterior)
 set -euo pipefail
-K="$(cd "$(dirname "$0")" && pwd)"; M="$K/../../../projects/la-mascara-en-blanco/motor"; D="${1:?falta la carpeta}"
+K="$(cd "$(dirname "$0")" && pwd)"; M="$K/../../../projects/${HISTORIA:-la-mascara-en-blanco}/motor"; D="${1:?falta la carpeta}"
 [ -e "$D" ] && { echo "Ya existe: $D"; exit 1; }
 mkdir -p "$D/a"; cp -r "$M/." "$D/"; cp "$K/laminas.js" "$D/"; cd "$D"
 # nombres de archivo que espera tts.py

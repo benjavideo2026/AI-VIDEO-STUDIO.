@@ -1,8 +1,8 @@
 import json,subprocess,wave,numpy as np
 from lines import LINES
 sr=44100;t=.12;T=[];V=[]
-G=dict(milo=1,ramiro=1,nona=1.05,sofi=1,gigante=1.15)
-FX={'gigante':'asubboost=dry=.9:wet=.5,highpass=f=40,equalizer=f=110:t=q:w=1:g=4,aecho=.85:.7:60|130:.28|.16','nona':'highpass=f=60,equalizer=f=180:t=q:w=1:g=2,aecho=.9:.5:28:.08','milo':'highpass=f=75,equalizer=f=3200:t=q:w=1.2:g=2.5','ramiro':'highpass=f=90,equalizer=f=2500:t=q:w=1:g=2','sofi':'highpass=f=130,equalizer=f=3500:t=q:w=1:g=1.5'}
+G=dict(milo=1,ramiro=1,nona=1.05,sofi=1,gigante=1.15,panadero=1.05)
+FX={'panadero':'highpass=f=60,equalizer=f=180:t=q:w=1:g=2,aecho=.9:.5:28:.07','gigante':'asubboost=dry=.9:wet=.5,highpass=f=40,equalizer=f=110:t=q:w=1:g=4,aecho=.85:.7:60|130:.28|.16','nona':'highpass=f=60,equalizer=f=180:t=q:w=1:g=2,aecho=.9:.5:28:.08','milo':'highpass=f=75,equalizer=f=3200:t=q:w=1.2:g=2.5','ramiro':'highpass=f=90,equalizer=f=2500:t=q:w=1:g=2','sofi':'highpass=f=130,equalizer=f=3500:t=q:w=1:g=1.5'}
 for id,w,x,p,m in LINES:
     q=json.load(open(f't/{id}.json'));L=len(x.replace('*',''))
     def dec(fx):
@@ -10,7 +10,7 @@ for id,w,x,p,m in LINES:
     a=dec('anull');h=441;e=np.sqrt(np.convolve(a**2,np.ones(h)/h,'same'));th=e.max()*.03
     i0=max(0,np.argmax(e>th)/sr-.03);fin=min(len(a)/sr,q['b']+.45);on=np.where(e[:int(fin*sr)]>th)[0];i1=on[-1]/sr+.08
     meta=15.6 if m in('triste','misterio','miedo','nada') else 16.6
-    if w in('nona','gigante'):meta=13.5
+    if w in('nona','gigante','panadero'):meta=13.5
     k=min(1.08,max(.84,meta/(L/(i1-i0))));k=min(k,1.0) if L/(i1-i0)>12 else k
     y=dec(f'atrim={i0}:{i1},asetpts=PTS-STARTPTS,rubberband=tempo={k}:pitchq=quality:formant=preserved,{FX[w]},acompressor=threshold=-20dB:ratio=3:attack=6:release=120').copy()
     r=np.sqrt((y[np.abs(y)>.01]**2).mean());y*=.12*G[w]/r;f=int(.012*sr);y[:f]*=np.linspace(0,1,f);y[-f:]*=np.linspace(1,0,f)
