@@ -1,65 +1,55 @@
-# 02-historia: Menos yo
+# 02-historia: Menos yo (v2, poderes)
 
 Responsable: scriptwriter. Skill: story-development.
 
 | Premisa | Personajes | Gancho | Estructura | Giro |
 |---|---|---|---|---|
-| Un panadero sin nombre quiere saber por qué es distinto, pero solo puede decir una frase; si no logra decir otra, pierde a su única amiga. | El panadero (narrador), Luna. Antagonista: el cierre del juego. | Todos tienen un nombre flotando sobre la cabeza, menos él. | Inicio, escalada, giro, resolución | Él no es un jugador: es un personaje del juego. |
+| Un chico sin poderes quiere un lugar en su pueblo; lo echan, y tiene que decidir si vuelve a salvar a los que se burlaron. | Teo (narrador), Luna, Bruno. Antagonista: el rechazo del pueblo y el meteorito. | Todos tienen poderes, menos él. | Inicio, escalada, giro, resolución | Él es la fuente de los poderes de todos. |
 
 ## Historia (texto para narrar)
 
-En este pueblo todos tienen un nombre flotando sobre la cabeza... menos yo.
+En este pueblo todos tienen poderes... menos yo.
 
-Yo vendo pan. Todos los días, en la misma esquina.
-Y cada vez que alguien se acerca, digo lo mismo:
-"¡Buen día! ¿Querés pan?"
+Mi vecina vuela. El panadero tira fuego por las manos. Hasta el perro se hace invisible.
+Y todos llevan su nivel flotando sobre la cabeza. Nivel 50. Nivel 80.
+¿El mío? Cero.
 
-Una vez quise decir otra cosa. No me salió.
+Bruno, nivel 99, me lo recordaba todos los días: "Correte, Cero."
+La única que me defendía era Luna. Su poder era una chispita, apenas una luz en el dedo.
+"Qué raro", me decía. "Cuando estoy con vos, brilla más."
 
-La gente de acá es rara. Corren, saltan, se ríen... y de golpe desaparecen en el aire.
-Nadie se asusta. Solo yo.
+Una vez me enfermé y falté a la escuela. Ese día nadie pudo volar. Le echaron la culpa al viento.
 
-Nadie me habla, tampoco. Excepto Luna.
-Luna viene todas las tardes, se sienta al lado mío y me cuenta cosas.
-"Estoy armando mi propio pueblo", me dijo. "Le falta una panadería."
+Hasta que llegó el torneo. Bruno me señaló delante de todos:
+"Acá no hay lugar para un cero."
+Nadie dijo nada. Así que agarré mi mochila y me fui.
 
-Pero un día, en el cielo apareció un cartel:
-"ESTE JUEGO CIERRA EN 10 MINUTOS."
+Crucé el puente... y escuché los gritos.
+Un meteorito gigante caía directo hacia el pueblo.
+Bruno saltó para frenarlo. Y se cayó al piso.
+Los niveles de todos empezaron a bajar. 80. 40. 10. Cero.
 
-¿Juego?
+La chispa de Luna. El día que falté. El puente.
+No era el viento. Era yo.
 
-Todos empezaron a desaparecer. Uno por uno.
-Corrí hasta el puente para irme con ellos. Choqué contra una pared que no se veía.
-Y ahí lo entendí.
-Ellos eran jugadores. Yo era parte del juego.
+Podía seguir caminando. Nadie me iba a culpar.
+Pero volví corriendo.
 
-Luna llegó cuando faltaba un minuto.
-"Vine a despedirme", me dijo.
-Abrí la boca, y salió lo de siempre:
-"Buen día... ¿Querés...?"
-No. Esta vez no. Apreté los dientes y empujé con todo.
-"...¿Querés... llevarme?"
+Con cada paso, los números subían.
+Le di la mano a Luna. Su chispita explotó en un rayo enorme, y el meteorito se hizo polvo.
 
-Luna se quedó helada.
-Tres. Dos. Uno.
-Negro.
+Silencio. Todos miraban arriba de mi cabeza.
+Mi cero se estaba doblando. Giró... y se convirtió en un infinito.
 
-...
-
-Abrí los ojos. Otra esquina. Otro sol. Olor a pan.
-Y Luna, sonriendo: "Bienvenido a mi pueblo. Mirá para arriba."
-
-Miré. Había algo flotando sobre mi cabeza.
-
-En este pueblo todos tienen un nombre.
-Ahora yo también.
+En este pueblo todos tienen poderes...
+gracias a mí.
 
 ## Pistas sembradas
-- Repite una sola frase y no puede decir otra: es un personaje programado.
-- La gente desaparece en el aire sin que nadie se asuste: se desconectan.
-- Luna arma su propio pueblo y le falta una panadería: permite el final.
+- La chispa de Luna brilla más cerca de Teo.
+- El día que Teo falta, nadie puede volar.
+- El nivel cero se muestra desde el principio y al final se transforma en infinito.
 
 ## Notas
-- Decisión del protagonista: romper su frase y pedir que lo lleven.
-- Nombre final sugerido en pantalla: "Miga". No se narra, se ve.
+- Decisión del protagonista: volver a ayudar a quienes lo echaron.
 - Personajes y pueblo originales; estética de bloques, sin logos.
+- La versión anterior está en `02-historia-v1-panadero.md`.
