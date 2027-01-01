@@ -1,11 +1,14 @@
 {
   "nombre": "Menos yo",
-  "etapa": "09-edicion",
+  "etapa": "11-entrega",
   "completadas": [
     "02-historia",
     "03-guion",
+    "06-generacion",
     "07-voz",
-    "08-sonido"
+    "08-sonido",
+    "09-edicion",
+    "10-qa"
   ],
-  "nota": "Render 1080x1920 en curso; falta mezclar audio y QA"
+  "nota": "Parte 1 entregada; falta opinión del usuario"
 }
