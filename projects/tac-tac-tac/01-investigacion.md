@@ -1,6 +1,3 @@
 # 01-investigacion
 
-Responsable: researcher. Skill: factual-research.
-
-| Afirmación | Estado | Fuente | Fecha |
-|---|---|---|---|
+Análisis de reels y prompts virales: `docs/reels-virales.md`. La historia es ficción, sin datos reales que verificar.

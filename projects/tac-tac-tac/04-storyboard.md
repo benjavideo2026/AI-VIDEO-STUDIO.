@@ -1,6 +1,3 @@
 # 04-storyboard
 
-Responsable: storyboard-artist. Skill: storyboard-shotlist.
-
-| ID | Encuadre | Movimiento | Acción | Luz | Duración | Referencia |
-|---|---|---|---|---|---|---|
+22 escenas, una por línea de guion. Encuadre, cámara y acción: `../el-guante-gris/motor/` `web/escenas2.js`. Tiempos: `timeline2.json`.

@@ -6,7 +6,7 @@ def eco(x,n=3,dl=.19,a=.38):
     return o
 E=[(w(.5),at('b_gancho',None,.02),.5),(boom(.8),at('b_gancho',None,.28),.5),(metal(),at('b_gancho',None,.4),.5),(bip((84,88)),at('b_gancho','compran'),.4),(sad(),at('b_gancho','menos',.3),.22),
 (ding(),at('b_partes','fragmentos',-.1),.45),(bip((91,91,96),.07),at('b_partes','fortuna',-.3),.5),(rise(.6),at('b_ramiro',None,.05),.3),(ding(),at('b_ramiro','mil',-.1),.6),(metal(),at('b_ramiro','mil'),.4),(laugh(),at('b_ramiro','papá',.2),.25),
-(pop(),at('b_pico','pico',-.1),.6),(steps(.9),at('b_pico','mina',-.5),.6),(fantasma(1.4),at('b_pico','mina',-.3),.35),(ding(),at('b_uno','solo',-.1),.3),(sad(),at('b_uno','miga',.1),.25),(laugh(),at('b_una',None,d('b_una')-.55),.6),
+(pop(),at('b_pico','pico',-.1),.6),(steps(.9),at('b_pico','mina',-.5),.6),(fantasma(1.4),at('b_pico','mina',-.3),.35),(ding(),at('b_uno','solo',-.1),.3),(sad(),at('b_uno','hormiga',.1),.25),(laugh(),at('b_una',None,d('b_una')-.55),.6),
 (laugh(),at('b_fiesta',None,.1),.35),(agua(at('b_nevo','Nevó')-at('b_nevo')),at('b_nevo'),.5),(fantasma(1.2),at('b_nevo','Nevó'),.5),(ice(),at('b_nevo','congeló',-.15),.9),(chatter(),at('b_nevo','nariz'),.5),
 (campana(),at('b_sofi','Coliseo',-.1),.4),(ding(),at('b_dias',None,.05),.35),(coro([57,60,64,69],2.2),at('b_dias',None,.3),.3),(rise(.5),at('b_fea',None,.1),.3),(metal(),at('b_fea','fea',-.1),.7),(pop(),at('b_fea','fea',.28),.5),(sad(),at('b_fea','fea',.3),.22),
 (campana(),at('b_millon',None,.02),.5),(ding(),at('b_millon','millón',-.1),.6),(rise(.6),at('b_golpe',None,.05),.4),(w(.35),at('b_golpe','todo',-.25),.9),(boom(1.8),at('b_golpe','todo',-.05),1.2),(golpe(),at('b_golpe','todo',-.05),1.1),

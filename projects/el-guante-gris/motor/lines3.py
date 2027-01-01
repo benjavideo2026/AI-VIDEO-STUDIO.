@@ -15,7 +15,7 @@ LINES=[
 ('c_dibujo','milo','No era una grieta. ¡Era un *dibujo*!',.3,'rey'),
 ('c_falto','milo','Y me faltaba barrer... un *pedacito*.',.35,'nada'),
 ('c_barro2','milo','Barro. Barro. *Barro*.',.3,'epico'),
-('c_abrio','milo','Y se abrió el *piso*.',.5,'epico'),
+('c_abrio','milo','Y se abrió el *piso*.',1.25,'epico'),
 ('c_escoba','milo','Era una armadura *gigante*. Y en la mano, tenía... una *escoba*.',.35,'rey'),
 ('c_huyo','milo','El Coloso la vio... y salió *corriendo*.',.4,'rey'),
 ('c_desent','milo','Tres años, creyeron que yo limpiaba. Y estaba *desenterrando*.',.35,'rey'),

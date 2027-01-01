@@ -1,0 +1,4 @@
+# bash audio.sh video h : cambia solo el sonido del video y de su copia para celular
+F=$1;H=$2;J=$(ffmpeg -hide_banner -i a/mix$H.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p'); g(){ echo "$J" | python3 -c "import json,sys;print(json.load(sys.stdin)['$1'])"; }
+ffmpeg -v error -y -i a/mix$H.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh):offset=$(g target_offset):linear=true,aresample=48000,alimiter=limit=0.79:level=false:attack=2:release=60" -c:a aac -b:a 192k a/f$H.m4a
+for x in "$F" "${F%.mp4}-celular.mp4"; do ffmpeg -v error -y -i "$x" -i a/f$H.m4a -map 0:v -map 1:a -c copy -shortest -movflags +faststart a/tmp$H.mp4 && mv a/tmp$H.mp4 "$x"; done

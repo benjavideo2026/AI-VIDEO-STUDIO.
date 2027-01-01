@@ -1,0 +1,881 @@
+[
+{
+"id": "c_gancho",
+"who": "milo",
+"text": "En este pueblo, todos pelean en el *Coliseo*... menos *yo*.",
+"t": 0.12,
+"voice": 3.313,
+"dur": 3.5,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.24
+],
+[
+"pueblo,",
+0.42
+],
+[
+"todos",
+0.76
+],
+[
+"pelean",
+1.24
+],
+[
+"en",
+1.76
+],
+[
+"el",
+1.92
+],
+[
+"*Coliseo*...",
+2.04
+],
+[
+"menos",
+2.82
+],
+[
+"*yo*.",
+3.04
+]
+]
+},
+{
+"id": "c_barro",
+"who": "milo",
+"text": "Yo... *barro*.",
+"t": 3.62,
+"voice": 0.831,
+"dur": 1.2333,
+"mood": "nada",
+"w": [
+[
+"Yo...",
+3.62
+],
+[
+"*barro*.",
+3.8
+]
+]
+},
+{
+"id": "c_fuego",
+"who": "milo",
+"text": "El panadero pelea con fuego. Y yo barro las *cenizas*.",
+"t": 4.8533,
+"voice": 3.133,
+"dur": 3.3667,
+"mood": "feliz",
+"w": [
+[
+"El",
+4.853
+],
+[
+"panadero",
+5.0
+],
+[
+"pelea",
+5.46
+],
+[
+"con",
+5.84
+],
+[
+"fuego.",
+6.0
+],
+[
+"Y",
+6.3
+],
+[
+"yo",
+6.72
+],
+[
+"barro",
+6.86
+],
+[
+"las",
+7.16
+],
+[
+"*cenizas*.",
+7.32
+]
+]
+},
+{
+"id": "c_hielo",
+"who": "milo",
+"text": "La vecina pelea con hielo. Y yo barro... y me *resbalo*.",
+"t": 8.22,
+"voice": 3.545,
+"dur": 3.9,
+"mood": "feliz",
+"w": [
+[
+"La",
+8.22
+],
+[
+"vecina",
+8.36
+],
+[
+"pelea",
+8.68
+],
+[
+"con",
+9.12
+],
+[
+"hielo.",
+9.38
+],
+[
+"Y",
+9.86
+],
+[
+"yo",
+10.16
+],
+[
+"barro...",
+10.34
+],
+[
+"y",
+10.84
+],
+[
+"me",
+11.08
+],
+[
+"*resbalo*.",
+11.18
+]
+]
+},
+{
+"id": "c_pedacito",
+"who": "ramiro",
+"text": "¡Ey, campeón! ¡Te faltó un *pedacito*!",
+"t": 12.12,
+"voice": 2.755,
+"dur": 3.0667,
+"mood": "triste",
+"w": [
+[
+"¡Ey,",
+12.12
+],
+[
+"campeón!",
+12.42
+],
+[
+"¡Te",
+13.44
+],
+[
+"faltó",
+13.58
+],
+[
+"un",
+14.0
+],
+[
+"*pedacito*!",
+14.12
+]
+]
+},
+{
+"id": "c_rien",
+"who": "milo",
+"text": "Todos se reían. Y yo... barro. Barro. *Barro*.",
+"t": 15.1867,
+"voice": 3.498,
+"dur": 3.7333,
+"mood": "triste",
+"w": [
+[
+"Todos",
+15.187
+],
+[
+"se",
+15.4
+],
+[
+"reían.",
+15.74
+],
+[
+"Y",
+16.58
+],
+[
+"yo...",
+16.68
+],
+[
+"barro.",
+16.96
+],
+[
+"Barro.",
+17.82
+],
+[
+"*Barro*.",
+18.28
+]
+]
+},
+{
+"id": "c_anios",
+"who": "milo",
+"text": "Barrí un año. Barrí *dos*. Barrí *tres*.",
+"t": 18.92,
+"voice": 2.636,
+"dur": 2.9,
+"mood": "heroe",
+"w": [
+[
+"Barrí",
+18.92
+],
+[
+"un",
+19.28
+],
+[
+"año.",
+19.46
+],
+[
+"Barrí",
+20.08
+],
+[
+"*dos*.",
+20.34
+],
+[
+"Barrí",
+20.86
+],
+[
+"*tres*.",
+21.1
+]
+]
+},
+{
+"id": "c_linea",
+"who": "milo",
+"text": "Y abajo de la arena, apareció una *línea*. Después, *otra*.",
+"t": 21.82,
+"voice": 4.029,
+"dur": 4.2667,
+"mood": "misterio",
+"w": [
+[
+"Y",
+21.82
+],
+[
+"abajo",
+21.94
+],
+[
+"de",
+22.18
+],
+[
+"la",
+22.42
+],
+[
+"arena,",
+22.52
+],
+[
+"apareció",
+22.76
+],
+[
+"una",
+23.54
+],
+[
+"*línea*.",
+23.72
+],
+[
+"Después,",
+24.5
+],
+[
+"*otra*.",
+24.9
+]
+]
+},
+{
+"id": "c_grieta",
+"who": "milo",
+"text": "Yo pensé que era una *grieta*.",
+"t": 26.0867,
+"voice": 1.795,
+"dur": 2.1333,
+"mood": "misterio",
+"w": [
+[
+"Yo",
+26.087
+],
+[
+"pensé",
+26.2
+],
+[
+"que",
+26.68
+],
+[
+"era",
+26.88
+],
+[
+"una",
+27.14
+],
+[
+"*grieta*.",
+27.36
+]
+]
+},
+{
+"id": "c_coloso",
+"who": "milo",
+"text": "Hasta que un día, se tapó el sol. Y llegó el *Coloso*.",
+"t": 28.22,
+"voice": 3.333,
+"dur": 3.6667,
+"mood": "miedo",
+"w": [
+[
+"Hasta",
+28.22
+],
+[
+"que",
+28.4
+],
+[
+"un",
+28.66
+],
+[
+"día,",
+28.84
+],
+[
+"se",
+29.1
+],
+[
+"tapó",
+29.54
+],
+[
+"el",
+29.94
+],
+[
+"sol.",
+30.12
+],
+[
+"Y",
+30.32
+],
+[
+"llegó",
+30.68
+],
+[
+"el",
+30.9
+],
+[
+"*Coloso*.",
+31.08
+]
+]
+},
+{
+"id": "c_nada",
+"who": "milo",
+"text": "El panadero le tiró fuego. *Nada*. La vecina, hielo. *Nada*.",
+"t": 31.8867,
+"voice": 3.79,
+"dur": 4.0333,
+"mood": "miedo",
+"w": [
+[
+"El",
+31.887
+],
+[
+"panadero",
+32.02
+],
+[
+"le",
+32.48
+],
+[
+"tiró",
+32.7
+],
+[
+"fuego.",
+32.92
+],
+[
+"*Nada*.",
+33.58
+],
+[
+"La",
+34.18
+],
+[
+"vecina,",
+34.3
+],
+[
+"hielo.",
+34.9
+],
+[
+"*Nada*.",
+35.36
+]
+]
+},
+{
+"id": "c_ramiro",
+"who": "milo",
+"text": "Ramiro le tiró un volcán... y se escondió atrás *mío*.",
+"t": 35.92,
+"voice": 3.333,
+"dur": 3.6667,
+"mood": "miedo",
+"w": [
+[
+"Ramiro",
+35.92
+],
+[
+"le",
+36.44
+],
+[
+"tiró",
+36.62
+],
+[
+"un",
+36.82
+],
+[
+"volcán...",
+36.94
+],
+[
+"y",
+37.38
+],
+[
+"se",
+37.82
+],
+[
+"escondió",
+37.94
+],
+[
+"atrás",
+38.5
+],
+[
+"*mío*.",
+38.78
+]
+]
+},
+{
+"id": "c_piso",
+"who": "sofi",
+"text": "¡Milo! ¡Mirá el *piso*! ¡Desde *arriba*!",
+"t": 39.5867,
+"voice": 2.308,
+"dur": 2.5667,
+"mood": "misterio",
+"w": [
+[
+"¡Milo!",
+39.587
+],
+[
+"¡Mirá",
+40.08
+],
+[
+"el",
+40.26
+],
+[
+"*piso*!",
+40.38
+],
+[
+"¡Desde",
+40.8
+],
+[
+"*arriba*!",
+41.22
+]
+]
+},
+{
+"id": "c_dibujo",
+"who": "milo",
+"text": "No era una grieta. ¡Era un *dibujo*!",
+"t": 42.1533,
+"voice": 2.109,
+"dur": 2.4,
+"mood": "rey",
+"w": [
+[
+"No",
+42.153
+],
+[
+"era",
+42.32
+],
+[
+"una",
+42.5
+],
+[
+"grieta.",
+42.64
+],
+[
+"¡Era",
+43.36
+],
+[
+"un",
+43.5
+],
+[
+"*dibujo*!",
+43.64
+]
+]
+},
+{
+"id": "c_falto",
+"who": "milo",
+"text": "Y me faltaba barrer... un *pedacito*.",
+"t": 44.5533,
+"voice": 2.244,
+"dur": 2.6,
+"mood": "nada",
+"w": [
+[
+"Y",
+44.553
+],
+[
+"me",
+44.6
+],
+[
+"faltaba",
+44.7
+],
+[
+"barrer...",
+45.04
+],
+[
+"un",
+45.36
+],
+[
+"*pedacito*.",
+45.68
+]
+]
+},
+{
+"id": "c_barro2",
+"who": "milo",
+"text": "Barro. Barro. *Barro*.",
+"t": 47.1533,
+"voice": 1.826,
+"dur": 2.1333,
+"mood": "epico",
+"w": [
+[
+"Barro.",
+47.181
+],
+[
+"Barro.",
+47.924
+],
+[
+"*Barro*.",
+48.61
+]
+]
+},
+{
+"id": "c_abrio",
+"who": "milo",
+"text": "Y se abrió el *piso*.",
+"t": 49.2867,
+"voice": 1.145,
+"dur": 2.4,
+"mood": "epico",
+"w": [
+[
+"Y",
+49.287
+],
+[
+"se",
+49.46
+],
+[
+"abrió",
+49.54
+],
+[
+"el",
+49.78
+],
+[
+"*piso*.",
+49.96
+]
+]
+},
+{
+"id": "c_escoba",
+"who": "milo",
+"text": "Era una armadura *gigante*. Y en la mano, tenía... una *escoba*.",
+"t": 51.6867,
+"voice": 3.864,
+"dur": 4.2,
+"mood": "rey",
+"w": [
+[
+"Era",
+51.687
+],
+[
+"una",
+51.94
+],
+[
+"armadura",
+52.2
+],
+[
+"*gigante*.",
+52.6
+],
+[
+"Y",
+53.22
+],
+[
+"en",
+53.58
+],
+[
+"la",
+53.72
+],
+[
+"mano,",
+53.8
+],
+[
+"tenía...",
+54.08
+],
+[
+"una",
+54.64
+],
+[
+"*escoba*.",
+55.08
+]
+]
+},
+{
+"id": "c_huyo",
+"who": "milo",
+"text": "El Coloso la vio... y salió *corriendo*.",
+"t": 55.8867,
+"voice": 2.289,
+"dur": 2.7,
+"mood": "rey",
+"w": [
+[
+"El",
+55.887
+],
+[
+"Coloso",
+56.02
+],
+[
+"la",
+56.4
+],
+[
+"vio...",
+56.6
+],
+[
+"y",
+56.84
+],
+[
+"salió",
+57.08
+],
+[
+"*corriendo*.",
+57.4
+]
+]
+},
+{
+"id": "c_desent",
+"who": "milo",
+"text": "Tres años, creyeron que yo limpiaba. Y estaba *desenterrando*.",
+"t": 58.5867,
+"voice": 3.768,
+"dur": 4.1333,
+"mood": "rey",
+"w": [
+[
+"Tres",
+58.587
+],
+[
+"años,",
+58.76
+],
+[
+"creyeron",
+59.04
+],
+[
+"que",
+59.64
+],
+[
+"yo",
+59.76
+],
+[
+"limpiaba.",
+59.9
+],
+[
+"Y",
+60.44
+],
+[
+"estaba",
+60.96
+],
+[
+"*desenterrando*.",
+61.36
+]
+]
+},
+{
+"id": "c_final",
+"who": "ramiro",
+"text": "Ey, campeón... ¿me enseñás a *barrer*?",
+"t": 62.72,
+"voice": 2.169,
+"dur": 2.6667,
+"mood": "feliz",
+"w": [
+[
+"Ey,",
+62.72
+],
+[
+"campeón...",
+62.92
+],
+[
+"¿me",
+63.76
+],
+[
+"enseñás",
+63.92
+],
+[
+"a",
+64.34
+],
+[
+"*barrer*?",
+64.46
+]
+]
+}
+]

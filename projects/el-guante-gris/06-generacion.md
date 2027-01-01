@@ -1,6 +1,5 @@
 # 06-generacion
 
-Responsable: prompt-engineer. Skill: token-credit-optimization.
+Motor propio (Three.js) en `motor/` (historia 1: `H=1`). Costo: $0. Render 3D a 1000 px de ancho, escalado a 1080; textos a 1080.
 
-| ID | Herramienta | Archivo | Intentos | Aprobado |
-|---|---|---|---|---|
+Poderes, magia y armaduras: EFECTO VISUAL.

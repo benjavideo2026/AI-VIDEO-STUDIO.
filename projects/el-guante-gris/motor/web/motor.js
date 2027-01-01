@@ -113,7 +113,7 @@ let TL=[],ESC={};
 export async function iniciar(){await document.fonts.load('40px Lil');await document.fonts.load('800 40px Pop');
  const pinta=()=>{comp.render();g.setTransform(1,0,0,1,0,0);g.imageSmoothingQuality='high';g.filter='none';g.drawImage(R.domElement,0,0,W,HH);const q=g.createRadialGradient(W/2,HH/2,HH*.32,W/2,HH/2,HH*.64);q.addColorStop(0,'rgba(0,0,0,0)');q.addColorStop(1,'rgba(12,4,24,.34)');g.fillStyle=q;g.fillRect(0,0,W,HH);drawHud()};
  window.prueba=(f)=>{reset(1.3);f();pinta();return cv.toDataURL('image/jpeg',.92).split(',')[1]};
- try{TL=await(await fetch('/timeline'+(Q.get('h')??'')+'.json')).json();ESC=(await import('./escenas'+(Q.get('h')??'')+'.js')).ESC}catch(e){console.log('sin escenas',e.message)}
+ try{TL=await(await fetch('/timeline'+(Q.get('h')||'1')+'.json')).json();ESC=(await import('./escenas'+(Q.get('h')||'1')+'.js')).ESC}catch(e){console.log('sin escenas',e.message)}
  const N=s=>s.replace(/[*.,:;!?¡¿]/g,'').toLowerCase();
  window.draw=T=>{const o=TL.findLast(o=>T>=o.t-1e-4)??TL[0];reset(T);const t=T-o.t,w=s=>{const q=o.w.find(k=>N(k[0])==N(s));if(!q)throw Error(o.id+': falta '+s);return q[1]-o.t};ESC[o.id]({t,T,p:cl(t/o.dur),dur:o.dur,voice:o.voice,w});pinta();caption(o,T)};
  window.jpg=(T,q=.93)=>{draw(T);return cv.toDataURL('image/jpeg',q).split(',')[1]};window.TL=TL;window.M={burst,polvo,aro,hud,mv,put,cam,env,am,hand,hp,halo,fuego,bola,motas,luz,panel,tag};window.ready=1}

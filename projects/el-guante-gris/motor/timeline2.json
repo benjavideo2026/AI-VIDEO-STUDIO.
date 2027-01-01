@@ -1,0 +1,884 @@
+[
+{
+"id": "b_gancho",
+"who": "milo",
+"text": "En este pueblo, todos *compran* su armadura... menos *yo*.",
+"t": 0.12,
+"voice": 3.253,
+"dur": 3.4667,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.24
+],
+[
+"pueblo,",
+0.44
+],
+[
+"todos",
+0.84
+],
+[
+"*compran*",
+1.32
+],
+[
+"su",
+1.86
+],
+[
+"armadura...",
+2.08
+],
+[
+"menos",
+2.74
+],
+[
+"*yo*.",
+2.96
+]
+]
+},
+{
+"id": "b_partes",
+"who": "milo",
+"text": "Cada armadura se arma con *fragmentos*. Y cada fragmento, cuesta una *fortuna*.",
+"t": 3.5867,
+"voice": 4.518,
+"dur": 4.7667,
+"mood": "feliz",
+"w": [
+[
+"Cada",
+3.587
+],
+[
+"armadura",
+3.76
+],
+[
+"se",
+4.3
+],
+[
+"arma",
+4.54
+],
+[
+"con",
+4.76
+],
+[
+"*fragmentos*.",
+5.0
+],
+[
+"Y",
+5.98
+],
+[
+"cada",
+6.06
+],
+[
+"fragmento,",
+6.32
+],
+[
+"cuesta",
+6.94
+],
+[
+"una",
+7.3
+],
+[
+"*fortuna*.",
+7.46
+]
+]
+},
+{
+"id": "b_ramiro",
+"who": "milo",
+"text": "Ramiro tiene *mil*. ¡Se los regaló su *papá*!",
+"t": 8.3533,
+"voice": 2.47,
+"dur": 2.7333,
+"mood": "feliz",
+"w": [
+[
+"Ramiro",
+8.353
+],
+[
+"tiene",
+8.8
+],
+[
+"*mil*.",
+9.06
+],
+[
+"¡Se",
+9.62
+],
+[
+"los",
+9.7
+],
+[
+"regaló",
+9.86
+],
+[
+"su",
+10.32
+],
+[
+"*papá*!",
+10.38
+]
+]
+},
+{
+"id": "b_pico",
+"who": "milo",
+"text": "Yo tenía un *pico*. Así que me fui a la *mina*.",
+"t": 11.0867,
+"voice": 2.59,
+"dur": 2.8,
+"mood": "heroe",
+"w": [
+[
+"Yo",
+11.087
+],
+[
+"tenía",
+11.28
+],
+[
+"un",
+11.56
+],
+[
+"*pico*.",
+11.76
+],
+[
+"Así",
+12.46
+],
+[
+"que",
+12.68
+],
+[
+"me",
+12.84
+],
+[
+"fui",
+12.94
+],
+[
+"a",
+13.08
+],
+[
+"la",
+13.2
+],
+[
+"*mina*.",
+13.28
+]
+]
+},
+{
+"id": "b_tac1",
+"who": "milo",
+"text": "*Tac*. Tac. *Tac*.",
+"t": 13.8867,
+"voice": 2.049,
+"dur": 2.3333,
+"mood": "nada",
+"w": [
+[
+"*Tac*.",
+13.92
+],
+[
+"Tac.",
+14.568
+],
+[
+"*Tac*.",
+15.095
+]
+]
+},
+{
+"id": "b_uno",
+"who": "milo",
+"text": "El primer día, saqué uno *solo*. Era más chico que una *hormiga*.",
+"t": 16.22,
+"voice": 3.91,
+"dur": 4.2,
+"mood": "triste",
+"w": [
+[
+"El",
+16.22
+],
+[
+"primer",
+16.36
+],
+[
+"día,",
+16.6
+],
+[
+"saqué",
+17.28
+],
+[
+"uno",
+17.6
+],
+[
+"*solo*.",
+17.82
+],
+[
+"Era",
+18.46
+],
+[
+"más",
+18.66
+],
+[
+"chico",
+18.9
+],
+[
+"que",
+19.16
+],
+[
+"una",
+19.38
+],
+[
+"*hormiga*.",
+19.56
+]
+]
+},
+{
+"id": "b_una",
+"who": "ramiro",
+"text": "¡Miren! ¡Le alcanza para armarse una *uña*!",
+"t": 20.42,
+"voice": 2.47,
+"dur": 2.7667,
+"mood": "feliz",
+"w": [
+[
+"¡Miren!",
+20.42
+],
+[
+"¡Le",
+21.06
+],
+[
+"alcanza",
+21.12
+],
+[
+"para",
+21.56
+],
+[
+"armarse",
+21.78
+],
+[
+"una",
+22.2
+],
+[
+"*uña*!",
+22.42
+]
+]
+},
+{
+"id": "b_fiesta",
+"who": "milo",
+"text": "Todos se fueron a *bailar*. Y yo...",
+"t": 23.1867,
+"voice": 1.988,
+"dur": 2.1,
+"mood": "feliz",
+"w": [
+[
+"Todos",
+23.187
+],
+[
+"se",
+23.38
+],
+[
+"fueron",
+23.62
+],
+[
+"a",
+23.86
+],
+[
+"*bailar*.",
+24.02
+],
+[
+"Y",
+24.72
+],
+[
+"yo...",
+24.78
+]
+]
+},
+{
+"id": "b_tac2",
+"who": "milo",
+"text": "*Tac*. Tac. *Tac*.",
+"t": 25.2867,
+"voice": 1.318,
+"dur": 1.6333,
+"mood": "heroe",
+"w": [
+[
+"*Tac*.",
+25.308
+],
+[
+"Tac.",
+25.729
+],
+[
+"*Tac*.",
+26.292
+]
+]
+},
+{
+"id": "b_nevo",
+"who": "milo",
+"text": "Llovió. Nevó. Se me congeló la *nariz*. Y yo...",
+"t": 26.92,
+"voice": 3.167,
+"dur": 3.2667,
+"mood": "heroe",
+"w": [
+[
+"Llovió.",
+26.92
+],
+[
+"Nevó.",
+27.61
+],
+[
+"Se",
+28.3
+],
+[
+"me",
+28.38
+],
+[
+"congeló",
+28.5
+],
+[
+"la",
+28.96
+],
+[
+"*nariz*.",
+29.08
+],
+[
+"Y",
+29.7
+],
+[
+"yo...",
+29.76
+]
+]
+},
+{
+"id": "b_tac3",
+"who": "milo",
+"text": "*Tac*. Tac. *Tac*.",
+"t": 30.1867,
+"voice": 1.318,
+"dur": 1.6333,
+"mood": "heroe",
+"w": [
+[
+"*Tac*.",
+30.208
+],
+[
+"Tac.",
+30.629
+],
+[
+"*Tac*.",
+31.192
+]
+]
+},
+{
+"id": "b_sofi",
+"who": "sofi",
+"text": "Milo, mañana es el *Coliseo*. ¿Cuántos fragmentos *tenés*?",
+"t": 31.82,
+"voice": 3.568,
+"dur": 3.8333,
+"mood": "misterio",
+"w": [
+[
+"Milo,",
+31.82
+],
+[
+"mañana",
+32.4
+],
+[
+"es",
+32.66
+],
+[
+"el",
+32.88
+],
+[
+"*Coliseo*.",
+32.98
+],
+[
+"¿Cuántos",
+33.94
+],
+[
+"fragmentos",
+34.32
+],
+[
+"*tenés*?",
+34.9
+]
+]
+},
+{
+"id": "b_dias",
+"who": "milo",
+"text": "Trescientos sesenta y cinco. *Uno* por *día*.",
+"t": 35.6533,
+"voice": 2.793,
+"dur": 3.1333,
+"mood": "misterio",
+"w": [
+[
+"Trescientos",
+35.653
+],
+[
+"sesenta",
+36.1
+],
+[
+"y",
+36.547
+],
+[
+"cinco.",
+36.993
+],
+[
+"*Uno*",
+37.44
+],
+[
+"por",
+37.72
+],
+[
+"*día*.",
+37.98
+]
+]
+},
+{
+"id": "b_fea",
+"who": "milo",
+"text": "Me alcanzó para una armadura chiquita... y *fea*.",
+"t": 38.7867,
+"voice": 3.013,
+"dur": 3.4,
+"mood": "triste",
+"w": [
+[
+"Me",
+38.787
+],
+[
+"alcanzó",
+38.86
+],
+[
+"para",
+39.4
+],
+[
+"una",
+39.66
+],
+[
+"armadura",
+39.92
+],
+[
+"chiquita...",
+40.36
+],
+[
+"y",
+41.06
+],
+[
+"*fea*.",
+41.38
+]
+]
+},
+{
+"id": "b_millon",
+"who": "ramiro",
+"text": "¡La mía vale un *millón*!",
+"t": 42.1867,
+"voice": 1.383,
+"dur": 1.6333,
+"mood": "pelea",
+"w": [
+[
+"¡La",
+42.187
+],
+[
+"mía",
+42.38
+],
+[
+"vale",
+42.66
+],
+[
+"un",
+42.96
+],
+[
+"*millón*!",
+43.12
+]
+]
+},
+{
+"id": "b_golpe",
+"who": "milo",
+"text": "Me pegó con *todo*. Y se escuchó...",
+"t": 43.82,
+"voice": 2.279,
+"dur": 2.4333,
+"mood": "pelea",
+"w": [
+[
+"Me",
+43.82
+],
+[
+"pegó",
+43.96
+],
+[
+"con",
+44.28
+],
+[
+"*todo*.",
+44.5
+],
+[
+"Y",
+45.26
+],
+[
+"se",
+45.36
+],
+[
+"escuchó...",
+45.46
+]
+]
+},
+{
+"id": "b_tac4",
+"who": "milo",
+"text": "*Tac*.",
+"t": 46.2533,
+"voice": 0.395,
+"dur": 1.1333,
+"mood": "nada",
+"w": [
+[
+"*Tac*.",
+46.253
+]
+]
+},
+{
+"id": "b_rota",
+"who": "milo",
+"text": "Y la que se rompió... fue la *suya*.",
+"t": 47.3867,
+"voice": 2.048,
+"dur": 2.4,
+"mood": "rey",
+"w": [
+[
+"Y",
+47.387
+],
+[
+"la",
+47.48
+],
+[
+"que",
+47.56
+],
+[
+"se",
+47.68
+],
+[
+"rompió...",
+47.84
+],
+[
+"fue",
+48.4
+],
+[
+"la",
+48.66
+],
+[
+"*suya*.",
+48.84
+]
+]
+},
+{
+"id": "b_suyo",
+"who": "milo",
+"text": "Él tenía mil fragmentos. Pero no se había ganado *ninguno*.",
+"t": 49.7867,
+"voice": 3.434,
+"dur": 3.7333,
+"mood": "rey",
+"w": [
+[
+"Él",
+49.787
+],
+[
+"tenía",
+50.0
+],
+[
+"mil",
+50.34
+],
+[
+"fragmentos.",
+50.56
+],
+[
+"Pero",
+51.52
+],
+[
+"no",
+51.7
+],
+[
+"se",
+51.86
+],
+[
+"había",
+52.02
+],
+[
+"ganado",
+52.24
+],
+[
+"*ninguno*.",
+52.6
+]
+]
+},
+{
+"id": "b_mina",
+"who": "milo",
+"text": "Esa noche, volví a la *mina*. Pegué una vez *más*.",
+"t": 53.52,
+"voice": 2.949,
+"dur": 3.1333,
+"mood": "misterio",
+"w": [
+[
+"Esa",
+53.52
+],
+[
+"noche,",
+53.76
+],
+[
+"volví",
+54.0
+],
+[
+"a",
+54.58
+],
+[
+"la",
+54.66
+],
+[
+"*mina*.",
+54.76
+],
+[
+"Pegué",
+55.32
+],
+[
+"una",
+55.5
+],
+[
+"vez",
+55.74
+],
+[
+"*más*.",
+55.96
+]
+]
+},
+{
+"id": "b_tac5",
+"who": "milo",
+"text": "*Tac*. Tac. *Tac*.",
+"t": 56.6533,
+"voice": 1.318,
+"dur": 1.8333,
+"mood": "miedo",
+"w": [
+[
+"*Tac*.",
+56.675
+],
+[
+"Tac.",
+57.095
+],
+[
+"*Tac*.",
+57.659
+]
+]
+},
+{
+"id": "b_contesto",
+"who": "milo",
+"text": "Y del otro lado de la piedra... alguien *contestó*.",
+"t": 58.4867,
+"voice": 3.141,
+"dur": 5.0333,
+"mood": "miedo",
+"w": [
+[
+"Y",
+58.487
+],
+[
+"del",
+58.583
+],
+[
+"otro",
+58.68
+],
+[
+"lado",
+58.86
+],
+[
+"de",
+59.22
+],
+[
+"la",
+59.42
+],
+[
+"piedra...",
+59.52
+],
+[
+"alguien",
+60.22
+],
+[
+"*contestó*.",
+60.74
+]
+]
+}
+]

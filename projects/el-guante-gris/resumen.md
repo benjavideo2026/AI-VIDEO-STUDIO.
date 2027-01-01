@@ -1,3 +1,3 @@
 # El guante gris
 
-Etapa: 07-voz, en curso. Guion y escenas hechos. Análisis de reels: `docs/reels-virales.md`.
+Etapa: 11-entrega. Video de 2:35 terminado. Falta la opinión del usuario. Motor: `motor/` (historia 1: `H=1`).

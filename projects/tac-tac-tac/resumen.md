@@ -1,3 +1,3 @@
 # Tac tac tac
 
-Etapa: 07-voz, en curso. Guion y escenas hechos. Análisis de reels: `docs/reels-virales.md`.
+Etapa: 11-entrega. Video de 1:03 terminado. Falta la opinión del usuario. Motor: `../el-guante-gris/motor/` (historia 2: `H=2`).

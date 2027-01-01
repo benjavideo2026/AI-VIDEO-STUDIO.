@@ -52,7 +52,7 @@ LINES+=[
 ('b_ramiro','milo','Ramiro tiene *mil*. ¡Se los regaló su *papá*!',.25,'feliz'),
 ('b_pico','milo','Yo tenía un *pico*. Así que me fui a la *mina*.',.2,'heroe'),
 ('b_tac1','milo','*Tac*. Tac. *Tac*.',.3,'nada'),
-('b_uno','milo','El primer día, saqué uno *solo*. Era más chico que una *miga*.',.3,'triste'),
+('b_uno','milo','El primer día, saqué uno *solo*. Era más chico que una *hormiga*.',.3,'triste'),
 ('b_una','ramiro','¡Miren! ¡Le alcanza para armarse una *uña*!',.3,'feliz'),
 ('b_fiesta','milo','Todos se fueron a *bailar*. Y yo...',.1,'feliz'),
 ('b_tac2','milo','*Tac*. Tac. *Tac*.',.3,'heroe'),

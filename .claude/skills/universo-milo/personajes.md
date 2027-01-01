@@ -99,8 +99,16 @@ El usuario quiere conservar la ropa de base y a la vez ir cambiándola.
 | ninja, final | Milo | Traje negro y dorado, hombreras y vincha con "F" dorada. `laminas/ninja-milo-f.jpg` | El ninja sin rango, desde el minuto 2:26 |
 | ninja | Sofi | Traje verde azulado, faja y vincha violetas con "B", dos abanicos. `laminas/ninja-sofi.jpg` | El ninja sin rango |
 | ninja | Ramiro | Traje negro y rojo con hombreras, vincha con "A", espada de fuego. `laminas/ninja-ramiro.jpg` | El ninja sin rango |
+| armadura | Milo | Campera de base y un guante gris enorme en la mano derecha. `laminas/coraza-mguante.jpg` | El guante gris |
+| armadura, final | Milo | Armadura de todos los colores, alas celestes, capa roja, mano izquierda sin guante. `laminas/coraza-mtodo.jpg` | El guante gris |
+| armadura fea | Milo | Piezas remendadas de distintos colores. `laminas/coraza-mfeo.jpg` | Tac tac tac |
+| armadura | Sofi | Verde azulada con alas, poder de viento. `laminas/coraza-sofia.jpg` | El guante gris, Yo barro |
+| armadura | Ramiro | Negra y roja con cuernos, poder de volcán. `laminas/coraza-ramiroa.jpg` | El guante gris, Yo barro |
+| armadura cara | Ramiro | Dorada con cuernos plateados y capa violeta. `laminas/coraza-ramirico.jpg` | Tac tac tac |
 
-Personajes propios de esa historia: el panadero (`laminas/ninja-panadero.jpg`, voz `voces/abuelo.wav`), el ninja de rango S, blanco y violeta, con la cara de Milo (`laminas/ninja-rango-s.jpg`) y Ñoqui, un carpincho con vincha amarilla.
+Personajes propios de El ninja sin rango: el panadero (`laminas/ninja-panadero.jpg`, voz `voces/abuelo.wav`), el ninja de rango S, blanco y violeta, con la cara de Milo (`laminas/ninja-rango-s.jpg`) y Ñoqui, un carpincho con vincha amarilla.
+
+Personajes de Villa Coraza (motor: `web/coraza.js` y `web/extra.js`; láminas `laminas/coraza-*.jpg`): el panadero de fuego (`pan`), la vecina de hielo (`veci`), el cartero de rayo (`carte`), el papá de Milo con armadura dorada y un guante gris en la mano izquierda (`papa`, voz `voces/gigante.wav`) y su versión apagada (`papao`), Ollita, un casco abollado con patas (`ollita`), el Coloso (`coloso`) y el gigante de la escoba (`gigante`).
 
 ## Voces
 Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a ninguna persona real. Intensidad y ritmo de cada una: diccionario `CF` en `motor/tts.py`.

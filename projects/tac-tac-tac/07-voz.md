@@ -1,6 +1,3 @@
 # 07-voz
 
-Responsable: editor. Skill: voiceover-narration.
-
-| Línea | Texto TTS | Voz | Ajustes | Archivo |
-|---|---|---|---|---|
+22 líneas en `lines2.py`. Voces sintéticas (Chatterbox local) con las muestras de siempre. No imitan a nadie real. Audios no versionados.
