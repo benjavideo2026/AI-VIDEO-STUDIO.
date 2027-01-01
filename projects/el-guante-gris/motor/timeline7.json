@@ -1,0 +1,808 @@
+[
+{
+"id": "or_gancho",
+"who": "milo",
+"text": "En este pueblo, todo lo que tocan se vuelve *oro*... menos lo que toco *yo*.",
+"t": 0.12,
+"voice": 4.708,
+"dur": 5.0,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.28
+],
+[
+"pueblo,",
+0.46
+],
+[
+"todo",
+1.32
+],
+[
+"lo",
+1.48
+],
+[
+"que",
+1.66
+],
+[
+"tocan",
+1.8
+],
+[
+"se",
+2.18
+],
+[
+"vuelve",
+2.4
+],
+[
+"*oro*...",
+2.78
+],
+[
+"menos",
+3.42
+],
+[
+"lo",
+3.8
+],
+[
+"que",
+4.08
+],
+[
+"toco",
+4.2
+],
+[
+"*yo*.",
+4.48
+]
+]
+},
+{
+"id": "or_casa",
+"who": "milo",
+"text": "Una señora tocó su *casa*. El cartero tocó su *auto*. Y Ramiro, tocó el *inodoro*.",
+"t": 5.12,
+"voice": 5.056,
+"dur": 5.4,
+"mood": "feliz",
+"w": [
+[
+"Una",
+5.12
+],
+[
+"señora",
+5.34
+],
+[
+"tocó",
+5.66
+],
+[
+"su",
+6.06
+],
+[
+"*casa*.",
+6.2
+],
+[
+"El",
+6.82
+],
+[
+"cartero",
+6.92
+],
+[
+"tocó",
+7.4
+],
+[
+"su",
+7.68
+],
+[
+"*auto*.",
+7.84
+],
+[
+"Y",
+8.5
+],
+[
+"Ramiro,",
+8.58
+],
+[
+"tocó",
+8.96
+],
+[
+"el",
+9.48
+],
+[
+"*inodoro*.",
+9.6
+]
+]
+},
+{
+"id": "or_piedra",
+"who": "milo",
+"text": "Yo toqué una piedra. Y siguió siendo una *piedra*.",
+"t": 10.52,
+"voice": 3.254,
+"dur": 3.6667,
+"mood": "triste",
+"w": [
+[
+"Yo",
+10.52
+],
+[
+"toqué",
+10.74
+],
+[
+"una",
+11.16
+],
+[
+"piedra.",
+11.38
+],
+[
+"Y",
+12.28
+],
+[
+"siguió",
+12.36
+],
+[
+"siendo",
+12.7
+],
+[
+"una",
+13.0
+],
+[
+"*piedra*.",
+13.24
+]
+]
+},
+{
+"id": "or_ramiro",
+"who": "ramiro",
+"text": "¡Ey, pobretón! ¡Mirá cómo *brillan* mis zapatos!",
+"t": 14.1867,
+"voice": 2.856,
+"dur": 3.1667,
+"mood": "feliz",
+"w": [
+[
+"¡Ey,",
+14.187
+],
+[
+"pobretón!",
+14.853
+],
+[
+"¡Mirá",
+15.52
+],
+[
+"cómo",
+15.76
+],
+[
+"*brillan*",
+15.98
+],
+[
+"mis",
+16.2
+],
+[
+"zapatos!",
+16.4
+]
+]
+},
+{
+"id": "or_carro",
+"who": "milo",
+"text": "Así que puse un carrito de *sánguches*.",
+"t": 17.3533,
+"voice": 2.229,
+"dur": 2.5667,
+"mood": "feliz",
+"w": [
+[
+"Así",
+17.353
+],
+[
+"que",
+17.6
+],
+[
+"puse",
+17.76
+],
+[
+"un",
+18.04
+],
+[
+"carrito",
+18.16
+],
+[
+"de",
+18.56
+],
+[
+"*sánguches*.",
+18.74
+]
+]
+},
+{
+"id": "or_nadie",
+"who": "milo",
+"text": "No me compró *nadie*.",
+"t": 19.92,
+"voice": 1.218,
+"dur": 1.7333,
+"mood": "triste",
+"w": [
+[
+"No",
+19.92
+],
+[
+"me",
+20.06
+],
+[
+"compró",
+20.18
+],
+[
+"*nadie*.",
+20.52
+]
+]
+},
+{
+"id": "or_hora",
+"who": "milo",
+"text": "Hasta que llegó la hora de *comer*.",
+"t": 21.6533,
+"voice": 1.831,
+"dur": 2.1667,
+"mood": "misterio",
+"w": [
+[
+"Hasta",
+21.653
+],
+[
+"que",
+21.88
+],
+[
+"llegó",
+22.12
+],
+[
+"la",
+22.34
+],
+[
+"hora",
+22.56
+],
+[
+"de",
+22.74
+],
+[
+"*comer*.",
+22.9
+]
+]
+},
+{
+"id": "or_manzana",
+"who": "milo",
+"text": "Ramiro mordió una manzana. Y se rompió un *diente*.",
+"t": 23.82,
+"voice": 3.087,
+"dur": 3.5,
+"mood": "feliz",
+"w": [
+[
+"Ramiro",
+23.82
+],
+[
+"mordió",
+24.26
+],
+[
+"una",
+24.62
+],
+[
+"manzana.",
+24.8
+],
+[
+"Y",
+25.28
+],
+[
+"se",
+25.68
+],
+[
+"rompió",
+25.8
+],
+[
+"un",
+26.22
+],
+[
+"*diente*.",
+26.38
+]
+]
+},
+{
+"id": "or_pan",
+"who": "milo",
+"text": "Tocaban el pan. *Oro*. Tocaban la sopa. *Oro*.",
+"t": 27.32,
+"voice": 3.414,
+"dur": 3.7667,
+"mood": "miedo",
+"w": [
+[
+"Tocaban",
+27.32
+],
+[
+"el",
+27.64
+],
+[
+"pan.",
+27.84
+],
+[
+"*Oro*.",
+28.54
+],
+[
+"Tocaban",
+29.2
+],
+[
+"la",
+29.62
+],
+[
+"sopa.",
+29.78
+],
+[
+"*Oro*.",
+30.42
+]
+]
+},
+{
+"id": "or_hambre",
+"who": "milo",
+"text": "Al tercer día, todos eran millonarios. Y todos tenían *hambre*.",
+"t": 31.0867,
+"voice": 4.135,
+"dur": 4.5333,
+"mood": "triste",
+"w": [
+[
+"Al",
+31.087
+],
+[
+"tercer",
+31.26
+],
+[
+"día,",
+31.48
+],
+[
+"todos",
+32.24
+],
+[
+"eran",
+32.42
+],
+[
+"millonarios.",
+32.74
+],
+[
+"Y",
+33.7
+],
+[
+"todos",
+33.94
+],
+[
+"tenían",
+34.3
+],
+[
+"*hambre*.",
+34.74
+]
+]
+},
+{
+"id": "or_cola",
+"who": "milo",
+"text": "Y se acordaron de mi *carrito*.",
+"t": 35.62,
+"voice": 1.747,
+"dur": 2.2,
+"mood": "heroe",
+"w": [
+[
+"Y",
+35.62
+],
+[
+"se",
+35.74
+],
+[
+"acordaron",
+35.84
+],
+[
+"de",
+36.42
+],
+[
+"mi",
+36.6
+],
+[
+"*carrito*.",
+36.76
+]
+]
+},
+{
+"id": "or_boca",
+"who": "milo",
+"text": "Como no podían tocar nada, yo les daba de comer en la *boca*.",
+"t": 37.82,
+"voice": 3.554,
+"dur": 3.9,
+"mood": "feliz",
+"w": [
+[
+"Como",
+37.82
+],
+[
+"no",
+37.96
+],
+[
+"podían",
+38.1
+],
+[
+"tocar",
+38.48
+],
+[
+"nada,",
+38.72
+],
+[
+"yo",
+39.7
+],
+[
+"les",
+39.82
+],
+[
+"daba",
+39.98
+],
+[
+"de",
+40.2
+],
+[
+"comer",
+40.36
+],
+[
+"en",
+40.6
+],
+[
+"la",
+40.82
+],
+[
+"*boca*.",
+40.92
+]
+]
+},
+{
+"id": "or_precio",
+"who": "sofi",
+"text": "¿Cuánto cuesta, *Milo*?",
+"t": 41.72,
+"voice": 1.265,
+"dur": 1.5,
+"mood": "feliz",
+"w": [
+[
+"¿Cuánto",
+41.72
+],
+[
+"cuesta,",
+42.08
+],
+[
+"*Milo*?",
+42.58
+]
+]
+},
+{
+"id": "or_lingote",
+"who": "milo",
+"text": "Un lingote, por *mordisco*.",
+"t": 43.22,
+"voice": 1.743,
+"dur": 2.1333,
+"mood": "heroe",
+"w": [
+[
+"Un",
+43.22
+],
+[
+"lingote,",
+43.36
+],
+[
+"por",
+44.1
+],
+[
+"*mordisco*.",
+44.26
+]
+]
+},
+{
+"id": "or_rico",
+"who": "milo",
+"text": "En una semana, *todo* el oro del pueblo era mío.",
+"t": 45.3533,
+"voice": 2.82,
+"dur": 3.3333,
+"mood": "rey",
+"w": [
+[
+"En",
+45.353
+],
+[
+"una",
+45.48
+],
+[
+"semana,",
+45.66
+],
+[
+"*todo*",
+46.38
+],
+[
+"el",
+46.54
+],
+[
+"oro",
+46.76
+],
+[
+"del",
+46.92
+],
+[
+"pueblo",
+47.1
+],
+[
+"era",
+47.38
+],
+[
+"mío.",
+47.74
+]
+]
+},
+{
+"id": "or_compra",
+"who": "milo",
+"text": "Entonces fui a comprarme una *casa*.",
+"t": 48.6867,
+"voice": 2.048,
+"dur": 2.4,
+"mood": "rey",
+"w": [
+[
+"Entonces",
+48.687
+],
+[
+"fui",
+49.0
+],
+[
+"a",
+49.42
+],
+[
+"comprarme",
+49.56
+],
+[
+"una",
+50.14
+],
+[
+"*casa*.",
+50.32
+]
+]
+},
+{
+"id": "or_vende",
+"who": "panadero",
+"text": "¿Oro? El oro acá no vale *nada*. ¿No te queda un *sánguche*?",
+"t": 51.0867,
+"voice": 4.176,
+"dur": 4.5667,
+"mood": "misterio",
+"w": [
+[
+"¿Oro?",
+51.087
+],
+[
+"El",
+52.24
+],
+[
+"oro",
+52.62
+],
+[
+"acá",
+52.78
+],
+[
+"no",
+52.98
+],
+[
+"vale",
+53.16
+],
+[
+"*nada*.",
+53.36
+],
+[
+"¿No",
+54.02
+],
+[
+"te",
+54.12
+],
+[
+"queda",
+54.26
+],
+[
+"un",
+54.42
+],
+[
+"*sánguche*?",
+54.56
+]
+]
+},
+{
+"id": "or_final",
+"who": "milo",
+"text": "Y yo... me había comido el *último*.",
+"t": 55.6533,
+"voice": 2.086,
+"dur": 5.0,
+"mood": "nada",
+"w": [
+[
+"Y",
+55.653
+],
+[
+"yo...",
+55.78
+],
+[
+"me",
+56.0
+],
+[
+"había",
+56.36
+],
+[
+"comido",
+56.62
+],
+[
+"el",
+57.08
+],
+[
+"*último*.",
+57.24
+]
+]
+}
+]

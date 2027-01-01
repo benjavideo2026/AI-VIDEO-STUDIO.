@@ -1,0 +1,733 @@
+[
+{
+"id": "po_gancho",
+"who": "milo",
+"text": "En este pueblo, todos salen de *fiesta*... menos *yo*.",
+"t": 0.12,
+"voice": 3.012,
+"dur": 3.3,
+"mood": "feliz",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.22
+],
+[
+"pueblo,",
+0.42
+],
+[
+"todos",
+0.8
+],
+[
+"salen",
+1.34
+],
+[
+"de",
+1.92
+],
+[
+"*fiesta*...",
+2.02
+],
+[
+"menos",
+2.54
+],
+[
+"*yo*.",
+2.72
+]
+]
+},
+{
+"id": "po_pala",
+"who": "milo",
+"text": "Yo cavo un *pozo*. Plin. Plin. *Plin*.",
+"t": 3.42,
+"voice": 2.257,
+"dur": 2.6,
+"mood": "nada",
+"w": [
+[
+"Yo",
+3.42
+],
+[
+"cavo",
+3.66
+],
+[
+"un",
+3.9
+],
+[
+"*pozo*.",
+4.02
+],
+[
+"Plin.",
+4.64
+],
+[
+"Plin.",
+5.0
+],
+[
+"*Plin*.",
+5.34
+]
+]
+},
+{
+"id": "po_fiestas",
+"who": "milo",
+"text": "Hay fiesta porque es lunes. Hay fiesta para el *perro*. Y hay fiesta, porque terminó la *fiesta*.",
+"t": 6.02,
+"voice": 5.602,
+"dur": 5.9,
+"mood": "feliz",
+"w": [
+[
+"Hay",
+6.02
+],
+[
+"fiesta",
+6.18
+],
+[
+"porque",
+6.54
+],
+[
+"es",
+6.78
+],
+[
+"lunes.",
+7.04
+],
+[
+"Hay",
+7.72
+],
+[
+"fiesta",
+7.88
+],
+[
+"para",
+8.2
+],
+[
+"el",
+8.48
+],
+[
+"*perro*.",
+8.64
+],
+[
+"Y",
+9.04
+],
+[
+"hay",
+9.38
+],
+[
+"fiesta,",
+9.5
+],
+[
+"porque",
+9.94
+],
+[
+"terminó",
+10.48
+],
+[
+"la",
+10.96
+],
+[
+"*fiesta*.",
+11.08
+]
+]
+},
+{
+"id": "po_ramiro",
+"who": "ramiro",
+"text": "¡Ey, topo! ¡Salí de ahí, y vení a *bailar*!",
+"t": 11.92,
+"voice": 2.47,
+"dur": 2.7667,
+"mood": "feliz",
+"w": [
+[
+"¡Ey,",
+11.92
+],
+[
+"topo!",
+12.1
+],
+[
+"¡Salí",
+12.84
+],
+[
+"de",
+13.08
+],
+[
+"ahí,",
+13.2
+],
+[
+"y",
+13.4
+],
+[
+"vení",
+13.67
+],
+[
+"a",
+13.94
+],
+[
+"*bailar*!",
+14.04
+]
+]
+},
+{
+"id": "po_algo",
+"who": "milo",
+"text": "Pero yo escuchaba algo, ahí *abajo*.",
+"t": 14.6867,
+"voice": 2.18,
+"dur": 2.8667,
+"mood": "misterio",
+"w": [
+[
+"Pero",
+14.687
+],
+[
+"yo",
+14.8
+],
+[
+"escuchaba",
+14.94
+],
+[
+"algo,",
+15.36
+],
+[
+"ahí",
+15.76
+],
+[
+"*abajo*.",
+16.12
+]
+]
+},
+{
+"id": "po_dias",
+"who": "milo",
+"text": "Día uno. Día *cien*. Día *trescientos*.",
+"t": 17.5533,
+"voice": 2.645,
+"dur": 3.0333,
+"mood": "epico",
+"w": [
+[
+"Día",
+17.553
+],
+[
+"uno.",
+17.967
+],
+[
+"Día",
+18.38
+],
+[
+"*cien*.",
+18.83
+],
+[
+"Día",
+19.28
+],
+[
+"*trescientos*.",
+19.739
+]
+]
+},
+{
+"id": "po_burla",
+"who": "milo",
+"text": "Me tiraban papel picado. Y hasta me pusieron un *cartel*.",
+"t": 20.5867,
+"voice": 3.313,
+"dur": 3.7,
+"mood": "feliz",
+"w": [
+[
+"Me",
+20.587
+],
+[
+"tiraban",
+20.72
+],
+[
+"papel",
+21.12
+],
+[
+"picado.",
+21.54
+],
+[
+"Y",
+22.14
+],
+[
+"hasta",
+22.37
+],
+[
+"me",
+22.6
+],
+[
+"pusieron",
+22.76
+],
+[
+"un",
+23.18
+],
+[
+"*cartel*.",
+23.38
+]
+]
+},
+{
+"id": "po_sofi",
+"who": "sofi",
+"text": "Milo... ¿qué estás *buscando*?",
+"t": 24.2867,
+"voice": 1.795,
+"dur": 2.2,
+"mood": "misterio",
+"w": [
+[
+"Milo...",
+24.287
+],
+[
+"¿qué",
+24.92
+],
+[
+"estás",
+25.02
+],
+[
+"*buscando*?",
+25.28
+]
+]
+},
+{
+"id": "po_oreja",
+"who": "milo",
+"text": "Poné la *oreja*, le dije.",
+"t": 26.4867,
+"voice": 1.633,
+"dur": 2.7333,
+"mood": "nada",
+"w": [
+[
+"Poné",
+26.487
+],
+[
+"la",
+26.76
+],
+[
+"*oreja*,",
+26.9
+],
+[
+"le",
+27.58
+],
+[
+"dije.",
+27.68
+]
+]
+},
+{
+"id": "po_corte",
+"who": "milo",
+"text": "Y una noche, se cortó la *luz*. En *todo* el pueblo.",
+"t": 29.22,
+"voice": 3.077,
+"dur": 3.5667,
+"mood": "miedo",
+"w": [
+[
+"Y",
+29.22
+],
+[
+"una",
+29.36
+],
+[
+"noche,",
+29.52
+],
+[
+"se",
+29.8
+],
+[
+"cortó",
+30.02
+],
+[
+"la",
+30.4
+],
+[
+"*luz*.",
+30.54
+],
+[
+"En",
+30.82
+],
+[
+"*todo*",
+31.36
+],
+[
+"el",
+31.62
+],
+[
+"pueblo.",
+31.82
+]
+]
+},
+{
+"id": "po_luz",
+"who": "milo",
+"text": "La única luz, salía de mi *pozo*.",
+"t": 32.7867,
+"voice": 2.153,
+"dur": 2.7667,
+"mood": "misterio",
+"w": [
+[
+"La",
+32.787
+],
+[
+"única",
+32.94
+],
+[
+"luz,",
+33.24
+],
+[
+"salía",
+33.6
+],
+[
+"de",
+34.24
+],
+[
+"mi",
+34.38
+],
+[
+"*pozo*.",
+34.5
+]
+]
+},
+{
+"id": "po_golpe",
+"who": "milo",
+"text": "Di un golpe más. *Plin*. Y se abrió el *piso*.",
+"t": 35.5533,
+"voice": 3.002,
+"dur": 3.4,
+"mood": "miedo",
+"w": [
+[
+"Di",
+35.553
+],
+[
+"un",
+35.78
+],
+[
+"golpe",
+35.98
+],
+[
+"más.",
+36.24
+],
+[
+"*Plin*.",
+36.86
+],
+[
+"Y",
+37.5
+],
+[
+"se",
+37.62
+],
+[
+"abrió",
+37.72
+],
+[
+"el",
+37.96
+],
+[
+"*piso*.",
+38.12
+]
+]
+},
+{
+"id": "po_cae",
+"who": "milo",
+"text": "Caí. Y caí. Y *caí*.",
+"t": 38.9533,
+"voice": 1.531,
+"dur": 1.9667,
+"mood": "pelea",
+"w": [
+[
+"Caí.",
+38.953
+],
+[
+"Y",
+39.54
+],
+[
+"caí.",
+39.56
+],
+[
+"Y",
+40.1
+],
+[
+"*caí*.",
+40.18
+]
+]
+},
+{
+"id": "po_abajo",
+"who": "milo",
+"text": "Y abajo... había otra *fiesta*.",
+"t": 40.92,
+"voice": 1.924,
+"dur": 2.7333,
+"mood": "rey",
+"w": [
+[
+"Y",
+40.92
+],
+[
+"abajo...",
+41.04
+],
+[
+"había",
+41.34
+],
+[
+"otra",
+41.9
+],
+[
+"*fiesta*.",
+42.24
+]
+]
+},
+{
+"id": "po_nombre",
+"who": "milo",
+"text": "Con un cartel enorme. Y el cartel, tenía mi *nombre*.",
+"t": 43.6533,
+"voice": 3.412,
+"dur": 3.9,
+"mood": "rey",
+"w": [
+[
+"Con",
+43.653
+],
+[
+"un",
+43.78
+],
+[
+"cartel",
+43.96
+],
+[
+"enorme.",
+44.28
+],
+[
+"Y",
+45.12
+],
+[
+"el",
+45.36
+],
+[
+"cartel,",
+45.5
+],
+[
+"tenía",
+45.98
+],
+[
+"mi",
+46.4
+],
+[
+"*nombre*.",
+46.6
+]
+]
+},
+{
+"id": "po_topo",
+"who": "gigante",
+"text": "Llegás *tarde*, Milo. Te esperamos hace un *año*.",
+"t": 47.5533,
+"voice": 3.074,
+"dur": 3.5667,
+"mood": "misterio",
+"w": [
+[
+"Llegás",
+47.553
+],
+[
+"*tarde*,",
+47.78
+],
+[
+"Milo.",
+48.47
+],
+[
+"Te",
+49.16
+],
+[
+"esperamos",
+49.28
+],
+[
+"hace",
+49.7
+],
+[
+"un",
+49.92
+],
+[
+"*año*.",
+50.06
+]
+]
+},
+{
+"id": "po_final",
+"who": "milo",
+"text": "Y ahí arriba, alguien empezó a *cavar*.",
+"t": 51.12,
+"voice": 2.671,
+"dur": 5.5667,
+"mood": "nada",
+"w": [
+[
+"Y",
+51.12
+],
+[
+"ahí",
+51.26
+],
+[
+"arriba,",
+51.42
+],
+[
+"alguien",
+51.88
+],
+[
+"empezó",
+52.58
+],
+[
+"a",
+53.22
+],
+[
+"*cavar*.",
+53.505
+]
+]
+}
+]

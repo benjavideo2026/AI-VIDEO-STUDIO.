@@ -1,0 +1,785 @@
+[
+{
+"id": "re_gancho",
+"who": "milo",
+"text": "En este pueblo, el día se *repite*. Y el único que se acuerda, soy *yo*.",
+"t": 0.12,
+"voice": 4.439,
+"dur": 4.7333,
+"mood": "misterio",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.24
+],
+[
+"pueblo,",
+0.42
+],
+[
+"el",
+0.72
+],
+[
+"día",
+1.06
+],
+[
+"se",
+1.22
+],
+[
+"*repite*.",
+1.4
+],
+[
+"Y",
+1.86
+],
+[
+"el",
+2.3
+],
+[
+"único",
+2.44
+],
+[
+"que",
+2.66
+],
+[
+"se",
+2.88
+],
+[
+"acuerda,",
+3.0
+],
+[
+"soy",
+3.44
+],
+[
+"*yo*.",
+3.96
+]
+]
+},
+{
+"id": "re_rutina",
+"who": "milo",
+"text": "Siete y media. Canta el *gallo*. Pasa el *cartero*. Y a Ramiro, le cae un *piano*.",
+"t": 4.8533,
+"voice": 4.645,
+"dur": 5.2333,
+"mood": "feliz",
+"w": [
+[
+"Siete",
+4.853
+],
+[
+"y",
+5.12
+],
+[
+"media.",
+5.34
+],
+[
+"Canta",
+5.86
+],
+[
+"el",
+6.1
+],
+[
+"*gallo*.",
+6.24
+],
+[
+"Pasa",
+6.86
+],
+[
+"el",
+7.0
+],
+[
+"*cartero*.",
+7.2
+],
+[
+"Y",
+7.74
+],
+[
+"a",
+7.94
+],
+[
+"Ramiro,",
+8.08
+],
+[
+"le",
+8.44
+],
+[
+"cae",
+8.72
+],
+[
+"un",
+8.92
+],
+[
+"*piano*.",
+9.04
+]
+]
+},
+{
+"id": "re_otra",
+"who": "milo",
+"text": "Y otra vez. Siete y *media*.",
+"t": 10.0867,
+"voice": 1.667,
+"dur": 2.0,
+"mood": "nada",
+"w": [
+[
+"Y",
+10.087
+],
+[
+"otra",
+10.2
+],
+[
+"vez.",
+10.36
+],
+[
+"Siete",
+10.9
+],
+[
+"y",
+11.1
+],
+[
+"*media*.",
+11.34
+]
+]
+},
+{
+"id": "re_grito",
+"who": "milo",
+"text": "El segundo día, le *grité*. Le cayó *igual*.",
+"t": 12.0867,
+"voice": 2.41,
+"dur": 2.8,
+"mood": "pelea",
+"w": [
+[
+"El",
+12.087
+],
+[
+"segundo",
+12.24
+],
+[
+"día,",
+12.52
+],
+[
+"le",
+12.787
+],
+[
+"*grité*.",
+13.053
+],
+[
+"Le",
+13.32
+],
+[
+"cayó",
+13.78
+],
+[
+"*igual*.",
+14.06
+]
+]
+},
+{
+"id": "re_casco",
+"who": "milo",
+"text": "El día diez, le puse un *casco*.",
+"t": 14.8867,
+"voice": 2.118,
+"dur": 2.9333,
+"mood": "feliz",
+"w": [
+[
+"El",
+14.887
+],
+[
+"día",
+15.08
+],
+[
+"diez,",
+15.3
+],
+[
+"le",
+15.62
+],
+[
+"puse",
+16.04
+],
+[
+"un",
+16.34
+],
+[
+"*casco*.",
+16.48
+]
+]
+},
+{
+"id": "re_soga",
+"who": "milo",
+"text": "El día treinta, até el piano con una *soga*. Y cayó una *heladera*.",
+"t": 17.82,
+"voice": 4.388,
+"dur": 4.9,
+"mood": "feliz",
+"w": [
+[
+"El",
+17.82
+],
+[
+"día",
+17.96
+],
+[
+"treinta,",
+18.14
+],
+[
+"até",
+18.62
+],
+[
+"el",
+19.12
+],
+[
+"piano",
+19.3
+],
+[
+"con",
+19.6
+],
+[
+"una",
+19.92
+],
+[
+"*soga*.",
+20.12
+],
+[
+"Y",
+20.52
+],
+[
+"cayó",
+20.98
+],
+[
+"una",
+21.36
+],
+[
+"*heladera*.",
+21.58
+]
+]
+},
+{
+"id": "re_loco",
+"who": "ramiro",
+"text": "¿Por qué me *mirás* así? ¡Estás loco!",
+"t": 22.72,
+"voice": 2.244,
+"dur": 2.6,
+"mood": "triste",
+"w": [
+[
+"¿Por",
+22.72
+],
+[
+"qué",
+22.84
+],
+[
+"me",
+23.02
+],
+[
+"*mirás*",
+23.16
+],
+[
+"así?",
+23.46
+],
+[
+"¡Estás",
+24.02
+],
+[
+"loco!",
+24.32
+]
+]
+},
+{
+"id": "re_nadie",
+"who": "milo",
+"text": "Él no se acordaba de *nada*. Nunca me dio las *gracias*.",
+"t": 25.32,
+"voice": 3.333,
+"dur": 3.7333,
+"mood": "triste",
+"w": [
+[
+"Él",
+25.32
+],
+[
+"no",
+25.52
+],
+[
+"se",
+25.78
+],
+[
+"acordaba",
+25.92
+],
+[
+"de",
+26.38
+],
+[
+"*nada*.",
+26.58
+],
+[
+"Nunca",
+27.06
+],
+[
+"me",
+27.26
+],
+[
+"dio",
+27.52
+],
+[
+"las",
+27.7
+],
+[
+"*gracias*.",
+27.94
+]
+]
+},
+{
+"id": "re_sofi",
+"who": "sofi",
+"text": "¿Y por qué lo seguís *salvando*?",
+"t": 29.0533,
+"voice": 1.829,
+"dur": 2.1667,
+"mood": "triste",
+"w": [
+[
+"¿Y",
+29.053
+],
+[
+"por",
+29.18
+],
+[
+"qué",
+29.38
+],
+[
+"lo",
+29.6
+],
+[
+"seguís",
+29.74
+],
+[
+"*salvando*?",
+30.06
+]
+]
+},
+{
+"id": "re_manana",
+"who": "milo",
+"text": "Porque algún día... va a ser *mañana*.",
+"t": 31.22,
+"voice": 2.153,
+"dur": 2.7667,
+"mood": "triste",
+"w": [
+[
+"Porque",
+31.22
+],
+[
+"algún",
+31.42
+],
+[
+"día...",
+31.76
+],
+[
+"va",
+32.04
+],
+[
+"a",
+32.38
+],
+[
+"ser",
+32.5
+],
+[
+"*mañana*.",
+32.6
+]
+]
+},
+{
+"id": "re_cien",
+"who": "milo",
+"text": "Día cien. Corrí. Salté. Y lo *empujé*.",
+"t": 33.9867,
+"voice": 2.521,
+"dur": 3.0333,
+"mood": "pelea",
+"w": [
+[
+"Día",
+33.987
+],
+[
+"cien.",
+34.26
+],
+[
+"Corrí.",
+34.78
+],
+[
+"Salté.",
+35.24
+],
+[
+"Y",
+35.62
+],
+[
+"lo",
+35.84
+],
+[
+"*empujé*.",
+35.98
+]
+]
+},
+{
+"id": "re_lado",
+"who": "milo",
+"text": "El piano, cayó al *lado*.",
+"t": 37.02,
+"voice": 1.478,
+"dur": 1.9667,
+"mood": "nada",
+"w": [
+[
+"El",
+37.02
+],
+[
+"piano,",
+37.18
+],
+[
+"cayó",
+37.5
+],
+[
+"al",
+38.0
+],
+[
+"*lado*.",
+38.12
+]
+]
+},
+{
+"id": "re_reloj",
+"who": "milo",
+"text": "Y por primera vez... el reloj marcó las *ocho*.",
+"t": 38.9867,
+"voice": 2.757,
+"dur": 3.2667,
+"mood": "heroe",
+"w": [
+[
+"Y",
+38.987
+],
+[
+"por",
+39.08
+],
+[
+"primera",
+39.24
+],
+[
+"vez...",
+39.52
+],
+[
+"el",
+40.16
+],
+[
+"reloj",
+40.24
+],
+[
+"marcó",
+40.72
+],
+[
+"las",
+41.1
+],
+[
+"*ocho*.",
+41.26
+]
+]
+},
+{
+"id": "re_acuerdo",
+"who": "ramiro",
+"text": "Milo... yo también me *acuerdo*.",
+"t": 42.2533,
+"voice": 1.694,
+"dur": 2.4,
+"mood": "misterio",
+"w": [
+[
+"Milo...",
+42.253
+],
+[
+"yo",
+42.92
+],
+[
+"también",
+43.04
+],
+[
+"me",
+43.32
+],
+[
+"*acuerdo*.",
+43.46
+]
+]
+},
+{
+"id": "re_cienveces",
+"who": "milo",
+"text": "Cien días se paró ahí. A *propósito*.",
+"t": 44.6533,
+"voice": 2.58,
+"dur": 3.0333,
+"mood": "misterio",
+"w": [
+[
+"Cien",
+44.653
+],
+[
+"días",
+44.88
+],
+[
+"se",
+45.16
+],
+[
+"paró",
+45.5
+],
+[
+"ahí.",
+45.8
+],
+[
+"A",
+46.38
+],
+[
+"*propósito*.",
+46.44
+]
+]
+},
+{
+"id": "re_querer",
+"who": "ramiro",
+"text": "Quería saber, si alguien iba a *volver* por mí.",
+"t": 47.6867,
+"voice": 2.331,
+"dur": 3.0333,
+"mood": "triste",
+"w": [
+[
+"Quería",
+47.687
+],
+[
+"saber,",
+47.94
+],
+[
+"si",
+48.3
+],
+[
+"alguien",
+48.7
+],
+[
+"iba",
+49.0
+],
+[
+"a",
+49.26
+],
+[
+"*volver*",
+49.32
+],
+[
+"por",
+49.48
+],
+[
+"mí.",
+49.78
+]
+]
+},
+{
+"id": "re_arriba",
+"who": "milo",
+"text": "Al otro día, todo era *nuevo*. Hasta que miré para *arriba*.",
+"t": 50.72,
+"voice": 3.374,
+"dur": 6.0667,
+"mood": "feliz",
+"w": [
+[
+"Al",
+50.72
+],
+[
+"otro",
+50.88
+],
+[
+"día,",
+51.08
+],
+[
+"todo",
+51.42
+],
+[
+"era",
+51.8
+],
+[
+"*nuevo*.",
+52.08
+],
+[
+"Hasta",
+52.66
+],
+[
+"que",
+52.88
+],
+[
+"miré",
+53.1
+],
+[
+"para",
+53.32
+],
+[
+"*arriba*.",
+53.58
+]
+]
+}
+]

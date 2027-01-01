@@ -7,7 +7,7 @@ export class PV extends Pass{constructor(cam,w,h,ao){super();this.cam=cam;this.a
  vec3 W(vec2 u,float z){vec4 c=IV*vec4(u*2.-1.,z*2.-1.,1.);return c.xyz/c.w;}
  float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5);}
  float no(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+1.),f.x),f.y);}
- void main(){vec4 c=texture2D(t,v);float z=texture2D(d,v).x;vec3 p=W(v,z);vec3 n=normalize(cross(dFdx(p),dFdy(p)));if(n.y<0.)n=-n;gl_FragColor=c;if(z>.99999)return;
+ void main(){vec4 c=texture2D(t,v);c.rgb=min(c.rgb,vec3(4.));float z=texture2D(d,v).x;vec3 p=W(v,z);vec3 n=normalize(cross(dFdx(p),dFdy(p)));if(n.y<0.)n=-n;gl_FragColor=c;if(z>.99999)return;
  float u=clamp(1.-abs(p.z-182.)/21.,0.,1.),g=abs(p.x)<9.?3.4*u*u*(3.-2.*u):0.;
  float r=length(p.xz),pi=max(max(step(abs(p.x),8.5)*step(30.,p.z),step(abs(p.z),8.5)*step(30.,abs(p.x))),step(r,47.)*step(9.,r));
  if(pi<.5||n.y<.93||p.y>g+.5)return;

@@ -160,6 +160,6 @@ for x,t,g in E:add(F,x,t,g)
 w=wave.open(f'a/voz{H}.wav');v=np.frombuffer(w.readframes(10**9),np.int16)/32768;V=np.zeros(N);V[:min(N,len(v))]=v[:N]
 env=filt(np.abs(V),6);duck=1-.5*np.clip(env/.08,0,1)
 M/=np.sqrt((M[M!=0]**2).mean())
-X=V*1.0+M*.045*duck*1.25+F*.33*(1-(.84 if H=='5' else .62)*np.clip(env/.08,0,1));X=np.tanh(X*1.1);X=X[:int(DUR*sr)]
+X=V*1.0+M*.045*duck*1.25+F*.33*(1-(.84 if H>='5' else .62)*np.clip(env/.08,0,1));X=np.tanh(X*1.1);X=X[:int(DUR*sr)]
 with wave.open(f'a/mix{H}.wav','wb') as o:o.setnchannels(1);o.setsampwidth(2);o.setframerate(sr);o.writeframes((X/abs(X).max()*30000).astype(np.int16).tobytes())
 rms=lambda x:20*np.log10(np.sqrt((x**2).mean())+1e-9);print('voz',rms(V[V!=0]),'musica',rms(M*.045*duck*1.25),'fx pico',abs(F*.33).max())

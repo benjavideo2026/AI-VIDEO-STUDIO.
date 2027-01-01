@@ -118,3 +118,10 @@ Autos de carrera (`web/pista.js`; lámina `laminas/carrera.jpg`): Milo, celeste 
 
 ## Voces
 Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a ninguna persona real. Intensidad y ritmo de cada una: diccionario `CF` en `motor/tts.py`.
+
+## Personajes y lugares de las historias de pueblo (6 a 9)
+- **El topo** (El pozo; `web/pozo.js`, lámina `laminas/topo.jpg`): vecino de abajo, nariz rosa, bigotes, auriculares amarillos y campera azul. Pasa música. Voz: `voces/gigante.wav`.
+- **La sombra de Milo** (Sombras; `web/sombras.js`, lámina `laminas/sombra-milo.jpg`): silueta negra enorme con el pelo de Milo y ojos blancos que brillan. Cuida al pueblo de noche. Voz: `voces/gigante.wav`.
+- **El panadero** (`AV` con gorro): también vende la casa en Todo se vuelve oro. Voz: `voces/abuelo.wav`.
+- **Ramiro con zapatos de oro** (Todo se vuelve oro) y **con casco amarillo** (El día que se repite): accesorios de esa historia, la ropa es la de base.
+- La pantalla de la torre cambia de texto en cada historia (`web/ciudad.js`).
