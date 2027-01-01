@@ -1,6 +1,3 @@
 # 08-sonido
 
-Responsable: editor. Skill: sound-design / music-direction.
-
-| Tiempo | Capa | Sonido | Licencia |
-|---|---|---|---|
+Música y efectos sintetizados por código (`motor/son.py`), originales, sin samples de terceros. La música baja sola cuando alguien habla.

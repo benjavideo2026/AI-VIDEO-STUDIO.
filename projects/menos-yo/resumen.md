@@ -1,9 +1,7 @@
 # Menos yo
 
-Etapa: 02-historia (v2 con poderes, falta opinión del usuario)
+Etapa: render en curso, falta unir audio y revisar.
 
-El usuario pidió la versión con poderes. Teo es nivel cero en un pueblo donde todos tienen poderes; lo echan y descubre que él es la fuente de todos. Vuelve, le da la mano a Luna y su cero se vuelve infinito.
+Versión 3, según el video de referencia que pasó el usuario: misma estructura y ritmo, trama propia de superpoderes, diseño de bloques estilo Roblox. Teo copia los poderes que toca; termina con el Guardián y "Parte 2". Dura 2:07, vertical.
 
-Descartada: v1 del panadero (02-historia-v1-panadero.md).
-
-Pendiente: confirmar historia, duración y formato; completar brief; después guion. Sin gasto hasta ahora.
+Todo hecho por código en `motor/`, sin créditos.

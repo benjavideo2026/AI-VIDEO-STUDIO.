@@ -1,6 +1,11 @@
 {
   "nombre": "Menos yo",
-  "etapa": "02-historia",
-  "completadas": [],
-  "nota": "Borrador de historia para revisar; brief pendiente de aprobación"
+  "etapa": "09-edicion",
+  "completadas": [
+    "02-historia",
+    "03-guion",
+    "07-voz",
+    "08-sonido"
+  ],
+  "nota": "Render 1080x1920 en curso; falta mezclar audio y QA"
 }
