@@ -1,5 +1,5 @@
 LINES=[
-('gancho','milo','En este pueblo, todos son *ninjas*... menos *yo*.',.35,'epico'),
+('gancho','milo','En este pueblo, todos son *ninjas*... menos *yo*.',0.187,'epico'),
 ('farol','milo','Esto es *Villa Farol*. Acá, cuando se hace de noche, empieza lo *bueno*.',.25,'feliz'),
 ('rango','milo','Todos tienen un *rango*, y un *arma*.',.25,'feliz'),
 ('panadero','milo','El panadero es rango *F*, el más bajo. Tiene un *mazo*, para aplastar la masa del pan.',.25,'feliz'),

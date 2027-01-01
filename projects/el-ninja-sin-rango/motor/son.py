@@ -153,7 +153,7 @@ def pajaros(D):
     for k in range(int(D*1.6)):x=chirp()*(.2+.25*rng.random());a=int(rng.random()*D*sr);o[a:a+len(x)]+=x[:len(o)-a]
     return o*.5
 w=whoosh
-E=[(boom(1.2),at('gancho',None,.3),.7),(w(.6),at('gancho',None,.02),.5),(metal(),at('gancho','ninjas'),.3),(sad(),at('gancho','menos',.35),.22),
+E=[(boom(.8),at('gancho',None,.3),.4),(w(.6),at('gancho',None,.02),.5),(sad(),at('gancho','menos',.35),.22),
 (w(1.6),at('farol',None,.1),.4),(ding(),at('farol','Villa'),.35),(prende(1),at('farol','noche',-.3),.35),(ding(),at('farol','bueno'),.25),
 (pop(),at('rango','rango'),.45),(metal(),at('rango','arma',-.05),.55),(ding(),at('panadero','F'),.3),
 (ding(),at('peluquera','D'),.3),(w(.3),at('peluquera','segundo',-.35),.7),(metal(),at('peluquera','segundo',-.25),.55),(crack(),at('peluquera','remera',-.15),.5),
@@ -178,7 +178,7 @@ E=[(boom(1.2),at('gancho',None,.3),.7),(w(.6),at('gancho',None,.02),.5),(metal()
 (steps(.7),at('corri',None,.02),.5),(w(.7),at('corri','Salté',-.1),.7),(rise(1.1),at('corri','todo',-1.2),.35),(gongazo(4.5),at('corri','todo',-.12),1.9),(boom(2),at('corri','todo',-.12),1),
 (fantasma(1.2)[::-1],at('luces',None,.1),.6),(prende(1),at('luces','prendieron',-.3),.5),(ding(),at('luces','prendieron'),.45),(coro([65,69,72,77],2),at('luces','prendieron'),.4),
 (rise(.8),at('traje',None,.1),.3),(boom(1.2),at('traje','cambió',-.15),.7),(ding(),at('traje','cambió',-.1),.5),(ding(),at('traje','F',-.1),.4),
-(boom(1.2),at('alguien','alguien',-.1),.6),(w(1.4),at('alguien','ninja',-.3),.5),(boom(2),at('rangos','S',-.1),.9),(metal(),at('rangos','S'),.3),(w(.5),at('cara','máscara',-.3),.5),(latido(),at('cara','tenía'),.9),(latido(),at('cara','tenía',.6),.9),(boom(2.2),at('cara','misma',-.2),1),(coro([50,56,62],2),at('cara','misma'),.35),
+(boom(1.2),at('alguien','alguien',-.1),.6),(w(1.2),at('alguien','alguien',.3),.3),(boom(2),at('rangos','S',-.1),.9),(metal(),at('rangos','S'),.3),(w(.5),at('cara','máscara',-.3),.5),(latido(),at('cara','tenía'),.9),(latido(),at('cara','tenía',.6),.9),(boom(2.2),at('cara','misma',-.2),1),(coro([50,56,62],2),at('cara','misma'),.35),
 (boom(1.6),at('parte2',None,.02),.7),(campana(),at('parte2','próximamente',.3),.5)]
 q=at('panadero','mazo',-.3);E+=[(x,q+(k+.72)/1.55,g) for k in range(int((at('panadero')+d('panadero')-q)*1.55-.72)+1) for x,g in((golpe(),.9),(puff(),.45))]
 E+=[(x,at('freno',k,o),g) for k,o in(('una',.05),('dos',.05),('todas',-.05)) for x,g in((golpe(),1),(puff(),.7),(w(.25),.5))]

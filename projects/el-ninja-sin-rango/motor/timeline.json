@@ -4,7 +4,7 @@
 "who": "milo",
 "text": "En este pueblo, todos son *ninjas*... menos *yo*.",
 "t": 0.12,
-"voice": 2.727,
+"voice": 2.879,
 "dur": 3.0667,
 "mood": "epico",
 "w": [
@@ -18,11 +18,11 @@
 ],
 [
 "pueblo,",
-0.42
+0.44
 ],
 [
 "todos",
-0.74
+0.78
 ],
 [
 "son",
@@ -30,15 +30,15 @@
 ],
 [
 "*ninjas*...",
-1.56
+1.58
 ],
 [
 "menos",
-2.16
+2.28
 ],
 [
 "*yo*.",
-2.44
+2.56
 ]
 ]
 },
