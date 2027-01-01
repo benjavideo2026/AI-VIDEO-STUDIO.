@@ -1,0 +1,5 @@
+// node seq.js out.jpg W cols id:f,f,f id:...
+const {chromium}=require('playwright');const {execSync}=require('child_process');const fs=require('fs');
+(async()=>{const [out,W,...L]=process.argv.slice(2);const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('http://127.0.0.1:8125/web/index.html?h='+(process.env.H||'')+'&w='+W);await p.waitForFunction('window.ready',null,{timeout:70000});const d=out+'_d';fs.rmSync(d,{recursive:true,force:true});fs.mkdirSync(d);let n=0;
+for(const q of L){const [id,f]=q.split(':');for(const u of f.split(',')){const j=await p.evaluate(([i,u])=>{const o=TL.find(o=>o.id==i);try{return jpg(o.t+ +u)}catch(e){return 'E'+e.stack.slice(0,300)}},[id,u]);if(j[0]=='E')console.log(id,j);else fs.writeFileSync(`${d}/${String(n++).padStart(3,0)}.jpg`,Buffer.from(j,'base64'))}}
+await b.close();const c=Math.min(7,n);execSync(`ffmpeg -v error -y -pattern_type glob -i "${d}/*.jpg" -vf tile=${c}x${Math.ceil(n/c)} -frames:v 1 ${out}`)})()

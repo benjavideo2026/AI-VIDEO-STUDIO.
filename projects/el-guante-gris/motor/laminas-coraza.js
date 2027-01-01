@@ -1,0 +1,7 @@
+// node laminas-coraza.js carpeta : láminas de frente, 3/4, perfil y espalda de las armaduras (servidor prendido)
+const {chromium}=require('playwright');const fs=require('fs');const {execFileSync}=require('child_process');
+(async()=>{const out=process.argv[2];fs.mkdirSync(out,{recursive:true});const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto('http://127.0.0.1:8125/web/index.html?w=400');await p.waitForFunction('window.ready',null,{timeout:70000});
+for(const n of ['mguante','mfeo','mtodo','sofia','ramiroa','ramirico','pan','veci','carte','papa','papao','coloso','gigante','ollita']){const F=[];for(const [i,r] of [0,.75,1.571,3.1416].entries()){const j=await p.evaluate(([n,r])=>prueba(()=>{const{env,cam,put}=M,{N,SET,colas,ollita}=K;env('coraza');SET.fuenteF.visible=false;if(n=='ollita'){ollita(1.3,{z:8,r});cam(0,3,20,0,1.6,8,26)}else{const a=put(N[n],0,8,r,n.startsWith('papao')?'zen':'happy','idle');colas(a,1.3,.3);const s=a.S||1;cam(0,4.6*s,8+19*s,0,3.3*s,8,30)}}),[n,r]);F.push(`${out}/${n}-${i}.jpg`);fs.writeFileSync(F[i],Buffer.from(j,'base64'))}
+execFileSync('ffmpeg',['-v','error','-y',...F.flatMap(f=>['-i',f]),'-filter_complex','hstack=4','-q:v','4',`${out}/coraza-${n}.jpg`]);F.forEach(f=>fs.unlinkSync(f))}
+await b.close()})()

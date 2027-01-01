@@ -1,0 +1,14 @@
+{
+  "nombre": "Menos yo",
+  "etapa": "11-entrega",
+  "completadas": [
+    "02-historia",
+    "03-guion",
+    "06-generacion",
+    "07-voz",
+    "08-sonido",
+    "09-edicion",
+    "10-qa"
+  ],
+  "nota": "Parte 1 entregada. El usuario la descartó: pidió otra voz, otro tema y mejor 3D. Sigue en projects/el-amuleto-oxidado"
+}

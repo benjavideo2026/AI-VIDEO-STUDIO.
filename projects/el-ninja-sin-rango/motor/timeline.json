@@ -1,0 +1,2249 @@
+[
+{
+"id": "gancho",
+"who": "milo",
+"text": "En este pueblo, todos son *ninjas*... menos *yo*.",
+"t": 0.12,
+"voice": 2.879,
+"dur": 3.0667,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.24
+],
+[
+"pueblo,",
+0.44
+],
+[
+"todos",
+0.78
+],
+[
+"son",
+1.24
+],
+[
+"*ninjas*...",
+1.58
+],
+[
+"menos",
+2.28
+],
+[
+"*yo*.",
+2.56
+]
+]
+},
+{
+"id": "farol",
+"who": "milo",
+"text": "Esto es *Villa Farol*. Acá, cuando se hace de noche, empieza lo *bueno*.",
+"t": 3.1867,
+"voice": 4.096,
+"dur": 4.3333,
+"mood": "feliz",
+"w": [
+[
+"Esto",
+3.187
+],
+[
+"es",
+3.42
+],
+[
+"*Villa",
+3.753
+],
+[
+"Farol*.",
+4.087
+],
+[
+"Acá,",
+4.42
+],
+[
+"cuando",
+5.14
+],
+[
+"se",
+5.18
+],
+[
+"hace",
+5.42
+],
+[
+"de",
+5.58
+],
+[
+"noche,",
+5.74
+],
+[
+"empieza",
+6.36
+],
+[
+"lo",
+6.66
+],
+[
+"*bueno*.",
+6.92
+]
+]
+},
+{
+"id": "rango",
+"who": "milo",
+"text": "Todos tienen un *rango*, y un *arma*.",
+"t": 7.52,
+"voice": 2.056,
+"dur": 2.3,
+"mood": "feliz",
+"w": [
+[
+"Todos",
+7.52
+],
+[
+"tienen",
+7.7
+],
+[
+"un",
+8.08
+],
+[
+"*rango*,",
+8.3
+],
+[
+"y",
+8.6
+],
+[
+"un",
+8.96
+],
+[
+"*arma*.",
+9.14
+]
+]
+},
+{
+"id": "panadero",
+"who": "milo",
+"text": "El panadero es rango *F*, el más bajo. Tiene un *mazo*, para aplastar la masa del pan.",
+"t": 9.82,
+"voice": 5.369,
+"dur": 5.6333,
+"mood": "feliz",
+"w": [
+[
+"El",
+9.82
+],
+[
+"panadero",
+9.98
+],
+[
+"es",
+10.5
+],
+[
+"rango",
+10.68
+],
+[
+"*F*,",
+11.04
+],
+[
+"el",
+11.62
+],
+[
+"más",
+11.74
+],
+[
+"bajo.",
+11.92
+],
+[
+"Tiene",
+12.66
+],
+[
+"un",
+12.92
+],
+[
+"*mazo*,",
+13.08
+],
+[
+"para",
+13.42
+],
+[
+"aplastar",
+13.7
+],
+[
+"la",
+14.2
+],
+[
+"masa",
+14.36
+],
+[
+"del",
+14.6
+],
+[
+"pan.",
+14.8
+]
+]
+},
+{
+"id": "peluquera",
+"who": "milo",
+"text": "La peluquera es rango D. Te corta el pelo en un *segundo*... y a veces, la *remera*.",
+"t": 15.4533,
+"voice": 5.473,
+"dur": 5.7667,
+"mood": "feliz",
+"w": [
+[
+"La",
+15.453
+],
+[
+"peluquera",
+15.56
+],
+[
+"es",
+16.14
+],
+[
+"rango",
+16.6
+],
+[
+"D.",
+17.14
+],
+[
+"Te",
+17.72
+],
+[
+"corta",
+17.92
+],
+[
+"el",
+18.28
+],
+[
+"pelo",
+18.4
+],
+[
+"en",
+18.6
+],
+[
+"un",
+18.78
+],
+[
+"*segundo*...",
+18.88
+],
+[
+"y",
+19.34
+],
+[
+"a",
+19.62
+],
+[
+"veces,",
+19.7
+],
+[
+"la",
+19.96
+],
+[
+"*remera*.",
+20.32
+]
+]
+},
+{
+"id": "cartero",
+"who": "milo",
+"text": "Y el cartero es rango C. Te tira las cartas por la *ventana*. Aunque esté *cerrada*.",
+"t": 21.22,
+"voice": 5.079,
+"dur": 5.4333,
+"mood": "feliz",
+"w": [
+[
+"Y",
+21.22
+],
+[
+"el",
+21.36
+],
+[
+"cartero",
+21.48
+],
+[
+"es",
+22.02
+],
+[
+"rango",
+22.16
+],
+[
+"C.",
+22.64
+],
+[
+"Te",
+23.1
+],
+[
+"tira",
+23.18
+],
+[
+"las",
+23.36
+],
+[
+"cartas",
+23.6
+],
+[
+"por",
+23.96
+],
+[
+"la",
+24.16
+],
+[
+"*ventana*.",
+24.3
+],
+[
+"Aunque",
+25.04
+],
+[
+"esté",
+25.38
+],
+[
+"*cerrada*.",
+25.68
+]
+]
+},
+{
+"id": "raras",
+"who": "milo",
+"text": "Pero en Villa Farol hay tres cosas *raras*.",
+"t": 26.6533,
+"voice": 2.457,
+"dur": 2.7,
+"mood": "misterio",
+"w": [
+[
+"Pero",
+26.653
+],
+[
+"en",
+26.78
+],
+[
+"Villa",
+27.033
+],
+[
+"Farol",
+27.287
+],
+[
+"hay",
+27.54
+],
+[
+"tres",
+27.8
+],
+[
+"cosas",
+28.08
+],
+[
+"*raras*.",
+28.42
+]
+]
+},
+{
+"id": "gong",
+"who": "milo",
+"text": "Una: en la plaza hay un gong *gigante*, y nadie tiene con qué *tocarlo*.",
+"t": 29.3533,
+"voice": 4.28,
+"dur": 4.5333,
+"mood": "misterio",
+"w": [
+[
+"Una:",
+29.353
+],
+[
+"en",
+29.9
+],
+[
+"la",
+29.94
+],
+[
+"plaza",
+30.04
+],
+[
+"hay",
+30.4
+],
+[
+"un",
+30.6
+],
+[
+"gong",
+30.72
+],
+[
+"*gigante*,",
+30.9
+],
+[
+"y",
+31.46
+],
+[
+"nadie",
+32.06
+],
+[
+"tiene",
+32.28
+],
+[
+"con",
+32.6
+],
+[
+"qué",
+32.84
+],
+[
+"*tocarlo*.",
+32.96
+]
+]
+},
+{
+"id": "apaga",
+"who": "milo",
+"text": "Dos: cada noche, se apaga un *farol*.",
+"t": 33.8867,
+"voice": 2.244,
+"dur": 2.6333,
+"mood": "misterio",
+"w": [
+[
+"Dos:",
+33.887
+],
+[
+"cada",
+34.3
+],
+[
+"noche,",
+34.4
+],
+[
+"se",
+34.72
+],
+[
+"apaga",
+35.04
+],
+[
+"un",
+35.38
+],
+[
+"*farol*.",
+35.6
+]
+]
+},
+{
+"id": "nunca",
+"who": "milo",
+"text": "Y tres: el panadero *nunca* quiso subir de rango.",
+"t": 36.52,
+"voice": 3.013,
+"dur": 3.3667,
+"mood": "misterio",
+"w": [
+[
+"Y",
+36.52
+],
+[
+"tres:",
+36.64
+],
+[
+"el",
+37.24
+],
+[
+"panadero",
+37.3
+],
+[
+"*nunca*",
+37.72
+],
+[
+"quiso",
+37.98
+],
+[
+"subir",
+38.56
+],
+[
+"de",
+38.88
+],
+[
+"rango.",
+39.12
+]
+]
+},
+{
+"id": "diez",
+"who": "milo",
+"text": "Cuando cumplís *diez años*, tocás la campana, y se desbloquea tu rango, tu arma, y tu *traje*.",
+"t": 39.8867,
+"voice": 5.584,
+"dur": 5.9,
+"mood": "epico",
+"w": [
+[
+"Cuando",
+39.887
+],
+[
+"cumplís",
+40.04
+],
+[
+"*diez",
+40.52
+],
+[
+"años*,",
+40.7
+],
+[
+"tocás",
+41.18
+],
+[
+"la",
+41.46
+],
+[
+"campana,",
+41.64
+],
+[
+"y",
+42.12
+],
+[
+"se",
+42.58
+],
+[
+"desbloquea",
+42.7
+],
+[
+"tu",
+43.34
+],
+[
+"rango,",
+43.52
+],
+[
+"tu",
+44.18
+],
+[
+"arma,",
+44.26
+],
+[
+"y",
+44.56
+],
+[
+"tu",
+44.9
+],
+[
+"*traje*.",
+45.02
+]
+]
+},
+{
+"id": "sofi",
+"who": "milo",
+"text": "A mi amiga Sofi le salió rango *B*, y dos abanicos que tiran *viento*.",
+"t": 45.7867,
+"voice": 3.976,
+"dur": 4.2333,
+"mood": "feliz",
+"w": [
+[
+"A",
+45.787
+],
+[
+"mi",
+45.9
+],
+[
+"amiga",
+46.0
+],
+[
+"Sofi",
+46.273
+],
+[
+"le",
+46.547
+],
+[
+"salió",
+46.82
+],
+[
+"rango",
+47.16
+],
+[
+"*B*,",
+47.52
+],
+[
+"y",
+47.74
+],
+[
+"dos",
+48.04
+],
+[
+"abanicos",
+48.24
+],
+[
+"que",
+48.72
+],
+[
+"tiran",
+48.94
+],
+[
+"*viento*.",
+49.24
+]
+]
+},
+{
+"id": "ramiroa",
+"who": "milo",
+"text": "A Ramiro, rango *A*. ¡Con una espada de *fuego*!",
+"t": 50.02,
+"voice": 2.792,
+"dur": 3.0333,
+"mood": "pelea",
+"w": [
+[
+"A",
+50.02
+],
+[
+"Ramiro,",
+50.14
+],
+[
+"rango",
+50.5
+],
+[
+"*A*.",
+50.78
+],
+[
+"¡Con",
+51.4
+],
+[
+"una",
+51.56
+],
+[
+"espada",
+51.76
+],
+[
+"de",
+52.1
+],
+[
+"*fuego*!",
+52.26
+]
+]
+},
+{
+"id": "palo",
+"who": "milo",
+"text": "Y a mí... me salió un *palo*.",
+"t": 53.0533,
+"voice": 1.731,
+"dur": 2.2667,
+"mood": "nada",
+"w": [
+[
+"Y",
+53.053
+],
+[
+"a",
+53.16
+],
+[
+"mí...",
+53.26
+],
+[
+"me",
+53.48
+],
+[
+"salió",
+53.96
+],
+[
+"un",
+54.26
+],
+[
+"*palo*.",
+54.42
+]
+]
+},
+{
+"id": "pregunta",
+"who": "milo",
+"text": "Y en mi vincha, no había una letra. Había una *pregunta*.",
+"t": 55.32,
+"voice": 3.127,
+"dur": 3.4333,
+"mood": "triste",
+"w": [
+[
+"Y",
+55.32
+],
+[
+"en",
+55.42
+],
+[
+"mi",
+55.56
+],
+[
+"vincha,",
+55.64
+],
+[
+"no",
+56.0
+],
+[
+"había",
+56.2
+],
+[
+"una",
+56.38
+],
+[
+"letra.",
+56.6
+],
+[
+"Había",
+57.32
+],
+[
+"una",
+57.5
+],
+[
+"*pregunta*.",
+57.7
+]
+]
+},
+{
+"id": "barrer",
+"who": "ramiro",
+"text": "¡Miren! ¡Vino a *barrer*!",
+"t": 58.7533,
+"voice": 1.474,
+"dur": 1.7333,
+"mood": "triste",
+"w": [
+[
+"¡Miren!",
+58.753
+],
+[
+"¡Vino",
+59.46
+],
+[
+"a",
+59.64
+],
+[
+"*barrer*!",
+59.82
+]
+]
+},
+{
+"id": "rieron",
+"who": "milo",
+"text": "Se rieron todos. Menos Sofi... y el *panadero*.",
+"t": 60.4867,
+"voice": 3.288,
+"dur": 3.6333,
+"mood": "triste",
+"w": [
+[
+"Se",
+60.487
+],
+[
+"rieron",
+60.693
+],
+[
+"todos.",
+60.9
+],
+[
+"Menos",
+61.98
+],
+[
+"Sofi...",
+62.32
+],
+[
+"y",
+62.78
+],
+[
+"el",
+63.06
+],
+[
+"*panadero*.",
+63.2
+]
+]
+},
+{
+"id": "selva",
+"who": "milo",
+"text": "Esa noche, agarré mi palo, y me fui a entrenar a la *selva*.",
+"t": 64.12,
+"voice": 3.718,
+"dur": 4.0333,
+"mood": "misterio",
+"w": [
+[
+"Esa",
+64.12
+],
+[
+"noche,",
+64.4
+],
+[
+"agarré",
+64.66
+],
+[
+"mi",
+65.44
+],
+[
+"palo,",
+65.56
+],
+[
+"y",
+65.98
+],
+[
+"me",
+66.24
+],
+[
+"fui",
+66.36
+],
+[
+"a",
+66.54
+],
+[
+"entrenar",
+66.72
+],
+[
+"a",
+67.1
+],
+[
+"la",
+67.22
+],
+[
+"*selva*.",
+67.32
+]
+]
+},
+{
+"id": "arbol",
+"who": "milo",
+"text": "El primer día, le pegué a un árbol. Y el árbol, me pegó a *mí*.",
+"t": 68.1533,
+"voice": 3.675,
+"dur": 4.0333,
+"mood": "feliz",
+"w": [
+[
+"El",
+68.153
+],
+[
+"primer",
+68.28
+],
+[
+"día,",
+68.56
+],
+[
+"le",
+68.88
+],
+[
+"pegué",
+69.08
+],
+[
+"a",
+69.34
+],
+[
+"un",
+69.44
+],
+[
+"árbol.",
+69.58
+],
+[
+"Y",
+69.92
+],
+[
+"el",
+70.48
+],
+[
+"árbol,",
+70.62
+],
+[
+"me",
+70.92
+],
+[
+"pegó",
+71.14
+],
+[
+"a",
+71.42
+],
+[
+"*mí*.",
+71.54
+]
+]
+},
+{
+"id": "noqui",
+"who": "milo",
+"text": "Ahí conocí a *Ñoqui*. Un carpincho que no se asusta con *nada*.",
+"t": 72.1867,
+"voice": 3.878,
+"dur": 4.3333,
+"mood": "feliz",
+"w": [
+[
+"Ahí",
+72.187
+],
+[
+"conocí",
+72.563
+],
+[
+"a",
+72.94
+],
+[
+"*Ñoqui*.",
+73.4
+],
+[
+"Un",
+73.86
+],
+[
+"carpincho",
+74.0
+],
+[
+"que",
+74.6
+],
+[
+"no",
+74.76
+],
+[
+"se",
+74.88
+],
+[
+"asusta",
+75.04
+],
+[
+"con",
+75.36
+],
+[
+"*nada*.",
+75.66
+]
+]
+},
+{
+"id": "troncos",
+"who": "milo",
+"text": "Salté troncos. Me caí *mil* veces.",
+"t": 76.52,
+"voice": 2.492,
+"dur": 2.8,
+"mood": "feliz",
+"w": [
+[
+"Salté",
+76.52
+],
+[
+"troncos.",
+76.88
+],
+[
+"Me",
+77.86
+],
+[
+"caí",
+77.98
+],
+[
+"*mil*",
+78.2
+],
+[
+"veces.",
+78.36
+]
+]
+},
+{
+"id": "cascada",
+"who": "milo",
+"text": "Entrené abajo de la cascada, con los ojos *cerrados*, hasta escuchar cada *gota*.",
+"t": 79.32,
+"voice": 4.936,
+"dur": 5.3333,
+"mood": "misterio",
+"w": [
+[
+"Entrené",
+79.32
+],
+[
+"abajo",
+79.84
+],
+[
+"de",
+80.16
+],
+[
+"la",
+80.38
+],
+[
+"cascada,",
+80.5
+],
+[
+"con",
+81.08
+],
+[
+"los",
+81.4
+],
+[
+"ojos",
+81.6
+],
+[
+"*cerrados*,",
+81.84
+],
+[
+"hasta",
+82.38
+],
+[
+"escuchar",
+83.04
+],
+[
+"cada",
+83.54
+],
+[
+"*gota*.",
+83.8
+]
+]
+},
+{
+"id": "pan",
+"who": "milo",
+"text": "Y cada mañana, al lado mío, aparecía un pan *calentito*.",
+"t": 84.6533,
+"voice": 3.613,
+"dur": 3.8667,
+"mood": "feliz",
+"w": [
+[
+"Y",
+84.653
+],
+[
+"cada",
+84.72
+],
+[
+"mañana,",
+84.94
+],
+[
+"al",
+85.5
+],
+[
+"lado",
+85.66
+],
+[
+"mío,",
+85.78
+],
+[
+"aparecía",
+86.34
+],
+[
+"un",
+86.98
+],
+[
+"pan",
+87.38
+],
+[
+"*calentito*.",
+87.64
+]
+]
+},
+{
+"id": "caia",
+"who": "milo",
+"text": "Yo pensé que a alguien se le *caía*.",
+"t": 88.52,
+"voice": 2.048,
+"dur": 2.5,
+"mood": "feliz",
+"w": [
+[
+"Yo",
+88.52
+],
+[
+"pensé",
+88.66
+],
+[
+"que",
+89.12
+],
+[
+"a",
+89.24
+],
+[
+"alguien",
+89.36
+],
+[
+"se",
+89.74
+],
+[
+"le",
+89.92
+],
+[
+"*caía*.",
+90.04
+]
+]
+},
+{
+"id": "cien",
+"who": "milo",
+"text": "Cien días después, volví al *pueblo*.",
+"t": 91.02,
+"voice": 2.108,
+"dur": 2.4,
+"mood": "epico",
+"w": [
+[
+"Cien",
+91.02
+],
+[
+"días",
+91.14
+],
+[
+"después,",
+91.48
+],
+[
+"volví",
+92.1
+],
+[
+"al",
+92.37
+],
+[
+"*pueblo*.",
+92.64
+]
+]
+},
+{
+"id": "mira",
+"who": "sofi",
+"text": "Milo, *mirá*. Queda un solo farol *prendido*.",
+"t": 93.42,
+"voice": 2.738,
+"dur": 3.0333,
+"mood": "misterio",
+"w": [
+[
+"Milo,",
+93.42
+],
+[
+"*mirá*.",
+93.84
+],
+[
+"Queda",
+94.48
+],
+[
+"un",
+94.64
+],
+[
+"solo",
+94.88
+],
+[
+"farol",
+95.14
+],
+[
+"*prendido*.",
+95.48
+]
+]
+},
+{
+"id": "escobita",
+"who": "ramiro",
+"text": "¡Ey, escobita! ¡Peleá *conmigo*!",
+"t": 96.4533,
+"voice": 2.464,
+"dur": 2.7,
+"mood": "pelea",
+"w": [
+[
+"¡Ey,",
+96.453
+],
+[
+"escobita!",
+97.1
+],
+[
+"¡Peleá",
+97.92
+],
+[
+"*conmigo*!",
+98.22
+]
+]
+},
+{
+"id": "ultimo",
+"who": "milo",
+"text": "Levantó su espada de fuego. Y justo ahí... se apagó el *último* farol.",
+"t": 99.1533,
+"voice": 4.285,
+"dur": 4.8333,
+"mood": "pelea",
+"w": [
+[
+"Levantó",
+99.153
+],
+[
+"su",
+99.68
+],
+[
+"espada",
+99.88
+],
+[
+"de",
+100.34
+],
+[
+"fuego.",
+100.5
+],
+[
+"Y",
+100.8
+],
+[
+"justo",
+101.16
+],
+[
+"ahí...",
+101.44
+],
+[
+"se",
+101.76
+],
+[
+"apagó",
+102.1
+],
+[
+"el",
+102.48
+],
+[
+"*último*",
+102.64
+],
+[
+"farol.",
+102.92
+]
+]
+},
+{
+"id": "sombras",
+"who": "milo",
+"text": "Y de la oscuridad, salieron las *sombras*.",
+"t": 103.9867,
+"voice": 2.564,
+"dur": 2.9667,
+"mood": "miedo",
+"w": [
+[
+"Y",
+103.987
+],
+[
+"de",
+104.08
+],
+[
+"la",
+104.16
+],
+[
+"oscuridad,",
+104.28
+],
+[
+"salieron",
+104.82
+],
+[
+"las",
+105.62
+],
+[
+"*sombras*.",
+105.88
+]
+]
+},
+{
+"id": "largo",
+"who": "milo",
+"text": "Ramiro les pegó con la espada. ¡Y la espada pasó de *largo*!",
+"t": 106.9533,
+"voice": 3.718,
+"dur": 3.9667,
+"mood": "miedo",
+"w": [
+[
+"Ramiro",
+106.953
+],
+[
+"les",
+107.4
+],
+[
+"pegó",
+107.58
+],
+[
+"con",
+107.92
+],
+[
+"la",
+108.12
+],
+[
+"espada.",
+108.26
+],
+[
+"¡Y",
+108.7
+],
+[
+"la",
+109.18
+],
+[
+"espada",
+109.3
+],
+[
+"pasó",
+109.62
+],
+[
+"de",
+109.94
+],
+[
+"*largo*!",
+110.12
+]
+]
+},
+{
+"id": "cerrados",
+"who": "milo",
+"text": "Nadie veía *nada*. Pero yo, había entrenado con los ojos *cerrados*.",
+"t": 110.92,
+"voice": 4.264,
+"dur": 4.5667,
+"mood": "pelea",
+"w": [
+[
+"Nadie",
+110.92
+],
+[
+"veía",
+111.34
+],
+[
+"*nada*.",
+111.76
+],
+[
+"Pero",
+112.04
+],
+[
+"yo,",
+112.74
+],
+[
+"había",
+113.0
+],
+[
+"entrenado",
+113.56
+],
+[
+"con",
+114.12
+],
+[
+"los",
+114.32
+],
+[
+"ojos",
+114.48
+],
+[
+"*cerrados*.",
+114.7
+]
+]
+},
+{
+"id": "freno",
+"who": "milo",
+"text": "Escuché una. Escuché *dos*. ¡Y las frené a *todas*!",
+"t": 115.4867,
+"voice": 3.088,
+"dur": 3.3333,
+"mood": "pelea",
+"w": [
+[
+"Escuché",
+115.487
+],
+[
+"una.",
+115.96
+],
+[
+"Escuché",
+116.46
+],
+[
+"*dos*.",
+116.82
+],
+[
+"¡Y",
+117.04
+],
+[
+"las",
+117.42
+],
+[
+"frené",
+117.58
+],
+[
+"a",
+117.94
+],
+[
+"*todas*!",
+118.06
+]
+]
+},
+{
+"id": "salve",
+"who": "milo",
+"text": "Salvé a Sofi. Y también, a *Ramiro*.",
+"t": 118.82,
+"voice": 2.549,
+"dur": 2.8,
+"mood": "pelea",
+"w": [
+[
+"Salvé",
+118.82
+],
+[
+"a",
+119.06
+],
+[
+"Sofi.",
+119.3
+],
+[
+"Y",
+119.54
+],
+[
+"también,",
+119.98
+],
+[
+"a",
+120.34
+],
+[
+"*Ramiro*.",
+120.88
+]
+]
+},
+{
+"id": "muchas",
+"who": "milo",
+"text": "Pero eran *demasiadas*.",
+"t": 121.62,
+"voice": 1.346,
+"dur": 1.8,
+"mood": "miedo",
+"w": [
+[
+"Pero",
+121.62
+],
+[
+"eran",
+121.78
+],
+[
+"*demasiadas*.",
+122.1
+]
+]
+},
+{
+"id": "mango",
+"who": "milo",
+"text": "Entonces apareció el panadero. Agarró su mazo, y le sacó el *mango*.",
+"t": 123.42,
+"voice": 4.231,
+"dur": 4.5333,
+"mood": "misterio",
+"w": [
+[
+"Entonces",
+123.42
+],
+[
+"apareció",
+123.88
+],
+[
+"el",
+124.5
+],
+[
+"panadero.",
+124.6
+],
+[
+"Agarró",
+125.36
+],
+[
+"su",
+125.66
+],
+[
+"mazo,",
+125.84
+],
+[
+"y",
+126.18
+],
+[
+"le",
+126.7
+],
+[
+"sacó",
+126.8
+],
+[
+"el",
+127.06
+],
+[
+"*mango*.",
+127.18
+]
+]
+},
+{
+"id": "cuarenta",
+"who": "panadero",
+"text": "Hace cuarenta años, que espero ese *palo*.",
+"t": 127.9533,
+"voice": 2.912,
+"dur": 3.3,
+"mood": "misterio",
+"w": [
+[
+"Hace",
+127.953
+],
+[
+"cuarenta",
+128.2
+],
+[
+"años,",
+128.84
+],
+[
+"que",
+129.2
+],
+[
+"espero",
+129.56
+],
+[
+"ese",
+130.02
+],
+[
+"*palo*.",
+130.3
+]
+]
+},
+{
+"id": "justo",
+"who": "milo",
+"text": "Lo puso en el mazo... ¡y entró *justo*!",
+"t": 131.2533,
+"voice": 2.365,
+"dur": 2.7,
+"mood": "rey",
+"w": [
+[
+"Lo",
+131.253
+],
+[
+"puso",
+131.4
+],
+[
+"en",
+131.7
+],
+[
+"el",
+131.84
+],
+[
+"mazo...",
+131.94
+],
+[
+"¡y",
+132.34
+],
+[
+"entró",
+132.68
+],
+[
+"*justo*!",
+133.02
+]
+]
+},
+{
+"id": "fundador",
+"who": "panadero",
+"text": "La F no es del peor, Milo. Es de *Fundador*.",
+"t": 133.9533,
+"voice": 3.139,
+"dur": 3.6333,
+"mood": "rey",
+"w": [
+[
+"La",
+133.953
+],
+[
+"F",
+134.1
+],
+[
+"no",
+134.32
+],
+[
+"es",
+134.72
+],
+[
+"del",
+134.86
+],
+[
+"peor,",
+134.98
+],
+[
+"Milo.",
+135.44
+],
+[
+"Es",
+136.14
+],
+[
+"de",
+136.24
+],
+[
+"*Fundador*.",
+136.38
+]
+]
+},
+{
+"id": "corri",
+"who": "milo",
+"text": "Corrí. Salté. ¡Y le pegué al gong, con *todo*!",
+"t": 137.5867,
+"voice": 3.179,
+"dur": 4.0667,
+"mood": "rey",
+"w": [
+[
+"Corrí.",
+137.587
+],
+[
+"Salté.",
+138.36
+],
+[
+"¡Y",
+138.78
+],
+[
+"le",
+139.22
+],
+[
+"pegué",
+139.36
+],
+[
+"al",
+139.62
+],
+[
+"gong,",
+139.8
+],
+[
+"con",
+139.98
+],
+[
+"*todo*!",
+140.26
+]
+]
+},
+{
+"id": "luces",
+"who": "milo",
+"text": "Las sombras desaparecieron. ¡Y se prendieron todos los *faroles*!",
+"t": 141.6533,
+"voice": 3.795,
+"dur": 4.1,
+"mood": "rey",
+"w": [
+[
+"Las",
+141.653
+],
+[
+"sombras",
+141.8
+],
+[
+"desaparecieron.",
+142.22
+],
+[
+"¡Y",
+143.08
+],
+[
+"se",
+143.6
+],
+[
+"prendieron",
+143.7
+],
+[
+"todos",
+144.2
+],
+[
+"los",
+144.52
+],
+[
+"*faroles*!",
+144.78
+]
+]
+},
+{
+"id": "traje",
+"who": "milo",
+"text": "Mi traje cambió. Y en mi vincha, apareció una *F*.",
+"t": 145.7533,
+"voice": 2.892,
+"dur": 3.3333,
+"mood": "rey",
+"w": [
+[
+"Mi",
+145.753
+],
+[
+"traje",
+145.86
+],
+[
+"cambió.",
+146.16
+],
+[
+"Y",
+146.66
+],
+[
+"en",
+147.0
+],
+[
+"mi",
+147.12
+],
+[
+"vincha,",
+147.35
+],
+[
+"apareció",
+147.58
+],
+[
+"una",
+148.12
+],
+[
+"*F*.",
+148.28
+]
+]
+},
+{
+"id": "alguien",
+"who": "milo",
+"text": "Pero arriba de la pagoda, había *alguien*. Un ninja, con una letra que nadie había visto *nunca*.",
+"t": 149.0867,
+"voice": 5.698,
+"dur": 6.0333,
+"mood": "miedo",
+"w": [
+[
+"Pero",
+149.087
+],
+[
+"arriba",
+149.24
+],
+[
+"de",
+149.52
+],
+[
+"la",
+149.7
+],
+[
+"pagoda,",
+149.8
+],
+[
+"había",
+150.24
+],
+[
+"*alguien*.",
+150.7
+],
+[
+"Un",
+151.62
+],
+[
+"ninja,",
+151.8
+],
+[
+"con",
+152.18
+],
+[
+"una",
+152.64
+],
+[
+"letra",
+152.84
+],
+[
+"que",
+153.16
+],
+[
+"nadie",
+153.34
+],
+[
+"había",
+153.56
+],
+[
+"visto",
+153.9
+],
+[
+"*nunca*.",
+154.22
+]
+]
+},
+{
+"id": "rangos",
+"who": "milo",
+"text": "Rango *S*.",
+"t": 155.12,
+"voice": 0.745,
+"dur": 1.7,
+"mood": "miedo",
+"w": [
+[
+"Rango",
+155.12
+],
+[
+"*S*.",
+155.493
+]
+]
+},
+{
+"id": "cara",
+"who": "milo",
+"text": "Se sacó la máscara. Y tenía... mi misma *cara*.",
+"t": 156.82,
+"voice": 2.885,
+"dur": 3.7,
+"mood": "miedo",
+"w": [
+[
+"Se",
+156.82
+],
+[
+"sacó",
+156.98
+],
+[
+"la",
+157.3
+],
+[
+"máscara.",
+157.42
+],
+[
+"Y",
+157.88
+],
+[
+"tenía...",
+158.3
+],
+[
+"mi",
+158.64
+],
+[
+"misma",
+158.92
+],
+[
+"*cara*.",
+159.22
+]
+]
+},
+{
+"id": "parte2",
+"who": "milo",
+"text": "*Parte dos*, próximamente.",
+"t": 160.52,
+"voice": 1.626,
+"dur": 3.3333,
+"mood": "miedo",
+"w": [
+[
+"*Parte",
+160.52
+],
+[
+"dos*,",
+160.74
+],
+[
+"próximamente.",
+161.22
+]
+]
+}
+]

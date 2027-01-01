@@ -8,7 +8,7 @@ def validate():
     skills = sorted((ROOT / ".claude/skills").glob("*/SKILL.md"))
     agents = sorted((ROOT / ".claude/agents").glob("*.md"))
     names = {p.parent.name for p in skills}
-    if len(skills) != 28: e.append(f"{len(skills)} skills (se esperaban 28)")
+    if len(skills) != 30: e.append(f"{len(skills)} skills (se esperaban 30)")
     if len(agents) != 7: e.append(f"{len(agents)} agentes (se esperaban 7)")
     for p in skills:
         t = p.read_text(encoding="utf-8")
@@ -32,5 +32,5 @@ def validate():
 
 if __name__ == "__main__":
     e = validate()
-    print("\n".join(e) if e else "OK: 28 skills, 7 agentes, referencias válidas")
+    print("\n".join(e) if e else "OK: 30 skills, 7 agentes, referencias válidas")
     sys.exit(bool(e))

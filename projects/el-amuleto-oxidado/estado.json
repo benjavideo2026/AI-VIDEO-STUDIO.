@@ -1,0 +1,16 @@
+{
+  "nombre": "El amuleto oxidado",
+  "etapa": "11-entrega",
+  "completadas": [
+    "00-brief",
+    "02-historia",
+    "03-guion",
+    "04-storyboard",
+    "06-generacion",
+    "07-voz",
+    "08-sonido",
+    "09-edicion",
+    "10-qa"
+  ],
+  "nota": "Parte 1 entregada; falta opinión del usuario"
+}

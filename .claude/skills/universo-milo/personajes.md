@@ -1,0 +1,106 @@
+# Personajes fijos
+
+Hay dos elencos y no se mezclan ni se reemplazan, salvo pedido del usuario:
+- **Las máscaras:** Milo, Sofi, Ramiro, Nona, Pulga y Titán (motor: `M2`, `RB` y `RM` en `web/robots.js`).
+- **El amuleto:** Teo, Luna, Bruno, el abuelo, Chispa y los dragones (motor: `P` y `DR` en `web/mundo.js`).
+
+**Fijo siempre:** cara, piel, pelo, ojos, anteojos, tamaño, carácter y voz.
+**Puede cambiar:** la ropa. La que figura acá es la de base de cada uno; ver "Vestuario" al final. Los colores son los del motor; en pantalla la luz los aclara un poco.
+
+# Elenco de las máscaras
+
+## Milo (protagonista y narrador)
+Lámina: `laminas/milo.jpg`. Voz: `voces/milo.wav`.
+- **Piel** #e9b48a. **Pelo** castaño ondulado con volumen, #4a2716. **Ojos** verdes #3f7a4a.
+- **Campera** amarilla #e8a22c, cuello y puños crema #f4ead6, dos bolsillos.
+- **Remera** crema con rayas rojas #c4472e. **Pantalón** azul #3b5578. **Zapatos** marrones #5a3420.
+- **Accesorio:** máscara blanca, lisa y rajada, arriba de la cabeza.
+- **Carácter:** el que no tiene lo que todos tienen. Se entristece, pero insiste. Entiende mal las pistas y eso da risa.
+
+Bloque canónico: Milo, chico de unos 10 años en estilo de bloques, piel trigueña, pelo castaño ondulado, ojos verdes, campera amarilla abierta con cuello y puños crema, remera crema con rayas rojas, pantalón azul, zapatos marrones, máscara blanca lisa y rajada levantada sobre la cabeza.
+
+## Sofi (la mejor amiga)
+Lámina: `laminas/sofi.jpg`. Voz: `voces/sofi.wav`. El usuario también le dice Sofía.
+- **Piel** #f6d2b4. **Pelo** colorado, corto hasta la mandíbula, #a8401f. **Ojos** azules #3a6a9a. **Anteojos** negros redondeados.
+- **Campera** verde azulado #3f8f88, cuello y puños crema #fbeedb, engranaje dorado en el pecho.
+- **Remera** crema con rayas mostaza #e8a23a. **Pantalón** ciruela #6a4a5c. **Zapatos** marrones #5a3420.
+- **Accesorio:** máscara violeta con dibujos dorados, arriba de la cabeza.
+- **Carácter:** inteligente y leal. No se ríe de Milo y es la que descubre la pista.
+
+Bloque canónico: Sofi, chica de unos 10 años en estilo de bloques, piel clara, pelo colorado corto, ojos azules, anteojos negros, campera verde azulado con engranaje dorado, cuello y puños crema, remera crema con rayas mostaza, pantalón ciruela, zapatos marrones, máscara violeta con dibujos dorados sobre la cabeza.
+
+## Ramiro (el rival)
+Lámina: `laminas/ramiro.jpg`. Voz: `voces/ramiro.wav`.
+- **Piel** #c98d60. **Pelo** negro con puntas paradas, #15131a. **Ojos** marrones #3a2418. Más grandote que Milo (escala 1,18).
+- **Campera** negra #2b2d3a, cuello y puños rojos #c8322c, engranaje dorado en el pecho.
+- **Remera** roja con rayas doradas #f0c040. **Pantalón** negro #1f2028. **Zapatos** marrones #5a3420.
+- **Accesorio:** máscara roja, arriba de la cabeza.
+- **Carácter:** canchero y burlón, con sonrisa de costado. Tiene lo más fuerte y lo usa para humillar. Nunca insulta fuerte: se burla.
+
+Bloque canónico: Ramiro, chico grandote en estilo de bloques, piel morena, pelo negro con puntas paradas, ojos marrones, sonrisa burlona, campera negra con engranaje dorado, cuello y puños rojos, remera roja con rayas doradas, pantalón negro, zapatos marrones, máscara roja sobre la cabeza.
+
+## Secundarios de Villa Tuerca
+Se usan si la historia los necesita.
+- **Nona:** abuela de Milo. Rodete blanco, anteojos, campera violeta #7a4f8f. Sabe más de lo que dice. `laminas/nona.jpg`, `voces/nona.wav`.
+- **Pulga:** robot celeste chiquito, abollado, con placas de cobre y ojos de luz. Nivel 1. Es el corazón del gigante. `laminas/pulga.jpg`.
+- **Titán:** robot rojo de Ramiro, armadura con dorados, cuernos y capa. Nivel 90. `laminas/titan.jpg`.
+- **Gigante:** robot de piedra y musgo con el pueblo encima. `voces/gigante.wav`.
+- **Robots del pueblo:** panadero (naranja), farolero (verde azulado), jardinero (verde) y el de Sofi (violeta, nivel 20).
+
+# Elenco del amuleto
+
+Teo, Luna y Bruno usan el **uniforme de la Escuela Dragón:** saco azul oscuro #3a3d4c con borde violeta #8d7ae0, camisa blanca, corbata violeta a rayas #6a55c8, escudo dorado en el pecho y zapatos negros.
+
+## Teo (protagonista y narrador)
+Lámina: `laminas/teo.jpg`. Voz: `voces/milo.wav` (la misma muestra que Milo).
+- **Piel** #f3c7a0. **Pelo** castaño rojizo, liso con flequillo, #6a3a1c. **Ojos** marrones #6b3f1c.
+- **Ropa base:** uniforme con pantalón oscuro #2b2d3a. Lleva el amuleto oxidado del abuelo.
+- **Carácter:** humilde y noble; quiere mucho a su abuelo.
+
+Bloque canónico: Teo, chico de unos 10 años en estilo de bloques, piel clara, pelo castaño rojizo liso con flequillo, ojos marrones, uniforme escolar de saco azul oscuro con borde violeta, camisa blanca, corbata violeta a rayas, escudo dorado, pantalón oscuro, zapatos negros.
+
+## Luna (la mejor amiga)
+Lámina: `laminas/luna.jpg`. Voz: `voces/sofi.wav` (la misma muestra que Sofi).
+- **Piel** #f8d8bc. **Pelo** negro, lacio y largo hasta la espalda, #1d1a26. **Ojos** violetas #4b3aa8.
+- **Ropa base:** uniforme con pollera gris azulada #565a72 y medias blancas.
+- **Carácter:** observadora; la única que no se rió de Teo.
+
+Bloque canónico: Luna, chica de unos 10 años en estilo de bloques, piel clara, pelo negro lacio y muy largo, ojos violetas, uniforme escolar de saco azul oscuro con borde violeta, camisa blanca, corbata violeta a rayas, escudo dorado, pollera gris azulada, medias blancas, zapatos negros.
+
+## Bruno (el rival)
+Lámina: `laminas/bruno.jpg`. Voz: `voces/ramiro.wav` (la misma muestra que Ramiro).
+- **Piel** #c98d60. **Pelo** negro con puntas paradas, #15131a. **Ojos** marrones #3a2418. Grandote (escala 1,2).
+- **Ropa base:** uniforme con pantalón oscuro #2b2d3a.
+- **Carácter:** presumido y burlón.
+- **Cuidado:** de cara es muy parecido a Ramiro. Lo distingue la ropa, así que no deben compartir vestuario.
+
+Bloque canónico: Bruno, chico grandote en estilo de bloques, piel morena, pelo negro con puntas paradas, ojos marrones, sonrisa burlona, uniforme escolar de saco azul oscuro con borde violeta, camisa blanca, corbata violeta a rayas, escudo dorado, pantalón oscuro, zapatos negros.
+
+## Secundarios del amuleto
+- **Abuelo:** pelado arriba con pelo blanco a los costados, bigote, barba corta y anteojos. Cárdigan marrón rojizo #8a4a34, pantalón gris #5a5f70. `laminas/abuelo.jpg`, `voces/abuelo.wav`.
+- **Chispa:** dragoncito naranja #ffa41f de ojos celestes enormes. `laminas/chispa.jpg`.
+- **Chispa Rey:** la forma gigante y dorada, con corona. `laminas/rey.jpg`.
+- **Dragón de Bruno:** rojo oscuro, ojos amarillos, nivel 90. `laminas/dragonbruno.jpg`.
+- **Otros dragones:** azul, verde, rosa, violeta y el enemigo de ojos rojos (`sombra`).
+
+# Vestuario
+
+El usuario quiere conservar la ropa de base y a la vez ir cambiándola.
+1. En cada historia nueva, proponé un vestuario que siga el tema (invierno, disfraz, equipo de deporte) y mostralo en una lámina antes de hacer el video.
+2. Dentro de un mismo video no cambia, salvo que la historia lo cuente.
+3. Cada uno conserva algo que lo haga reconocible: Milo amarillo, Sofi verde azulado, Ramiro negro y rojo; Teo, Luna y Bruno, el violeta de la escuela.
+4. La ropa nueva se agrega a la tabla con su lámina. Nunca se pisa la de base.
+
+| Versión | Personajes | Ropa | Historia |
+|---|---|---|---|
+| base | Milo, Sofi, Ramiro | Camperas, remeras a rayas y máscaras | La máscara en blanco |
+| base | Teo, Luna, Bruno | Uniforme de la Escuela Dragón | El amuleto oxidado |
+| ninja | Milo | Traje beige remendado, bufanda amarilla, vincha con "?" y un palo. `laminas/ninja-milo.jpg` | El ninja sin rango |
+| ninja, final | Milo | Traje negro y dorado, hombreras y vincha con "F" dorada. `laminas/ninja-milo-f.jpg` | El ninja sin rango, desde el minuto 2:26 |
+| ninja | Sofi | Traje verde azulado, faja y vincha violetas con "B", dos abanicos. `laminas/ninja-sofi.jpg` | El ninja sin rango |
+| ninja | Ramiro | Traje negro y rojo con hombreras, vincha con "A", espada de fuego. `laminas/ninja-ramiro.jpg` | El ninja sin rango |
+
+Personajes propios de esa historia: el panadero (`laminas/ninja-panadero.jpg`, voz `voces/abuelo.wav`), el ninja de rango S, blanco y violeta, con la cara de Milo (`laminas/ninja-rango-s.jpg`) y Ñoqui, un carpincho con vincha amarilla.
+
+## Voces
+Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a ninguna persona real. Intensidad y ritmo de cada una: diccionario `CF` en `motor/tts.py`.
