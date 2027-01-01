@@ -12,6 +12,8 @@ for id,w,x,p,m in LINES:
     meta=15.6 if m in('triste','misterio','miedo','nada') else 16.6
     if w=='abuelo':meta=13.5
     k=min(1.08,max(.84,meta/(L/(i1-i0))));k=min(k,1.0) if L/(i1-i0)>12 else k
+    VO={o['id']:o['voice'] for o in json.load(open('tl_video.json'))}
+    if id in('otro','desafio'):k=(i1-i0)/VO[id]
     y=dec(f'atrim={i0}:{i1},asetpts=PTS-STARTPTS,rubberband=tempo={k}:pitchq=quality:formant=preserved,{FX[w]},acompressor=threshold=-20dB:ratio=3:attack=6:release=120').copy()
     r=np.sqrt((y[np.abs(y)>.01]**2).mean());y*=.12*G[w]/r;f=int(.012*sr);y[:f]*=np.linspace(0,1,f);y[-f:]*=np.linspace(1,0,f)
     v=len(y)/sr;d=round((v+p)*30)/30;T.append(dict(id=id,who=w,text=x,t=round(t,4),voice=round(v,3),dur=round(d,4),mood=m));V.append((t,y));print(f'{id:10}{v:5.2f}s {L/v:5.1f} c/s  tempo {k:.2f} sim {q["sim"]}');t+=d

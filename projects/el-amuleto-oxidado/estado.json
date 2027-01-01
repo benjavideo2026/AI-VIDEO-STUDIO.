@@ -1,6 +1,6 @@
 {
   "nombre": "El amuleto oxidado",
-  "etapa": "09-edicion",
+  "etapa": "11-entrega",
   "completadas": [
     "00-brief",
     "02-historia",
@@ -8,7 +8,9 @@
     "04-storyboard",
     "06-generacion",
     "07-voz",
-    "08-sonido"
+    "08-sonido",
+    "09-edicion",
+    "10-qa"
   ],
-  "nota": "Render final en curso"
+  "nota": "Parte 1 entregada; falta opinión del usuario"
 }
