@@ -1,0 +1,6 @@
+{
+  "nombre": "El ninja sin rango",
+  "etapa": "03-guion",
+  "completadas": ["00-brief", "02-historia"],
+  "nota": "Historia, guion y prueba de diseño listos; falta aprobación del usuario"
+}
