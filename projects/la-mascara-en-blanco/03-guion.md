@@ -1,4 +1,4 @@
-# 03-guion (pendiente de aprobación)
+# 03-guion (historia aprobada)
 
 | # | Voz | Texto |
 |---|---|---|
@@ -30,14 +30,14 @@
 | 26 | Milo | Yo pensé que se habían quedado sin **pilas**. |
 | 27 | Sofi | Milo... a las nueve, cuando tiembla el pueblo, Pulga **también** tiembla. |
 | 28 | Milo | Pero no llegué a pensarlo, porque apareció **Ramiro**. |
-| 29 | Ramiro | ¡Titán, **aplastá** esa lata! |
+| 29 | Ramiro | ¡Titán! ¡**Aplastá** a esa lata! |
 | 30 | Milo | Titán levantó un puño más grande que un **auto**. |
 | 31 | Milo | Me puse la máscara, cerré los ojos, y grité: ¡**basta**! |
 | 32 | Milo | Y Titán... se **apagó**. |
 | 33 | Milo | Y después, el panadero. Y el farolero. ¡Todos los robots del **pueblo**! |
 | 34 | Milo | Mi máscara no estaba **vacía**. ¡Era la que le daba el poder a todas las **demás**! |
 | 35 | Milo | Entonces el reloj marcó las **nueve**. |
-| 36 | Milo | Pulga corrió a la torre, y se metió en un agujero... justo de su **tamaño**. |
+| 36 | Milo | Y **Pulga** corrió a la torre, y se metió en un agujero... justo de su **tamaño**. |
 | 37 | Milo | Y el piso **tembló**. Pero esta vez, no **paró**. |
 | 38 | Milo | Las casas subieron. La plaza subió. ¡Todo el pueblo **subió**! |
 | 39 | Milo | Porque la torre no era una torre. ¡Era una **antena**! |

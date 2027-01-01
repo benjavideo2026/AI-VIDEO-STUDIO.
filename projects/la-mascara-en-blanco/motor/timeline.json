@@ -1,1 +1,2074 @@
-[{"id": "gancho", "who": "milo", "text": "En este pueblo, todos tienen un *robot*... menos *yo*.", "t": 0.12, "voice": 3.3145569620253164, "dur": 3.6667, "mood": "epico", "w": [["En", 0.12], ["este", 0.301], ["pueblo,", 0.602], ["todos", 1.084], ["tienen", 1.446], ["un", 1.868], ["*robot*...", 2.048], ["menos", 2.711], ["*yo*.", 3.073]]}, {"id": "tuerca", "who": "milo", "text": "Esto es *Villa Tuerca*. Acá los robots hacen *todo*.", "t": 3.7867, "voice": 3.1879746835443035, "dur": 3.4333, "mood": "feliz", "w": [["Esto", 3.787], ["es", 4.087], ["*Villa", 4.268], ["Tuerca*.", 4.689], ["Acá", 5.23], ["los", 5.471], ["robots", 5.711], ["hacen", 6.133], ["*todo*.", 6.493]]}, {"id": "panadero", "who": "milo", "text": "El del panadero, hornea el pan en la *panza*.", "t": 7.22, "voice": 2.871518987341772, "dur": 3.1333, "mood": "feliz", "w": [["El", 7.22], ["del", 7.407], ["panadero,", 7.657], ["hornea", 8.281], ["el", 8.718], ["pan", 8.905], ["en", 9.155], ["la", 9.342], ["*panza*.", 9.53]]}, {"id": "farolero", "who": "milo", "text": "El farolero es tan alto, que prende las luces *sin escalera*.", "t": 10.3533, "voice": 3.8841772151898732, "dur": 4.1333, "mood": "feliz", "w": [["El", 10.353], ["farolero", 10.541], ["es", 11.105], ["tan", 11.293], ["alto,", 11.544], ["que", 11.92], ["prende", 12.17], ["las", 12.609], ["luces", 12.859], ["*sin", 13.235], ["escalera*.", 13.548]]}, {"id": "jardinero", "who": "milo", "text": "Y hay uno que riega las plantas... y también a los *vecinos*.", "t": 14.4867, "voice": 3.8841772151898732, "dur": 4.1333, "mood": "feliz", "w": [["Y", 14.487], ["hay", 14.612], ["uno", 14.863], ["que", 15.113], ["riega", 15.364], ["las", 15.74], ["plantas...", 15.99], ["y", 16.679], ["también", 16.805], ["a", 17.306], ["los", 17.431], ["*vecinos*.", 17.682]]}, {"id": "raras", "who": "milo", "text": "Pero el pueblo tiene tres cosas muy *raras*.", "t": 18.62, "voice": 2.8082278481012657, "dur": 3.0667, "mood": "misterio", "w": [["Pero", 18.62], ["el", 18.932], ["pueblo", 19.119], ["tiene", 19.556], ["tres", 19.931], ["cosas", 20.243], ["muy", 20.617], ["*raras*.", 20.867]]}, {"id": "nueve", "who": "milo", "text": "Una: todas las noches, a las *nueve*, tiembla el *piso*.", "t": 21.6867, "voice": 3.441139240506329, "dur": 3.8333, "mood": "misterio", "w": [["Una:", 21.687], ["todas", 21.989], ["las", 22.351], ["noches,", 22.592], ["a", 23.075], ["las", 23.196], ["*nueve*,", 23.437], ["tiembla", 23.981], ["el", 24.464], ["*piso*.", 24.645]]}, {"id": "puerta", "who": "milo", "text": "Dos: la torre del reloj no tiene *puerta*.", "t": 25.52, "voice": 2.681645569620253, "dur": 2.9333, "mood": "misterio", "w": [["Dos:", 25.52], ["la", 25.832], ["torre", 26.019], ["del", 26.393], ["reloj", 26.643], ["no", 27.017], ["tiene", 27.204], ["*puerta*.", 27.578]]}, {"id": "quien", "who": "milo", "text": "Y tres: nadie sabe quién construyó los *robots*.", "t": 28.4533, "voice": 3.061392405063291, "dur": 3.4, "mood": "misterio", "w": [["Y", 28.453], ["tres:", 28.578], ["nadie", 28.953], ["sabe", 29.328], ["quién", 29.64], ["construyó", 30.015], ["los", 30.64], ["*robots*.", 30.89]]}, {"id": "mascara", "who": "milo", "text": "Cuando cumplís *diez años*, te dan una *máscara*.", "t": 31.8533, "voice": 2.998101265822785, "dur": 3.2333, "mood": "epico", "w": [["Cuando", 31.853], ["cumplís", 32.273], ["*diez", 32.753], ["años*,", 33.113], ["te", 33.532], ["dan", 33.712], ["una", 33.952], ["*máscara*.", 34.192]]}, {"id": "despierta", "who": "milo", "text": "Te la ponés, y se despierta tu *robot*.", "t": 35.0867, "voice": 2.491772151898734, "dur": 2.7333, "mood": "epico", "w": [["Te", 35.087], ["la", 35.274], ["ponés,", 35.46], ["y", 35.896], ["se", 36.021], ["despierta", 36.208], ["tu", 36.831], ["*robot*.", 37.018]]}, {"id": "sofi", "who": "milo", "text": "La de mi amiga Sofi, despertó uno nivel *veinte*.", "t": 37.82, "voice": 3.1246835443037972, "dur": 3.3667, "mood": "feliz", "w": [["La", 37.82], ["de", 38.007], ["mi", 38.195], ["amiga", 38.382], ["Sofi,", 38.757], ["despertó", 39.132], ["uno", 39.695], ["nivel", 39.945], ["*veinte*.", 40.32]]}, {"id": "titan", "who": "milo", "text": "La de Ramiro, despertó a *Titán*. ¡Nivel *noventa*!", "t": 41.1867, "voice": 3.1246835443037972, "dur": 3.3667, "mood": "pelea", "w": [["La", 41.187], ["de", 41.367], ["Ramiro,", 41.547], ["despertó", 42.028], ["a", 42.569], ["*Titán*.", 42.689], ["¡Nivel", 43.23], ["*noventa*!", 43.65]]}, {"id": "blanco", "who": "milo", "text": "Y la mía... estaba en *blanco*.", "t": 44.5533, "voice": 1.9854430379746835, "dur": 2.4333, "mood": "triste", "w": [["Y", 44.553], ["la", 44.677], ["mía...", 44.864], ["estaba", 45.298], ["en", 45.732], ["*blanco*.", 45.918]]}, {"id": "abuela", "who": "milo", "text": "Me la dejó mi *abuela*. Vieja, rajada, y sin un solo *dibujo*.", "t": 46.9867, "voice": 3.820886075949367, "dur": 4.0667, "mood": "triste", "w": [["Me", 46.987], ["la", 47.169], ["dejó", 47.351], ["mi", 47.654], ["*abuela*.", 47.836], ["Vieja,", 48.442], ["rajada,", 48.867], ["y", 49.352], ["sin", 49.473], ["un", 49.716], ["solo", 49.898], ["*dibujo*.", 50.201]]}, {"id": "esperando", "who": "nona", "text": "No está *vacía*, Milo. Está *esperando*.", "t": 51.0533, "voice": 2.4284810126582275, "dur": 2.8667, "mood": "triste", "w": [["No", 51.053], ["está", 51.231], ["*vacía*,", 51.527], ["Milo.", 52.06], ["Está", 52.416], ["*esperando*.", 52.712]]}, {"id": "pongo", "who": "milo", "text": "Me la puse adelante de todo el *pueblo*.", "t": 53.92, "voice": 2.5550632911392404, "dur": 2.8, "mood": "misterio", "w": [["Me", 53.92], ["la", 54.107], ["puse", 54.294], ["adelante", 54.606], ["de", 55.166], ["todo", 55.353], ["el", 55.665], ["*pueblo*.", 55.852]]}, {"id": "nada", "who": "milo", "text": "Y no pasó... *nada*.", "t": 56.72, "voice": 1.2892405063291137, "dur": 1.9, "mood": "nada", "w": [["Y", 56.72], ["no", 56.843], ["pasó...", 57.027], ["*nada*.", 57.518]]}, {"id": "plato", "who": "ramiro", "text": "¡Eso no es una máscara! ¡Es un *plato*!", "t": 58.62, "voice": 2.491772151898734, "dur": 2.7333, "mood": "triste", "w": [["¡Eso", 58.62], ["no", 58.931], ["es", 59.118], ["una", 59.305], ["máscara!", 59.554], ["¡Es", 60.115], ["un", 60.364], ["*plato*!", 60.551]]}, {"id": "rieron", "who": "milo", "text": "Se rieron todos. Hasta el *panadero*.", "t": 61.3533, "voice": 2.3651898734177212, "dur": 2.7, "mood": "triste", "w": [["Se", 61.353], ["rieron", 61.54], ["todos.", 61.976], ["Hasta", 62.411], ["el", 62.785], ["*panadero*.", 62.972]]}, {"id": "basural", "who": "milo", "text": "Me fui solo, al *basural* de los robots.", "t": 64.0533, "voice": 2.5550632911392404, "dur": 2.8, "mood": "triste", "w": [["Me", 64.053], ["fui", 64.24], ["solo,", 64.49], ["al", 64.863], ["*basural*", 65.05], ["de", 65.674], ["los", 65.861], ["robots.", 66.11]]}, {"id": "ojos", "who": "milo", "text": "Y ahí, entre la chatarra, algo abrió los *ojos*.", "t": 66.8533, "voice": 3.061392405063291, "dur": 3.3, "mood": "misterio", "w": [["Y", 66.853], ["ahí,", 66.978], ["entre", 67.291], ["la", 67.666], ["chatarra,", 67.853], ["algo", 68.478], ["abrió", 68.79], ["los", 69.165], ["*ojos*.", 69.415]]}, {"id": "tornillo", "who": "milo", "text": "Era chiquito, estaba abollado, y le faltaba un *tornillo*.", "t": 70.1533, "voice": 3.694303797468354, "dur": 3.9333, "mood": "misterio", "w": [["Era", 70.153], ["chiquito,", 70.404], ["estaba", 71.03], ["abollado,", 71.468], ["y", 72.094], ["le", 72.22], ["faltaba", 72.407], ["un", 72.908], ["*tornillo*.", 73.096]]}, {"id": "pulga", "who": "milo", "text": "Nivel *uno*. Le puse *Pulga*.", "t": 74.0867, "voice": 1.7322784810126581, "dur": 1.9667, "mood": "feliz", "w": [["Nivel", 74.087], ["*uno*.", 74.433], ["Le", 74.837], ["puse", 75.011], ["*Pulga*.", 75.299]]}, {"id": "miran", "who": "milo", "text": "Desde ese día, pasó algo muy *raro*. Cuando yo caminaba por la calle, los robots se *frenaban*, y me *miraban*.", "t": 76.0533, "voice": 6.795569620253165, "dur": 7.0333, "mood": "feliz", "w": [["Desde", 76.053], ["ese", 76.417], ["día,", 76.66], ["pasó", 76.963], ["algo", 77.267], ["muy", 77.57], ["*raro*.", 77.813], ["Cuando", 78.298], ["yo", 78.723], ["caminaba", 78.905], ["por", 79.451], ["la", 79.694], ["calle,", 79.876], ["los", 80.301], ["robots", 80.543], ["se", 80.968], ["*frenaban*,", 81.15], ["y", 81.878], ["me", 81.999], ["*miraban*.", 82.181]]}, {"id": "pilas", "who": "milo", "text": "Yo pensé que se habían quedado sin *pilas*.", "t": 83.0867, "voice": 2.7449367088607595, "dur": 3.2, "mood": "feliz", "w": [["Yo", 83.087], ["pensé", 83.274], ["que", 83.648], ["se", 83.898], ["habían", 84.085], ["quedado", 84.522], ["sin", 85.021], ["*pilas*.", 85.27]]}, {"id": "tiembla", "who": "sofi", "text": "Milo... a las nueve, cuando tiembla el pueblo, Pulga *también* tiembla.", "t": 86.2867, "voice": 4.517088607594937, "dur": 4.7667, "mood": "misterio", "w": [["Milo...", 86.287], ["a", 86.789], ["las", 86.914], ["nueve,", 87.165], ["cuando", 87.604], ["tiembla", 88.043], ["el", 88.545], ["pueblo,", 88.733], ["Pulga", 89.235], ["*también*", 89.612], ["tiembla.", 90.239]]}, {"id": "ramiro", "who": "milo", "text": "Pero no llegué a pensarlo, porque apareció *Ramiro*.", "t": 91.0533, "voice": 3.3145569620253164, "dur": 3.5667, "mood": "pelea", "w": [["Pero", 91.053], ["no", 91.366], ["llegué", 91.554], ["a", 91.991], ["pensarlo,", 92.116], ["porque", 92.742], ["apareció", 93.18], ["*Ramiro*.", 93.743]]}, {"id": "aplasta", "who": "ramiro", "text": "¡Titán, *aplastá* esa lata!", "t": 94.62, "voice": 1.7322784810126581, "dur": 1.9667, "mood": "pelea", "w": [["¡Titán,", 94.62], ["*aplastá*", 95.115], ["esa", 95.734], ["lata!", 95.981]]}, {"id": "puno", "who": "milo", "text": "Titán levantó un puño más grande que un *auto*.", "t": 96.5867, "voice": 2.998101265822785, "dur": 3.2333, "mood": "pelea", "w": [["Titán", 96.587], ["levantó", 96.961], ["un", 97.461], ["puño", 97.648], ["más", 97.961], ["grande", 98.211], ["que", 98.648], ["un", 98.898], ["*auto*.", 99.085]]}, {"id": "basta", "who": "milo", "text": "Me puse la máscara, cerré los ojos, y grité: ¡*basta*!", "t": 99.82, "voice": 3.441139240506329, "dur": 3.7, "mood": "pelea", "w": [["Me", 99.82], ["puse", 100.008], ["la", 100.321], ["máscara,", 100.508], ["cerré", 101.071], ["los", 101.447], ["ojos,", 101.697], ["y", 102.072], ["grité:", 102.198], ["¡*basta*!", 102.635]]}, {"id": "apago", "who": "milo", "text": "Y Titán... se *apagó*.", "t": 103.52, "voice": 1.4158227848101264, "dur": 1.9, "mood": "nada", "w": [["Y", 103.52], ["Titán...", 103.643], ["se", 104.197], ["*apagó*.", 104.382]]}, {"id": "todos", "who": "milo", "text": "Y después, el panadero. Y el farolero. ¡Todos los robots del *pueblo*!", "t": 105.42, "voice": 4.453797468354431, "dur": 4.7, "mood": "rey", "w": [["Y", 105.42], ["después,", 105.545], ["el", 106.11], ["panadero.", 106.298], ["Y", 106.926], ["el", 107.051], ["farolero.", 107.239], ["¡Todos", 107.866], ["los", 108.306], ["robots", 108.556], ["del", 108.996], ["*pueblo*!", 109.247]]}, {"id": "poder", "who": "milo", "text": "Mi máscara no estaba *vacía*. ¡Era la que le daba el poder a todas las *demás*!", "t": 110.12, "voice": 4.896835443037975, "dur": 5.1333, "mood": "rey", "w": [["Mi", 110.12], ["máscara", 110.304], ["no", 110.793], ["estaba", 110.977], ["*vacía*.", 111.405], ["¡Era", 111.956], ["la", 112.262], ["que", 112.446], ["le", 112.691], ["daba", 112.874], ["el", 113.181], ["poder", 113.364], ["a", 113.731], ["todas", 113.854], ["las", 114.221], ["*demás*!", 114.466]]}, {"id": "reloj", "who": "milo", "text": "Entonces el reloj marcó las *nueve*.", "t": 115.2533, "voice": 2.301898734177215, "dur": 2.5667, "mood": "misterio", "w": [["Entonces", 115.253], ["el", 115.813], ["reloj", 116.0], ["marcó", 116.373], ["las", 116.746], ["*nueve*.", 116.995]]}, {"id": "corre", "who": "milo", "text": "Pulga corrió a la torre, y se metió en un agujero... justo de su *tamaño*.", "t": 117.82, "voice": 4.7069620253164555, "dur": 4.9667, "mood": "misterio", "w": [["Pulga", 117.82], ["corrió", 118.197], ["a", 118.636], ["la", 118.761], ["torre,", 118.95], ["y", 119.389], ["se", 119.515], ["metió", 119.703], ["en", 120.079], ["un", 120.268], ["agujero...", 120.456], ["justo", 121.146], ["de", 121.523], ["su", 121.711], ["*tamaño*.", 121.899]]}, {"id": "temblo", "who": "milo", "text": "Y el piso *tembló*. Pero esta vez, no *paró*.", "t": 122.7867, "voice": 2.7449367088607595, "dur": 3.1, "mood": "rey", "w": [["Y", 122.787], ["el", 122.906], ["piso", 123.085], ["*tembló*.", 123.383], ["Pero", 123.98], ["esta", 124.278], ["vez,", 124.577], ["no", 124.875], ["*paró*.", 125.054]]}, {"id": "sube", "who": "milo", "text": "Las casas subieron. La plaza subió. ¡Todo el pueblo *subió*!", "t": 125.8867, "voice": 3.820886075949367, "dur": 4.0667, "mood": "rey", "w": [["Las", 125.887], ["casas", 126.137], ["subieron.", 126.513], ["La", 127.139], ["plaza", 127.327], ["subió.", 127.703], ["¡Todo", 128.142], ["el", 128.517], ["pueblo", 128.705], ["*subió*!", 129.144]]}, {"id": "antena", "who": "milo", "text": "Porque la torre no era una torre. ¡Era una *antena*!", "t": 129.9533, "voice": 3.3145569620253164, "dur": 3.5667, "mood": "rey", "w": [["Porque", 129.953], ["la", 130.391], ["torre", 130.579], ["no", 130.954], ["era", 131.142], ["una", 131.392], ["torre.", 131.642], ["¡Era", 132.08], ["una", 132.392], ["*antena*!", 132.643]]}, {"id": "gigante", "who": "milo", "text": "Vivíamos arriba de un robot *gigante*. ¡Y Pulga, era su *corazón*!", "t": 133.52, "voice": 4.074050632911392, "dur": 4.5667, "mood": "rey", "w": [["Vivíamos", 133.52], ["arriba", 134.067], ["de", 134.493], ["un", 134.675], ["robot", 134.858], ["*gigante*.", 135.223], ["¡Y", 135.891], ["Pulga,", 136.074], ["era", 136.5], ["su", 136.743], ["*corazón*!", 136.925]]}, {"id": "mano", "who": "milo", "text": "Abrió la mano, me levantó hasta las *nubes*, y me dijo una sola cosa.", "t": 138.0867, "voice": 4.390506329113924, "dur": 4.6333, "mood": "rey", "w": [["Abrió", 138.087], ["la", 138.463], ["mano,", 138.651], ["me", 139.027], ["levantó", 139.216], ["hasta", 139.717], ["las", 140.094], ["*nubes*,", 140.345], ["y", 140.909], ["me", 141.035], ["dijo", 141.223], ["una", 141.536], ["sola", 141.787], ["cosa.", 142.101]]}, {"id": "otro", "who": "gigante", "text": "Ponete la máscara, Milo. El *otro*... ya se *despertó*.", "t": 142.72, "voice": 3.3778481012658226, "dur": 3.9667, "mood": "miedo", "w": [["Ponete", 142.72], ["la", 143.142], ["máscara,", 143.323], ["Milo.", 143.866], ["El", 144.228], ["*otro*...", 144.409], ["ya", 145.012], ["se", 145.193], ["*despertó*.", 145.374]]}, {"id": "montana", "who": "milo", "text": "Y allá lejos, una montaña, abrió los *ojos*.", "t": 146.6867, "voice": 2.8082278481012657, "dur": 3.4, "mood": "miedo", "w": [["Y", 146.687], ["allá", 146.811], ["lejos,", 147.124], ["una", 147.56], ["montaña,", 147.81], ["abrió", 148.372], ["los", 148.746], ["*ojos*.", 148.996]]}, {"id": "parte2", "who": "milo", "text": "*Parte dos*, próximamente.", "t": 150.0867, "voice": 1.6689873417721517, "dur": 3.3667, "mood": "miedo", "w": [["*Parte", 150.087], ["dos*,", 150.519], ["próximamente.", 150.89]]}]
+[
+{
+"id": "gancho",
+"who": "milo",
+"text": "En este pueblo, todos tienen un *robot*... menos *yo*.",
+"t": 0.12,
+"voice": 3.019,
+"dur": 3.3667,
+"mood": "epico",
+"w": [
+[
+"En",
+0.12
+],
+[
+"este",
+0.26
+],
+[
+"pueblo,",
+0.42
+],
+[
+"todos",
+0.72
+],
+[
+"tienen",
+1.18
+],
+[
+"un",
+1.54
+],
+[
+"*robot*...",
+1.76
+],
+[
+"menos",
+2.08
+],
+[
+"*yo*.",
+2.68
+]
+]
+},
+{
+"id": "tuerca",
+"who": "milo",
+"text": "Esto es *Villa Tuerca*. Acá los robots hacen *todo*.",
+"t": 3.4867,
+"voice": 3.235,
+"dur": 3.5,
+"mood": "feliz",
+"w": [
+[
+"Esto",
+3.487
+],
+[
+"es",
+3.78
+],
+[
+"*Villa",
+4.02
+],
+[
+"Tuerca*.",
+4.24
+],
+[
+"Acá",
+5.04
+],
+[
+"los",
+5.3
+],
+[
+"robots",
+5.48
+],
+[
+"hacen",
+5.82
+],
+[
+"*todo*.",
+6.28
+]
+]
+},
+{
+"id": "panadero",
+"who": "milo",
+"text": "El del panadero, hornea el pan en la *panza*.",
+"t": 6.9867,
+"voice": 2.772,
+"dur": 3.0333,
+"mood": "feliz",
+"w": [
+[
+"El",
+6.987
+],
+[
+"del",
+7.16
+],
+[
+"panadero,",
+7.32
+],
+[
+"hornea",
+8.0
+],
+[
+"el",
+8.58
+],
+[
+"pan",
+8.76
+],
+[
+"en",
+8.96
+],
+[
+"la",
+9.14
+],
+[
+"*panza*.",
+9.24
+]
+]
+},
+{
+"id": "farolero",
+"who": "milo",
+"text": "El farolero es tan alto, que prende las luces *sin escalera*.",
+"t": 10.02,
+"voice": 3.779,
+"dur": 4.0333,
+"mood": "feliz",
+"w": [
+[
+"El",
+10.02
+],
+[
+"farolero",
+10.16
+],
+[
+"es",
+10.62
+],
+[
+"tan",
+10.86
+],
+[
+"alto,",
+10.94
+],
+[
+"que",
+11.34
+],
+[
+"prende",
+11.64
+],
+[
+"las",
+12.06
+],
+[
+"luces",
+12.24
+],
+[
+"*sin",
+12.7
+],
+[
+"escalera*.",
+13.16
+]
+]
+},
+{
+"id": "jardinero",
+"who": "milo",
+"text": "Y hay uno que riega las plantas... y también a los *vecinos*.",
+"t": 14.0533,
+"voice": 3.554,
+"dur": 3.8,
+"mood": "feliz",
+"w": [
+[
+"Y",
+14.053
+],
+[
+"hay",
+14.14
+],
+[
+"uno",
+14.28
+],
+[
+"que",
+14.46
+],
+[
+"riega",
+14.64
+],
+[
+"las",
+14.98
+],
+[
+"plantas...",
+15.18
+],
+[
+"y",
+15.74
+],
+[
+"también",
+15.98
+],
+[
+"a",
+16.4
+],
+[
+"los",
+16.68
+],
+[
+"*vecinos*.",
+16.84
+]
+]
+},
+{
+"id": "raras",
+"who": "milo",
+"text": "Pero el pueblo tiene tres cosas muy *raras*.",
+"t": 17.8533,
+"voice": 2.692,
+"dur": 2.9333,
+"mood": "misterio",
+"w": [
+[
+"Pero",
+17.853
+],
+[
+"el",
+17.96
+],
+[
+"pueblo",
+18.1
+],
+[
+"tiene",
+18.26
+],
+[
+"tres",
+18.68
+],
+[
+"cosas",
+19.12
+],
+[
+"muy",
+19.54
+],
+[
+"*raras*.",
+19.86
+]
+]
+},
+{
+"id": "nueve",
+"who": "milo",
+"text": "Una: todas las noches, a las *nueve*, tiembla el *piso*.",
+"t": 20.7867,
+"voice": 3.333,
+"dur": 3.7333,
+"mood": "misterio",
+"w": [
+[
+"Una:",
+20.787
+],
+[
+"todas",
+21.38
+],
+[
+"las",
+21.48
+],
+[
+"noches,",
+21.8
+],
+[
+"a",
+22.24
+],
+[
+"las",
+22.52
+],
+[
+"*nueve*,",
+22.64
+],
+[
+"tiembla",
+23.02
+],
+[
+"el",
+23.52
+],
+[
+"*piso*.",
+23.66
+]
+]
+},
+{
+"id": "puerta",
+"who": "milo",
+"text": "Dos: la torre del reloj no tiene *puerta*.",
+"t": 24.52,
+"voice": 3.227,
+"dur": 3.4667,
+"mood": "misterio",
+"w": [
+[
+"Dos:",
+24.52
+],
+[
+"la",
+25.24
+],
+[
+"torre",
+25.32
+],
+[
+"del",
+25.84
+],
+[
+"reloj",
+26.04
+],
+[
+"no",
+26.54
+],
+[
+"tiene",
+26.78
+],
+[
+"*puerta*.",
+27.02
+]
+]
+},
+{
+"id": "quien",
+"who": "milo",
+"text": "Y tres: nadie sabe quién construyó los *robots*.",
+"t": 27.9867,
+"voice": 3.151,
+"dur": 3.5,
+"mood": "misterio",
+"w": [
+[
+"Y",
+27.987
+],
+[
+"tres:",
+28.1
+],
+[
+"nadie",
+28.6
+],
+[
+"sabe",
+28.88
+],
+[
+"quién",
+29.3
+],
+[
+"construyó",
+29.54
+],
+[
+"los",
+30.26
+],
+[
+"*robots*.",
+30.5
+]
+]
+},
+{
+"id": "mascara",
+"who": "milo",
+"text": "Cuando cumplís *diez años*, te dan una *máscara*.",
+"t": 31.4867,
+"voice": 2.711,
+"dur": 2.9667,
+"mood": "epico",
+"w": [
+[
+"Cuando",
+31.487
+],
+[
+"cumplís",
+31.7
+],
+[
+"*diez",
+32.26
+],
+[
+"años*,",
+32.46
+],
+[
+"te",
+32.86
+],
+[
+"dan",
+33.14
+],
+[
+"una",
+33.32
+],
+[
+"*máscara*.",
+33.56
+]
+]
+},
+{
+"id": "despierta",
+"who": "milo",
+"text": "Te la ponés, y se despierta tu *robot*.",
+"t": 34.4533,
+"voice": 2.254,
+"dur": 2.5,
+"mood": "epico",
+"w": [
+[
+"Te",
+34.453
+],
+[
+"la",
+34.54
+],
+[
+"ponés,",
+34.62
+],
+[
+"y",
+34.88
+],
+[
+"se",
+35.36
+],
+[
+"despierta",
+35.5
+],
+[
+"tu",
+36.14
+],
+[
+"*robot*.",
+36.32
+]
+]
+},
+{
+"id": "sofi",
+"who": "milo",
+"text": "La de mi amiga Sofi, despertó uno nivel *veinte*.",
+"t": 36.9533,
+"voice": 2.932,
+"dur": 3.1667,
+"mood": "feliz",
+"w": [
+[
+"La",
+36.953
+],
+[
+"de",
+37.08
+],
+[
+"mi",
+37.22
+],
+[
+"amiga",
+37.3
+],
+[
+"Sofi,",
+37.68
+],
+[
+"despertó",
+38.06
+],
+[
+"uno",
+38.82
+],
+[
+"nivel",
+39.04
+],
+[
+"*veinte*.",
+39.3
+]
+]
+},
+{
+"id": "titan",
+"who": "milo",
+"text": "La de Ramiro, despertó a *Titán*. ¡Nivel *noventa*!",
+"t": 40.12,
+"voice": 2.984,
+"dur": 3.2333,
+"mood": "pelea",
+"w": [
+[
+"La",
+40.12
+],
+[
+"de",
+40.26
+],
+[
+"Ramiro,",
+40.38
+],
+[
+"despertó",
+40.76
+],
+[
+"a",
+41.44
+],
+[
+"*Titán*.",
+41.58
+],
+[
+"¡Nivel",
+42.2
+],
+[
+"*noventa*!",
+42.48
+]
+]
+},
+{
+"id": "blanco",
+"who": "milo",
+"text": "Y la mía... estaba en *blanco*.",
+"t": 43.3533,
+"voice": 1.859,
+"dur": 2.3,
+"mood": "triste",
+"w": [
+[
+"Y",
+43.353
+],
+[
+"la",
+43.44
+],
+[
+"mía...",
+43.56
+],
+[
+"estaba",
+43.88
+],
+[
+"en",
+44.48
+],
+[
+"*blanco*.",
+44.66
+]
+]
+},
+{
+"id": "abuela",
+"who": "milo",
+"text": "Me la dejó mi *abuela*. Vieja, rajada, y sin un solo *dibujo*.",
+"t": 45.6533,
+"voice": 3.835,
+"dur": 4.1,
+"mood": "triste",
+"w": [
+[
+"Me",
+45.653
+],
+[
+"la",
+45.78
+],
+[
+"dejó",
+45.9
+],
+[
+"mi",
+46.22
+],
+[
+"*abuela*.",
+46.34
+],
+[
+"Vieja,",
+46.66
+],
+[
+"rajada,",
+47.33
+],
+[
+"y",
+48.0
+],
+[
+"sin",
+48.42
+],
+[
+"un",
+48.56
+],
+[
+"solo",
+48.72
+],
+[
+"*dibujo*.",
+48.92
+]
+]
+},
+{
+"id": "esperando",
+"who": "nona",
+"text": "No está *vacía*, Milo. Está *esperando*.",
+"t": 49.7533,
+"voice": 2.695,
+"dur": 3.1333,
+"mood": "triste",
+"w": [
+[
+"No",
+49.753
+],
+[
+"está",
+50.145
+],
+[
+"*vacía*,",
+50.537
+],
+[
+"Milo.",
+50.928
+],
+[
+"Está",
+51.32
+],
+[
+"*esperando*.",
+51.56
+]
+]
+},
+{
+"id": "pongo",
+"who": "milo",
+"text": "Me la puse adelante de todo el *pueblo*.",
+"t": 52.8867,
+"voice": 2.126,
+"dur": 2.3667,
+"mood": "misterio",
+"w": [
+[
+"Me",
+52.887
+],
+[
+"la",
+53.02
+],
+[
+"puse",
+53.1
+],
+[
+"adelante",
+53.36
+],
+[
+"de",
+53.84
+],
+[
+"todo",
+54.12
+],
+[
+"el",
+54.28
+],
+[
+"*pueblo*.",
+54.5
+]
+]
+},
+{
+"id": "nada",
+"who": "milo",
+"text": "Y no pasó... *nada*.",
+"t": 55.2533,
+"voice": 1.231,
+"dur": 1.8333,
+"mood": "nada",
+"w": [
+[
+"Y",
+55.253
+],
+[
+"no",
+55.34
+],
+[
+"pasó...",
+55.42
+],
+[
+"*nada*.",
+55.68
+]
+]
+},
+{
+"id": "plato",
+"who": "ramiro",
+"text": "¡Eso no es una máscara! ¡Es un *plato*!",
+"t": 57.0867,
+"voice": 2.327,
+"dur": 2.5667,
+"mood": "triste",
+"w": [
+[
+"¡Eso",
+57.087
+],
+[
+"no",
+57.3
+],
+[
+"es",
+57.48
+],
+[
+"una",
+57.6
+],
+[
+"máscara!",
+57.74
+],
+[
+"¡Es",
+58.46
+],
+[
+"un",
+58.6
+],
+[
+"*plato*!",
+58.78
+]
+]
+},
+{
+"id": "rieron",
+"who": "milo",
+"text": "Se rieron todos. Hasta el *panadero*.",
+"t": 59.6533,
+"voice": 2.59,
+"dur": 2.9333,
+"mood": "triste",
+"w": [
+[
+"Se",
+59.653
+],
+[
+"rieron",
+59.84
+],
+[
+"todos.",
+60.18
+],
+[
+"Hasta",
+60.66
+],
+[
+"el",
+61.38
+],
+[
+"*panadero*.",
+61.56
+]
+]
+},
+{
+"id": "basural",
+"who": "milo",
+"text": "Me fui solo, al *basural* de los robots.",
+"t": 62.5867,
+"voice": 2.436,
+"dur": 2.7,
+"mood": "triste",
+"w": [
+[
+"Me",
+62.587
+],
+[
+"fui",
+62.7
+],
+[
+"solo,",
+62.8
+],
+[
+"al",
+63.1
+],
+[
+"*basural*",
+63.5
+],
+[
+"de",
+63.94
+],
+[
+"los",
+64.22
+],
+[
+"robots.",
+64.4
+]
+]
+},
+{
+"id": "ojos",
+"who": "milo",
+"text": "Y ahí, entre la chatarra, algo abrió los *ojos*.",
+"t": 65.2867,
+"voice": 3.104,
+"dur": 3.3667,
+"mood": "misterio",
+"w": [
+[
+"Y",
+65.287
+],
+[
+"ahí,",
+65.4
+],
+[
+"entre",
+65.66
+],
+[
+"la",
+66.22
+],
+[
+"chatarra,",
+66.42
+],
+[
+"algo",
+67.04
+],
+[
+"abrió",
+67.4
+],
+[
+"los",
+67.66
+],
+[
+"*ojos*.",
+67.86
+]
+]
+},
+{
+"id": "tornillo",
+"who": "milo",
+"text": "Era chiquito, estaba abollado, y le faltaba un *tornillo*.",
+"t": 68.6533,
+"voice": 3.59,
+"dur": 3.8333,
+"mood": "misterio",
+"w": [
+[
+"Era",
+68.653
+],
+[
+"chiquito,",
+68.82
+],
+[
+"estaba",
+69.62
+],
+[
+"abollado,",
+69.88
+],
+[
+"y",
+70.5
+],
+[
+"le",
+70.84
+],
+[
+"faltaba",
+70.92
+],
+[
+"un",
+71.32
+],
+[
+"*tornillo*.",
+71.56
+]
+]
+},
+{
+"id": "pulga",
+"who": "milo",
+"text": "Nivel *uno*. Le puse *Pulga*.",
+"t": 72.4867,
+"voice": 1.847,
+"dur": 2.1,
+"mood": "feliz",
+"w": [
+[
+"Nivel",
+72.487
+],
+[
+"*uno*.",
+72.78
+],
+[
+"Le",
+73.12
+],
+[
+"puse",
+73.5
+],
+[
+"*Pulga*.",
+73.78
+]
+]
+},
+{
+"id": "miran",
+"who": "milo",
+"text": "Desde ese día, pasó algo muy *raro*. Cuando yo caminaba por la calle, los robots se *frenaban*, y me *miraban*.",
+"t": 74.5867,
+"voice": 6.325,
+"dur": 6.5667,
+"mood": "feliz",
+"w": [
+[
+"Desde",
+74.587
+],
+[
+"ese",
+74.74
+],
+[
+"día,",
+75.06
+],
+[
+"pasó",
+75.34
+],
+[
+"algo",
+75.88
+],
+[
+"muy",
+76.24
+],
+[
+"*raro*.",
+76.48
+],
+[
+"Cuando",
+77.28
+],
+[
+"yo",
+77.48
+],
+[
+"caminaba",
+77.66
+],
+[
+"por",
+78.08
+],
+[
+"la",
+78.28
+],
+[
+"calle,",
+78.42
+],
+[
+"los",
+79.0
+],
+[
+"robots",
+79.04
+],
+[
+"se",
+79.34
+],
+[
+"*frenaban*,",
+79.6
+],
+[
+"y",
+80.02
+],
+[
+"me",
+80.32
+],
+[
+"*miraban*.",
+80.42
+]
+]
+},
+{
+"id": "pilas",
+"who": "milo",
+"text": "Yo pensé que se habían quedado sin *pilas*.",
+"t": 81.1533,
+"voice": 2.47,
+"dur": 2.9333,
+"mood": "feliz",
+"w": [
+[
+"Yo",
+81.153
+],
+[
+"pensé",
+81.28
+],
+[
+"que",
+81.64
+],
+[
+"se",
+81.8
+],
+[
+"habían",
+81.94
+],
+[
+"quedado",
+82.2
+],
+[
+"sin",
+82.66
+],
+[
+"*pilas*.",
+82.94
+]
+]
+},
+{
+"id": "tiembla",
+"who": "sofi",
+"text": "Milo... a las nueve, cuando tiembla el pueblo, Pulga *también* tiembla.",
+"t": 84.0867,
+"voice": 4.423,
+"dur": 4.6667,
+"mood": "misterio",
+"w": [
+[
+"Milo...",
+84.087
+],
+[
+"a",
+84.6
+],
+[
+"las",
+84.8
+],
+[
+"nueve,",
+84.96
+],
+[
+"cuando",
+85.32
+],
+[
+"tiembla",
+85.84
+],
+[
+"el",
+86.34
+],
+[
+"pueblo,",
+86.48
+],
+[
+"Pulga",
+86.72
+],
+[
+"*también*",
+87.56
+],
+[
+"tiembla.",
+87.9
+]
+]
+},
+{
+"id": "ramiro",
+"who": "milo",
+"text": "Pero no llegué a pensarlo, porque apareció *Ramiro*.",
+"t": 88.7533,
+"voice": 3.012,
+"dur": 3.2667,
+"mood": "pelea",
+"w": [
+[
+"Pero",
+88.753
+],
+[
+"no",
+88.86
+],
+[
+"llegué",
+89.0
+],
+[
+"a",
+89.24
+],
+[
+"pensarlo,",
+89.32
+],
+[
+"porque",
+89.9
+],
+[
+"apareció",
+90.38
+],
+[
+"*Ramiro*.",
+91.08
+]
+]
+},
+{
+"id": "aplasta",
+"who": "ramiro",
+"text": "¡Titán! ¡*Aplastá* a esa lata!",
+"t": 92.02,
+"voice": 2.192,
+"dur": 2.4333,
+"mood": "pelea",
+"w": [
+[
+"¡Titán!",
+92.02
+],
+[
+"¡*Aplastá*",
+92.487
+],
+[
+"a",
+92.953
+],
+[
+"esa",
+93.42
+],
+[
+"lata!",
+93.8
+]
+]
+},
+{
+"id": "puno",
+"who": "milo",
+"text": "Titán levantó un puño más grande que un *auto*.",
+"t": 94.4533,
+"voice": 2.711,
+"dur": 2.9667,
+"mood": "pelea",
+"w": [
+[
+"Titán",
+94.453
+],
+[
+"levantó",
+94.68
+],
+[
+"un",
+95.22
+],
+[
+"puño",
+95.34
+],
+[
+"más",
+95.62
+],
+[
+"grande",
+95.88
+],
+[
+"que",
+96.28
+],
+[
+"un",
+96.46
+],
+[
+"*auto*.",
+96.66
+]
+]
+},
+{
+"id": "basta",
+"who": "milo",
+"text": "Me puse la máscara, cerré los ojos, y grité: ¡*basta*!",
+"t": 97.42,
+"voice": 3.534,
+"dur": 3.8,
+"mood": "pelea",
+"w": [
+[
+"Me",
+97.42
+],
+[
+"puse",
+97.54
+],
+[
+"la",
+97.8
+],
+[
+"máscara,",
+97.96
+],
+[
+"cerré",
+98.74
+],
+[
+"los",
+99.0
+],
+[
+"ojos,",
+99.2
+],
+[
+"y",
+99.46
+],
+[
+"grité:",
+99.74
+],
+[
+"¡*basta*!",
+100.42
+]
+]
+},
+{
+"id": "apago",
+"who": "milo",
+"text": "Y Titán... se *apagó*.",
+"t": 101.22,
+"voice": 1.349,
+"dur": 1.8333,
+"mood": "nada",
+"w": [
+[
+"Y",
+101.22
+],
+[
+"Titán...",
+101.34
+],
+[
+"se",
+101.64
+],
+[
+"*apagó*.",
+102.14
+]
+]
+},
+{
+"id": "todos",
+"who": "milo",
+"text": "Y después, el panadero. Y el farolero. ¡Todos los robots del *pueblo*!",
+"t": 103.0533,
+"voice": 4.668,
+"dur": 4.9333,
+"mood": "rey",
+"w": [
+[
+"Y",
+103.053
+],
+[
+"después,",
+103.2
+],
+[
+"el",
+103.52
+],
+[
+"panadero.",
+104.0
+],
+[
+"Y",
+104.54
+],
+[
+"el",
+104.96
+],
+[
+"farolero.",
+105.12
+],
+[
+"¡Todos",
+105.96
+],
+[
+"los",
+106.22
+],
+[
+"robots",
+106.54
+],
+[
+"del",
+106.96
+],
+[
+"*pueblo*!",
+107.2
+]
+]
+},
+{
+"id": "poder",
+"who": "milo",
+"text": "Mi máscara no estaba *vacía*. ¡Era la que le daba el poder a todas las *demás*!",
+"t": 107.9867,
+"voice": 4.518,
+"dur": 4.7667,
+"mood": "rey",
+"w": [
+[
+"Mi",
+107.987
+],
+[
+"máscara",
+108.12
+],
+[
+"no",
+108.58
+],
+[
+"estaba",
+108.82
+],
+[
+"*vacía*.",
+109.14
+],
+[
+"¡Era",
+109.96
+],
+[
+"la",
+110.22
+],
+[
+"que",
+110.38
+],
+[
+"le",
+110.54
+],
+[
+"daba",
+110.66
+],
+[
+"el",
+110.88
+],
+[
+"poder",
+111.04
+],
+[
+"a",
+111.26
+],
+[
+"todas",
+111.46
+],
+[
+"las",
+111.66
+],
+[
+"*demás*!",
+111.98
+]
+]
+},
+{
+"id": "reloj",
+"who": "milo",
+"text": "Entonces el reloj marcó las *nueve*.",
+"t": 112.7533,
+"voice": 2.104,
+"dur": 2.3667,
+"mood": "misterio",
+"w": [
+[
+"Entonces",
+112.753
+],
+[
+"el",
+113.16
+],
+[
+"reloj",
+113.54
+],
+[
+"marcó",
+113.88
+],
+[
+"las",
+114.24
+],
+[
+"*nueve*.",
+114.38
+]
+]
+},
+{
+"id": "corre",
+"who": "milo",
+"text": "Y *Pulga* corrió a la torre, y se metió en un agujero... justo de su *tamaño*.",
+"t": 115.12,
+"voice": 4.744,
+"dur": 5.6,
+"mood": "misterio",
+"w": [
+[
+"Y",
+115.12
+],
+[
+"*Pulga*",
+115.2
+],
+[
+"corrió",
+115.64
+],
+[
+"a",
+116.06
+],
+[
+"la",
+116.24
+],
+[
+"torre,",
+116.34
+],
+[
+"y",
+116.8
+],
+[
+"se",
+117.1
+],
+[
+"metió",
+117.26
+],
+[
+"en",
+117.62
+],
+[
+"un",
+117.74
+],
+[
+"agujero...",
+117.84
+],
+[
+"justo",
+118.38
+],
+[
+"de",
+118.9
+],
+[
+"su",
+119.2
+],
+[
+"*tamaño*.",
+119.34
+]
+]
+},
+{
+"id": "temblo",
+"who": "milo",
+"text": "Y el piso *tembló*. Pero esta vez, no *paró*.",
+"t": 120.72,
+"voice": 2.76,
+"dur": 3.1,
+"mood": "rey",
+"w": [
+[
+"Y",
+120.72
+],
+[
+"el",
+120.86
+],
+[
+"piso",
+121.04
+],
+[
+"*tembló*.",
+121.3
+],
+[
+"Pero",
+122.02
+],
+[
+"esta",
+122.22
+],
+[
+"vez,",
+122.44
+],
+[
+"no",
+122.7
+],
+[
+"*paró*.",
+123.1
+]
+]
+},
+{
+"id": "sube",
+"who": "milo",
+"text": "Las casas subieron. La plaza subió. ¡Todo el pueblo *subió*!",
+"t": 123.82,
+"voice": 3.649,
+"dur": 3.9,
+"mood": "rey",
+"w": [
+[
+"Las",
+123.82
+],
+[
+"casas",
+124.02
+],
+[
+"subieron.",
+124.36
+],
+[
+"La",
+125.22
+],
+[
+"plaza",
+125.32
+],
+[
+"subió.",
+125.62
+],
+[
+"¡Todo",
+126.38
+],
+[
+"el",
+126.54
+],
+[
+"pueblo",
+126.74
+],
+[
+"*subió*!",
+126.9
+]
+]
+},
+{
+"id": "antena",
+"who": "milo",
+"text": "Porque la torre no era una torre. ¡Era una *antena*!",
+"t": 127.72,
+"voice": 3.012,
+"dur": 3.2667,
+"mood": "rey",
+"w": [
+[
+"Porque",
+127.72
+],
+[
+"la",
+127.94
+],
+[
+"torre",
+128.12
+],
+[
+"no",
+128.44
+],
+[
+"era",
+128.6
+],
+[
+"una",
+128.78
+],
+[
+"torre.",
+128.96
+],
+[
+"¡Era",
+129.72
+],
+[
+"una",
+129.92
+],
+[
+"*antena*!",
+130.12
+]
+]
+},
+{
+"id": "gigante",
+"who": "milo",
+"text": "Vivíamos arriba de un robot *gigante*. ¡Y Pulga, era su *corazón*!",
+"t": 130.9867,
+"voice": 3.999,
+"dur": 4.5,
+"mood": "rey",
+"w": [
+[
+"Vivíamos",
+130.987
+],
+[
+"arriba",
+131.36
+],
+[
+"de",
+131.74
+],
+[
+"un",
+132.0
+],
+[
+"robot",
+132.12
+],
+[
+"*gigante*.",
+132.38
+],
+[
+"¡Y",
+133.24
+],
+[
+"Pulga,",
+133.44
+],
+[
+"era",
+133.88
+],
+[
+"su",
+134.22
+],
+[
+"*corazón*!",
+134.4
+]
+]
+},
+{
+"id": "mano",
+"who": "milo",
+"text": "Abrió la mano, me levantó hasta las *nubes*, y me dijo una sola cosa.",
+"t": 135.4867,
+"voice": 4.036,
+"dur": 4.3,
+"mood": "rey",
+"w": [
+[
+"Abrió",
+135.487
+],
+[
+"la",
+135.74
+],
+[
+"mano,",
+135.88
+],
+[
+"me",
+136.32
+],
+[
+"levantó",
+136.4
+],
+[
+"hasta",
+136.88
+],
+[
+"las",
+137.1
+],
+[
+"*nubes*,",
+137.34
+],
+[
+"y",
+137.72
+],
+[
+"me",
+138.08
+],
+[
+"dijo",
+138.18
+],
+[
+"una",
+138.38
+],
+[
+"sola",
+138.66
+],
+[
+"cosa.",
+138.92
+]
+]
+},
+{
+"id": "otro",
+"who": "gigante",
+"text": "Ponete la máscara, Milo. El *otro*... ya se *despertó*.",
+"t": 139.7867,
+"voice": 3.963,
+"dur": 4.5667,
+"mood": "miedo",
+"w": [
+[
+"Ponete",
+139.787
+],
+[
+"la",
+140.1
+],
+[
+"máscara,",
+140.28
+],
+[
+"Milo.",
+141.02
+],
+[
+"El",
+141.84
+],
+[
+"*otro*...",
+141.98
+],
+[
+"ya",
+142.24
+],
+[
+"se",
+142.88
+],
+[
+"*despertó*.",
+143.04
+]
+]
+},
+{
+"id": "montana",
+"who": "milo",
+"text": "Y allá lejos, una montaña, abrió los *ojos*.",
+"t": 144.3533,
+"voice": 2.692,
+"dur": 3.3,
+"mood": "miedo",
+"w": [
+[
+"Y",
+144.353
+],
+[
+"allá",
+144.48
+],
+[
+"lejos,",
+144.64
+],
+[
+"una",
+145.1
+],
+[
+"montaña,",
+145.54
+],
+[
+"abrió",
+146.22
+],
+[
+"los",
+146.54
+],
+[
+"*ojos*.",
+146.72
+]
+]
+},
+{
+"id": "parte2",
+"who": "milo",
+"text": "*Parte dos*, próximamente.",
+"t": 147.6533,
+"voice": 1.626,
+"dur": 3.3333,
+"mood": "miedo",
+"w": [
+[
+"*Parte",
+147.653
+],
+[
+"dos*,",
+147.9
+],
+[
+"próximamente.",
+148.22
+]
+]
+}
+]
