@@ -14,3 +14,4 @@ c=at('ed_ojo');v=V_('ed_ojo');E+=[(vivo(d('ed_ojo'),1.2),c,1),(crujir(d('ed_ojo'
 E+=[(pisoton(),at('ed_abajo','otro',.05),1.2),(pisoton(1.2),at('ed_abajo','abajo',-.15),1.6),(metal(),at('ed_abajo','abajo',-.1),.4),(pisoton(),V_('ed_abajo')+.3,1.5),(crujir(1.5),V_('ed_abajo')-.3,.8)]
 c=at('ed_parando');q=at('ed_parando','se',-.1);v=V_('ed_parando');E+=[(rumble(v-q+1),q,1),(crujir(v-q+1),q,1),(pisoton(1.2),v,1.3),(prende(.7),v+.45,.6),(boom(1.5),v+.5,.9),(coro([45,52,57,60],2),v+.5,.7),(rugido(1.5,38),v+1.15,.9)]
 c=at('ed_fin');v=V_('ed_fin');E+=[(vibra(),c+.05,.8),(notif(),c+.42,.7),(notif(),at('ed_fin','agarrate',-.1),.9),(pisoton(),v+.6,1.5),(pisoton(),v+1.2,1.6),(rise(.5),v+1.25,.4),(pisoton(1.4),v+1.75,2),(crujir(1.8,1.2),v+1.75,1.2),(tiro(),v+1.75,1),(rugido(1.6,42),v+2.1,.9),(coro([45,52,57,64],2),v+1.9,.6)]
+E+=[(crujir(1.4,1),v+2.4,.9),(pisoton(1.2),v+3.5,1.3)]
