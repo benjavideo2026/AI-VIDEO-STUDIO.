@@ -1,0 +1,818 @@
+[
+{
+"id": "na_gancho",
+"who": "relator",
+"text": "Salí de la escuela. Y enfrente, había una *persecución*.",
+"t": 0.12,
+"voice": 3.515,
+"dur": 3.8,
+"mood": "miedo",
+"w": [
+[
+"Salí",
+0.12
+],
+[
+"de",
+0.48
+],
+[
+"la",
+0.58
+],
+[
+"escuela.",
+0.68
+],
+[
+"Y",
+0.92
+],
+[
+"enfrente,",
+1.43
+],
+[
+"había",
+1.94
+],
+[
+"una",
+2.44
+],
+[
+"*persecución*.",
+2.72
+]
+]
+},
+{
+"id": "na_policia",
+"who": "relator",
+"text": "Pero no se escapaba un ladrón. Se escapaba la *policía*.",
+"t": 3.92,
+"voice": 3.538,
+"dur": 4.2333,
+"mood": "miedo",
+"w": [
+[
+"Pero",
+3.92
+],
+[
+"no",
+4.06
+],
+[
+"se",
+4.22
+],
+[
+"escapaba",
+4.36
+],
+[
+"un",
+4.84
+],
+[
+"ladrón.",
+4.98
+],
+[
+"Se",
+5.56
+],
+[
+"escapaba",
+5.64
+],
+[
+"la",
+6.06
+],
+[
+"*policía*.",
+6.22
+]
+]
+},
+{
+"id": "na_mensaje",
+"who": "relator",
+"text": "Me escribió mamá. Andá a casa, ya. Y no le abras a *nadie*.",
+"t": 8.1533,
+"voice": 3.694,
+"dur": 4.3,
+"mood": "miedo",
+"w": [
+[
+"Me",
+8.153
+],
+[
+"escribió",
+8.28
+],
+[
+"mamá.",
+8.74
+],
+[
+"Andá",
+9.32
+],
+[
+"a",
+9.62
+],
+[
+"casa,",
+9.74
+],
+[
+"ya.",
+10.0
+],
+[
+"Y",
+10.32
+],
+[
+"no",
+10.7
+],
+[
+"le",
+10.82
+],
+[
+"abras",
+10.96
+],
+[
+"a",
+11.26
+],
+[
+"*nadie*.",
+11.42
+]
+]
+},
+{
+"id": "na_corro",
+"who": "relator",
+"text": "Corrí. Las calles estaban *vacías*. Y las casas, *abandonadas*.",
+"t": 12.4533,
+"voice": 4.325,
+"dur": 4.8333,
+"mood": "pelea",
+"w": [
+[
+"Corrí.",
+12.453
+],
+[
+"Las",
+13.26
+],
+[
+"calles",
+13.46
+],
+[
+"estaban",
+13.86
+],
+[
+"*vacías*.",
+14.24
+],
+[
+"Y",
+14.76
+],
+[
+"las",
+15.16
+],
+[
+"casas,",
+15.32
+],
+[
+"*abandonadas*.",
+15.76
+]
+]
+},
+{
+"id": "na_cierro",
+"who": "relator",
+"text": "Entré. Cerré la puerta, las ventanas, *todo*.",
+"t": 17.2867,
+"voice": 3.049,
+"dur": 3.6333,
+"mood": "pelea",
+"w": [
+[
+"Entré.",
+17.287
+],
+[
+"Cerré",
+18.06
+],
+[
+"la",
+18.32
+],
+[
+"puerta,",
+18.48
+],
+[
+"las",
+19.0
+],
+[
+"ventanas,",
+19.14
+],
+[
+"*todo*.",
+19.92
+]
+]
+},
+{
+"id": "na_toc",
+"who": "relator",
+"text": "Y entonces... *tocaron*.",
+"t": 20.92,
+"voice": 1.537,
+"dur": 3.1333,
+"mood": "nada",
+"w": [
+[
+"Y",
+20.92
+],
+[
+"entonces...",
+21.02
+],
+[
+"*tocaron*.",
+21.84
+]
+]
+},
+{
+"id": "na_vecino",
+"who": "vecino",
+"text": "Milo... soy el vecino. ¿Me das un poco de *agua*?",
+"t": 24.0533,
+"voice": 3.577,
+"dur": 4.0667,
+"mood": "nada",
+"w": [
+[
+"Milo...",
+24.053
+],
+[
+"soy",
+24.74
+],
+[
+"el",
+24.92
+],
+[
+"vecino.",
+25.14
+],
+[
+"¿Me",
+26.2
+],
+[
+"das",
+26.3
+],
+[
+"un",
+26.48
+],
+[
+"poco",
+26.68
+],
+[
+"de",
+26.86
+],
+[
+"*agua*?",
+27.1
+]
+]
+},
+{
+"id": "na_julio",
+"who": "relator",
+"text": "Era don Julio. Lo conozco de toda la *vida*.",
+"t": 28.12,
+"voice": 2.732,
+"dur": 3.1333,
+"mood": "miedo",
+"w": [
+[
+"Era",
+28.12
+],
+[
+"don",
+28.34
+],
+[
+"Julio.",
+28.54
+],
+[
+"Lo",
+29.28
+],
+[
+"conozco",
+29.4
+],
+[
+"de",
+29.82
+],
+[
+"toda",
+30.04
+],
+[
+"la",
+30.24
+],
+[
+"*vida*.",
+30.44
+]
+]
+},
+{
+"id": "na_seco",
+"who": "relator",
+"text": "Pero afuera llovía muchísimo. Y él... estaba *seco*.",
+"t": 31.2533,
+"voice": 3.245,
+"dur": 4.3333,
+"mood": "miedo",
+"w": [
+[
+"Pero",
+31.253
+],
+[
+"afuera",
+31.42
+],
+[
+"llovía",
+31.74
+],
+[
+"muchísimo.",
+32.08
+],
+[
+"Y",
+32.64
+],
+[
+"él...",
+33.2
+],
+[
+"estaba",
+33.44
+],
+[
+"*seco*.",
+33.84
+]
+]
+},
+{
+"id": "na_abrime",
+"who": "vecino2",
+"text": "Abrime, Milo. Tengo mucha *sed*.",
+"t": 35.5867,
+"voice": 2.276,
+"dur": 2.9667,
+"mood": "nada",
+"w": [
+[
+"Abrime,",
+35.587
+],
+[
+"Milo.",
+36.18
+],
+[
+"Tengo",
+36.74
+],
+[
+"mucha",
+36.94
+],
+[
+"*sed*.",
+37.26
+]
+]
+},
+{
+"id": "na_papa",
+"who": "relator",
+"text": "Ahí me escribió papá. Andá al garaje, y abrí el *cajón*.",
+"t": 38.5533,
+"voice": 3.502,
+"dur": 4.0,
+"mood": "miedo",
+"w": [
+[
+"Ahí",
+38.553
+],
+[
+"me",
+38.74
+],
+[
+"escribió",
+38.86
+],
+[
+"papá.",
+39.28
+],
+[
+"Andá",
+40.02
+],
+[
+"al",
+40.28
+],
+[
+"garaje,",
+40.44
+],
+[
+"y",
+40.8
+],
+[
+"abrí",
+41.14
+],
+[
+"el",
+41.38
+],
+[
+"*cajón*.",
+41.52
+]
+]
+},
+{
+"id": "na_cajon",
+"who": "relator",
+"text": "Abrí el cajón. Había una *pistola*.",
+"t": 42.5533,
+"voice": 2.233,
+"dur": 3.1333,
+"mood": "miedo",
+"w": [
+[
+"Abrí",
+42.553
+],
+[
+"el",
+42.88
+],
+[
+"cajón.",
+43.06
+],
+[
+"Había",
+43.76
+],
+[
+"una",
+43.94
+],
+[
+"*pistola*.",
+44.18
+]
+]
+},
+{
+"id": "na_bengala",
+"who": "relator",
+"text": "Pero no tenía balas. Tenía una *bengala*.",
+"t": 45.6867,
+"voice": 2.54,
+"dur": 3.1333,
+"mood": "misterio",
+"w": [
+[
+"Pero",
+45.687
+],
+[
+"no",
+45.84
+],
+[
+"tenía",
+46.02
+],
+[
+"balas.",
+46.28
+],
+[
+"Tenía",
+47.06
+],
+[
+"una",
+47.34
+],
+[
+"*bengala*.",
+47.783
+]
+]
+},
+{
+"id": "na_silencio",
+"who": "relator",
+"text": "Y los golpes... *pararon*.",
+"t": 48.82,
+"voice": 1.578,
+"dur": 3.1667,
+"mood": "nada",
+"w": [
+[
+"Y",
+48.82
+],
+[
+"los",
+48.9
+],
+[
+"golpes...",
+49.08
+],
+[
+"*pararon*.",
+49.48
+]
+]
+},
+{
+"id": "na_techo",
+"who": "relator",
+"text": "Subí corriendo al *techo*.",
+"t": 51.9867,
+"voice": 1.486,
+"dur": 1.9,
+"mood": "pelea",
+"w": [
+[
+"Subí",
+51.987
+],
+[
+"corriendo",
+52.3
+],
+[
+"al",
+52.74
+],
+[
+"*techo*.",
+52.92
+]
+]
+},
+{
+"id": "na_disparo",
+"who": "relator",
+"text": "Y disparé al *cielo*.",
+"t": 53.8867,
+"voice": 1.258,
+"dur": 2.8667,
+"mood": "nada",
+"w": [
+[
+"Y",
+53.887
+],
+[
+"disparé",
+53.96
+],
+[
+"al",
+54.44
+],
+[
+"*cielo*.",
+54.64
+]
+]
+},
+{
+"id": "na_todos",
+"who": "relator",
+"text": "Ahí los vi. Estaban todos los vecinos. *Mirándome*.",
+"t": 56.7533,
+"voice": 3.342,
+"dur": 4.2333,
+"mood": "miedo",
+"w": [
+[
+"Ahí",
+56.753
+],
+[
+"los",
+56.92
+],
+[
+"vi.",
+57.12
+],
+[
+"Estaban",
+57.62
+],
+[
+"todos",
+58.0
+],
+[
+"los",
+58.5
+],
+[
+"vecinos.",
+58.8
+],
+[
+"*Mirándome*.",
+59.26
+]
+]
+},
+{
+"id": "na_mama",
+"who": "relator",
+"text": "Me escribió mamá. Ya llegué, hijo. *Abrime*.",
+"t": 60.9867,
+"voice": 2.777,
+"dur": 3.4667,
+"mood": "nada",
+"w": [
+[
+"Me",
+60.987
+],
+[
+"escribió",
+61.1
+],
+[
+"mamá.",
+61.5
+],
+[
+"Ya",
+62.18
+],
+[
+"llegué,",
+62.28
+],
+[
+"hijo.",
+62.56
+],
+[
+"*Abrime*.",
+63.26
+]
+]
+},
+{
+"id": "na_abajo",
+"who": "relator",
+"text": "Pero mamá... estaba abajo, con *ellos*.",
+"t": 64.4533,
+"voice": 2.412,
+"dur": 3.6,
+"mood": "miedo",
+"w": [
+[
+"Pero",
+64.453
+],
+[
+"mamá...",
+64.6
+],
+[
+"estaba",
+65.08
+],
+[
+"abajo,",
+65.62
+],
+[
+"con",
+66.1
+],
+[
+"*ellos*.",
+66.48
+]
+]
+},
+{
+"id": "na_final",
+"who": "relator",
+"text": "Y a lo lejos, alguien más disparó al *cielo*.",
+"t": 68.0533,
+"voice": 2.63,
+"dur": 5.8333,
+"mood": "epico",
+"w": [
+[
+"Y",
+68.053
+],
+[
+"a",
+68.16
+],
+[
+"lo",
+68.22
+],
+[
+"lejos,",
+68.32
+],
+[
+"alguien",
+68.86
+],
+[
+"más",
+69.16
+],
+[
+"disparó",
+69.46
+],
+[
+"al",
+70.16
+],
+[
+"*cielo*.",
+70.32
+]
+]
+}
+]

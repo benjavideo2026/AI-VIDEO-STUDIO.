@@ -125,3 +125,12 @@ Son sintéticas (muestras de Kokoro, narración con Chatterbox). No imitan a nin
 - **El panadero** (`AV` con gorro): también vende la casa en Todo se vuelve oro. Voz: `voces/abuelo.wav`.
 - **Ramiro con zapatos de oro** (Todo se vuelve oro) y **con casco amarillo** (El día que se repite): accesorios de esa historia, la ropa es la de base.
 - La pantalla de la torre cambia de texto en cada historia (`web/ciudad.js`).
+
+## Personajes y lugares de No le abras a nadie (historia 10)
+Serie aparte: terror suave, de noche, sin la fórmula "En este pueblo". Milo es el mismo; narra con tono más grave y lento (`relator` en `motor/tts.py`).
+- **Ciudad oscura** (`web/urbe.js`): avenida ancha, torres, escuela, casas abandonadas y la casa de Milo por fuera, living, garaje y techo. Los faroles se prenden y apagan de a uno.
+- **Mamá de Milo** (`MAMA`): pelo largo castaño, campera turquesa. Primera vez que aparece.
+- **Don Julio, el vecino** (`JUL`): pelado arriba, pelo gris a los costados, campera verde. Voz: `voces/abuelo.wav`.
+- **Los vecinos quietos** (`masa`; lámina `laminas/vecinos-quietos.jpg`): grises, sonríen, ojos blancos que brillan. No corren ni atacan: miran y piden que les abran.
+- **Papá**: todavía no se lo vio. Solo escribe.
+- Primera persona: `encam` pega el celular, los brazos o la bengala a la cámara; `tel` dibuja los mensajes.
