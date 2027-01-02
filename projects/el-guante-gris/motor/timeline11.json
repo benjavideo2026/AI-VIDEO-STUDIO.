@@ -1,0 +1,573 @@
+[
+{
+"id": "as_gancho",
+"who": "relator",
+"text": "Subí al ascensor, solo. Pero el cartel decía: *dos personas*.",
+"t": 0.12,
+"voice": 4.555,
+"dur": 5.0667,
+"mood": "miedo",
+"w": [
+[
+"Subí",
+0.12
+],
+[
+"al",
+0.39
+],
+[
+"ascensor,",
+0.66
+],
+[
+"solo.",
+1.24
+],
+[
+"Pero",
+1.9
+],
+[
+"el",
+2.08
+],
+[
+"cartel",
+2.24
+],
+[
+"decía:",
+2.54
+],
+[
+"*dos",
+3.48
+],
+[
+"personas*.",
+3.7
+]
+]
+},
+{
+"id": "as_aviso",
+"who": "relator",
+"text": "Y mi vecino me había avisado: si llega a diez, no *salís*.",
+"t": 5.1867,
+"voice": 4.025,
+"dur": 4.5333,
+"mood": "miedo",
+"w": [
+[
+"Y",
+5.187
+],
+[
+"mi",
+5.32
+],
+[
+"vecino",
+5.52
+],
+[
+"me",
+5.94
+],
+[
+"había",
+6.14
+],
+[
+"avisado:",
+6.38
+],
+[
+"si",
+7.18
+],
+[
+"llega",
+7.34
+],
+[
+"a",
+7.62
+],
+[
+"diez,",
+8.06
+],
+[
+"no",
+8.5
+],
+[
+"*salís*.",
+8.6
+]
+]
+},
+{
+"id": "as_piso",
+"who": "relator",
+"text": "Vivo en el piso veinte. Iba por el *dos*.",
+"t": 9.72,
+"voice": 2.54,
+"dur": 3.0333,
+"mood": "miedo",
+"w": [
+[
+"Vivo",
+9.72
+],
+[
+"en",
+9.96
+],
+[
+"el",
+10.1
+],
+[
+"piso",
+10.2
+],
+[
+"veinte.",
+10.68
+],
+[
+"Iba",
+11.16
+],
+[
+"por",
+11.44
+],
+[
+"el",
+11.68
+],
+[
+"*dos*.",
+11.97
+]
+]
+},
+{
+"id": "as_tres",
+"who": "relator",
+"text": "En el piso tres se abrió la puerta. No había *nadie*.",
+"t": 12.7533,
+"voice": 3.155,
+"dur": 4.0667,
+"mood": "miedo",
+"w": [
+[
+"En",
+12.753
+],
+[
+"el",
+12.88
+],
+[
+"piso",
+13.0
+],
+[
+"tres",
+13.29
+],
+[
+"se",
+13.58
+],
+[
+"abrió",
+13.76
+],
+[
+"la",
+13.98
+],
+[
+"puerta.",
+14.16
+],
+[
+"No",
+14.88
+],
+[
+"había",
+15.06
+],
+[
+"*nadie*.",
+15.34
+]
+]
+},
+{
+"id": "as_cambio",
+"who": "relator",
+"text": "Se cerró. Y el cartel cambió. *Tres personas*.",
+"t": 16.82,
+"voice": 3.473,
+"dur": 4.2667,
+"mood": "nada",
+"w": [
+[
+"Se",
+16.82
+],
+[
+"cerró.",
+16.98
+],
+[
+"Y",
+17.38
+],
+[
+"el",
+17.92
+],
+[
+"cartel",
+18.06
+],
+[
+"cambió.",
+18.4
+],
+[
+"*Tres",
+19.24
+],
+[
+"personas*.",
+19.42
+]
+]
+},
+{
+"id": "as_siete",
+"who": "relator",
+"text": "Piso siete. Nadie. *Cinco personas*.",
+"t": 21.0867,
+"voice": 2.917,
+"dur": 3.7,
+"mood": "miedo",
+"w": [
+[
+"Piso",
+21.087
+],
+[
+"siete.",
+21.583
+],
+[
+"Nadie.",
+22.08
+],
+[
+"*Cinco",
+22.84
+],
+[
+"personas*.",
+23.14
+]
+]
+},
+{
+"id": "as_frio",
+"who": "relator",
+"text": "Empezó a hacer frío. Y algo me tocó la *capucha*.",
+"t": 24.7867,
+"voice": 3.14,
+"dur": 4.0333,
+"mood": "nada",
+"w": [
+[
+"Empezó",
+24.787
+],
+[
+"a",
+25.24
+],
+[
+"hacer",
+25.36
+],
+[
+"frío.",
+25.5
+],
+[
+"Y",
+26.46
+],
+[
+"algo",
+26.52
+],
+[
+"me",
+26.72
+],
+[
+"tocó",
+26.9
+],
+[
+"la",
+27.16
+],
+[
+"*capucha*.",
+27.28
+]
+]
+},
+{
+"id": "as_mama",
+"who": "relator",
+"text": "Le escribí a mamá. Me contestó: no mires el *espejo*.",
+"t": 28.82,
+"voice": 3.309,
+"dur": 3.9,
+"mood": "miedo",
+"w": [
+[
+"Le",
+28.82
+],
+[
+"escribí",
+29.0
+],
+[
+"a",
+29.18
+],
+[
+"mamá.",
+29.36
+],
+[
+"Me",
+29.94
+],
+[
+"contestó:",
+30.08
+],
+[
+"no",
+31.0
+],
+[
+"mires",
+31.06
+],
+[
+"el",
+31.38
+],
+[
+"*espejo*.",
+31.54
+]
+]
+},
+{
+"id": "as_mire",
+"who": "relator",
+"text": "Y lo *miré*.",
+"t": 32.72,
+"voice": 0.681,
+"dur": 2.1667,
+"mood": "nada",
+"w": [
+[
+"Y",
+32.72
+],
+[
+"lo",
+32.82
+],
+[
+"*miré*.",
+32.94
+]
+]
+},
+{
+"id": "as_diez",
+"who": "relator",
+"text": "Estaba lleno. Y el cartel decía: *diez*.",
+"t": 34.8867,
+"voice": 3.125,
+"dur": 4.6333,
+"mood": "miedo",
+"w": [
+[
+"Estaba",
+34.887
+],
+[
+"lleno.",
+35.2
+],
+[
+"Y",
+35.96
+],
+[
+"el",
+36.0
+],
+[
+"cartel",
+36.12
+],
+[
+"decía:",
+36.42
+],
+[
+"*diez*.",
+37.5
+]
+]
+},
+{
+"id": "as_corri",
+"who": "relator",
+"text": "Se abrió en el veinte. Y salí *corriendo*.",
+"t": 39.52,
+"voice": 2.45,
+"dur": 2.9333,
+"mood": "pelea",
+"w": [
+[
+"Se",
+39.52
+],
+[
+"abrió",
+39.66
+],
+[
+"en",
+39.92
+],
+[
+"el",
+40.12
+],
+[
+"veinte.",
+40.51
+],
+[
+"Y",
+40.9
+],
+[
+"salí",
+41.0
+],
+[
+"*corriendo*.",
+41.28
+]
+]
+},
+{
+"id": "as_cero",
+"who": "relator",
+"text": "Pero el cartel marcó: *cero personas*.",
+"t": 42.4533,
+"voice": 2.369,
+"dur": 3.3667,
+"mood": "nada",
+"w": [
+[
+"Pero",
+42.453
+],
+[
+"el",
+42.56
+],
+[
+"cartel",
+42.68
+],
+[
+"marcó:",
+42.96
+],
+[
+"*cero",
+43.74
+],
+[
+"personas*.",
+44.0
+]
+]
+},
+{
+"id": "as_fin",
+"who": "relator",
+"text": "Porque el que salió corriendo... no era *yo*.",
+"t": 45.82,
+"voice": 2.796,
+"dur": 6.2,
+"mood": "miedo",
+"w": [
+[
+"Porque",
+45.82
+],
+[
+"el",
+46.08
+],
+[
+"que",
+46.3
+],
+[
+"salió",
+46.46
+],
+[
+"corriendo...",
+46.84
+],
+[
+"no",
+47.84
+],
+[
+"era",
+47.98
+],
+[
+"*yo*.",
+48.22
+]
+]
+}
+]

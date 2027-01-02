@@ -1,0 +1,553 @@
+[
+{
+"id": "ma_abre",
+"who": "relator",
+"text": "Cada vez que se corta la luz, los maniquíes se *acercan*. Y yo estoy encerrado con ellos.",
+"t": 0.12,
+"voice": 5.617,
+"dur": 6.2333,
+"mood": "miedo",
+"w": [
+[
+"Cada",
+0.12
+],
+[
+"vez",
+0.32
+],
+[
+"que",
+0.56
+],
+[
+"se",
+0.74
+],
+[
+"corta",
+0.88
+],
+[
+"la",
+1.32
+],
+[
+"luz,",
+1.46
+],
+[
+"los",
+2.12
+],
+[
+"maniquíes",
+2.16
+],
+[
+"se",
+2.82
+],
+[
+"*acercan*.",
+2.94
+],
+[
+"Y",
+3.52
+],
+[
+"yo",
+3.92
+],
+[
+"estoy",
+4.08
+],
+[
+"encerrado",
+4.36
+],
+[
+"con",
+4.94
+],
+[
+"ellos.",
+5.2
+]
+]
+},
+{
+"id": "ma_hermana",
+"who": "relator",
+"text": "Había vuelto al shopping por la mochila de mi hermanita. Y cerraron las *puertas*.",
+"t": 6.3533,
+"voice": 4.671,
+"dur": 5.2667,
+"mood": "miedo",
+"w": [
+[
+"Había",
+6.353
+],
+[
+"vuelto",
+6.6
+],
+[
+"al",
+7.0
+],
+[
+"shopping",
+7.16
+],
+[
+"por",
+7.5
+],
+[
+"la",
+7.9
+],
+[
+"mochila",
+8.06
+],
+[
+"de",
+8.48
+],
+[
+"mi",
+8.66
+],
+[
+"hermanita.",
+8.76
+],
+[
+"Y",
+9.26
+],
+[
+"cerraron",
+9.7
+],
+[
+"las",
+10.16
+],
+[
+"*puertas*.",
+10.3
+]
+]
+},
+{
+"id": "ma_corte",
+"who": "relator",
+"text": "Se cortó la luz. Un *segundo*.",
+"t": 11.62,
+"voice": 2.067,
+"dur": 3.1667,
+"mood": "nada",
+"w": [
+[
+"Se",
+11.62
+],
+[
+"cortó",
+11.74
+],
+[
+"la",
+12.1
+],
+[
+"luz.",
+12.22
+],
+[
+"Un",
+12.88
+],
+[
+"*segundo*.",
+13.06
+]
+]
+},
+{
+"id": "ma_cerca",
+"who": "relator",
+"text": "Cuando volvió, estaban más *cerca*.",
+"t": 14.7867,
+"voice": 2.155,
+"dur": 2.9667,
+"mood": "miedo",
+"w": [
+[
+"Cuando",
+14.787
+],
+[
+"volvió,",
+14.96
+],
+[
+"estaban",
+15.54
+],
+[
+"más",
+15.98
+],
+[
+"*cerca*.",
+16.36
+]
+]
+},
+{
+"id": "ma_otra",
+"who": "relator",
+"text": "Se cortó otra *vez*.",
+"t": 17.7533,
+"voice": 1.284,
+"dur": 2.4,
+"mood": "nada",
+"w": [
+[
+"Se",
+17.753
+],
+[
+"cortó",
+17.88
+],
+[
+"otra",
+18.3
+],
+[
+"*vez*.",
+18.54
+]
+]
+},
+{
+"id": "ma_mirando",
+"who": "relator",
+"text": "Ahora me estaban *mirando*.",
+"t": 20.1533,
+"voice": 1.637,
+"dur": 2.6333,
+"mood": "miedo",
+"w": [
+[
+"Ahora",
+20.153
+],
+[
+"me",
+20.46
+],
+[
+"estaban",
+20.66
+],
+[
+"*mirando*.",
+20.96
+]
+]
+},
+{
+"id": "ma_juego",
+"who": "relator",
+"text": "Entendí el juego. Con luz, no se *mueven*.",
+"t": 22.7867,
+"voice": 2.738,
+"dur": 3.2333,
+"mood": "miedo",
+"w": [
+[
+"Entendí",
+22.787
+],
+[
+"el",
+23.24
+],
+[
+"juego.",
+23.36
+],
+[
+"Con",
+23.92
+],
+[
+"luz,",
+24.04
+],
+[
+"no",
+24.3
+],
+[
+"se",
+24.72
+],
+[
+"*mueven*.",
+24.9
+]
+]
+},
+{
+"id": "ma_bateria",
+"who": "relator",
+"text": "Prendí la linterna del celular. Me quedaba cuatro por ciento de *batería*.",
+"t": 26.02,
+"voice": 4.655,
+"dur": 5.1667,
+"mood": "miedo",
+"w": [
+[
+"Prendí",
+26.02
+],
+[
+"la",
+26.36
+],
+[
+"linterna",
+26.5
+],
+[
+"del",
+27.08
+],
+[
+"celular.",
+27.28
+],
+[
+"Me",
+28.08
+],
+[
+"quedaba",
+28.18
+],
+[
+"cuatro",
+28.535
+],
+[
+"por",
+28.89
+],
+[
+"ciento",
+29.245
+],
+[
+"de",
+29.6
+],
+[
+"*batería*.",
+30.02
+]
+]
+},
+{
+"id": "ma_despacio",
+"who": "relator",
+"text": "Caminé despacio, sin sacarles los *ojos* de encima.",
+"t": 31.1867,
+"voice": 3.181,
+"dur": 3.7667,
+"mood": "miedo",
+"w": [
+[
+"Caminé",
+31.187
+],
+[
+"despacio,",
+31.56
+],
+[
+"sin",
+32.5
+],
+[
+"sacarles",
+32.86
+],
+[
+"los",
+33.22
+],
+[
+"*ojos*",
+33.44
+],
+[
+"de",
+33.66
+],
+[
+"encima.",
+33.86
+]
+]
+},
+{
+"id": "ma_cuenta",
+"who": "relator",
+"text": "Tres. Dos. *Uno*.",
+"t": 34.9533,
+"voice": 1.405,
+"dur": 2.2,
+"mood": "nada",
+"w": [
+[
+"Tres.",
+34.953
+],
+[
+"Dos.",
+35.422
+],
+[
+"*Uno*.",
+35.89
+]
+]
+},
+{
+"id": "ma_mano",
+"who": "relator",
+"text": "Y sentí una mano en el *hombro*.",
+"t": 37.1533,
+"voice": 1.823,
+"dur": 3.1333,
+"mood": "nada",
+"w": [
+[
+"Y",
+37.153
+],
+[
+"sentí",
+37.24
+],
+[
+"una",
+37.62
+],
+[
+"mano",
+37.8
+],
+[
+"en",
+38.1
+],
+[
+"el",
+38.26
+],
+[
+"*hombro*.",
+38.42
+]
+]
+},
+{
+"id": "ma_manana",
+"who": "relator",
+"text": "A la mañana abrieron el negocio. Y contaron los *maniquíes*.",
+"t": 40.2867,
+"voice": 3.758,
+"dur": 4.3667,
+"mood": "misterio",
+"w": [
+[
+"A",
+40.287
+],
+[
+"la",
+40.38
+],
+[
+"mañana",
+40.62
+],
+[
+"abrieron",
+40.86
+],
+[
+"el",
+41.42
+],
+[
+"negocio.",
+41.56
+],
+[
+"Y",
+42.06
+],
+[
+"contaron",
+42.38
+],
+[
+"los",
+42.88
+],
+[
+"*maniquíes*.",
+43.08
+]
+]
+},
+{
+"id": "ma_fin",
+"who": "relator",
+"text": "Había uno de *más*.",
+"t": 44.6533,
+"voice": 1.13,
+"dur": 4.9333,
+"mood": "nada",
+"w": [
+[
+"Había",
+44.653
+],
+[
+"uno",
+44.92
+],
+[
+"de",
+45.12
+],
+[
+"*más*.",
+45.3
+]
+]
+}
+]

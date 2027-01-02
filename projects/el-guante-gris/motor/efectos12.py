@@ -1,0 +1,17 @@
+exec(open('fxterror.py').read())
+f=at('co_freno');E=[(motor(f,44,52),0,.34),(lluv(f,.16,.1),0,.7),(lluv(DUR-f,.5,.1),f,.55),(tubo(f,.5),0,.5)]
+q=at('co_gancho','todos',-.1);E+=[(cuerda(1.4),.2,.35),(tela(),.35,.5),(susto(),q,.75),(latido(),at('co_gancho','mirando',.1),1)]
+q=at('co_mano','agarró',-.15);E+=[(tela(),q,1.2),(susto(),q+.05,.6)]
+E+=[(susurro(d('co_senora')),at('co_senora'),.3),(latido(),V_('co_senora')+.05,1)]
+E+=[(trueno(),at('co_ultimo')+.2,.4),(latido(),at('co_ultimo','nadie'),.8)]
+for s in('co_ventana','co_vueltas'):
+    for p in('escuela','hotel','farmacia'):E+=[(w(.45),at(s,p,-.15),.6),(tubo(.5),at(s,p,-.05),.9)]
+E+=[(boom(1.2),at('co_vueltas','estábamos',-.1),.7),(cuerda(1.6),at('co_vueltas','estábamos',0),.5)]
+q=at('co_timbre','timbre',-.05);E+=[(pito(),q,1.2),(pito(),q+.42,1),(latido(),at('co_timbre','paró'),1),(zumb(1.4),at('co_timbre','no'),.9)]
+E+=[(chirr(.9,300),at('co_chofer')+.1,.6),(zumb(d('co_chofer')),at('co_chofer'),1),(susto(),at('co_chofer','bajás',-.3),.55),(susurro(1),V_('co_chofer'),.7)]
+v=V_('co_digo');E+=[(latido(),at('co_digo')+.6,.7),(latido(),at('co_digo','donde',-.55),.8),(apagon(.8),v+.45,1),(boom(1.3),v+.45,.9)]
+E+=[(frena(1.2),f-.25,.5),(boom(.8),f+.75,.5),(aire(),at('co_freno','se',-.1),1.1)]
+c=at('co_salto');E+=[(w(.5),c,.7),(pisada(),c+.45,.6),(motor(2.6,52,92),at('co_salto','y',-.1),.8),(trueno(),V_('co_salto')+.2,.5)]
+E+=[(steps(.9),at('co_salvo'),.5),(tubo(d('co_salvo'),1),at('co_salvo'),.8),(cuerda(1.3),at('co_salvo','hasta'),.45)]
+E+=[(boom(1.2),at('co_busca','se',-.05),.7),(susto(),at('co_busca','mía',-.1),.6),(latido(),V_('co_busca')+.2,1)]
+v=V_('co_fin');E+=[(trueno(),v,.6),(motor(1.6,96,48),v+.1,1),(frena(.9),v+.75,.8),(aire(),v+1.55,1.2),(susto(),v+1.5,.8),(susurro(1.5),v+1.6,.8),(pito(),v+2.3,1),(latido(),v+2.5,1.2)]

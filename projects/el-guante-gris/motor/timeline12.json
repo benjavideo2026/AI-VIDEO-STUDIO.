@@ -1,0 +1,624 @@
+[
+{
+"id": "co_gancho",
+"who": "relator",
+"text": "Me dormí en el colectivo. Y cuando me desperté, todos me estaban *mirando*.",
+"t": 0.12,
+"voice": 4.741,
+"dur": 5.3333,
+"mood": "miedo",
+"w": [
+[
+"Me",
+0.12
+],
+[
+"dormí",
+0.24
+],
+[
+"en",
+0.64
+],
+[
+"el",
+0.8
+],
+[
+"colectivo.",
+0.9
+],
+[
+"Y",
+1.46
+],
+[
+"cuando",
+1.94
+],
+[
+"me",
+2.16
+],
+[
+"desperté,",
+2.34
+],
+[
+"todos",
+3.34
+],
+[
+"me",
+3.7
+],
+[
+"estaban",
+3.94
+],
+[
+"*mirando*.",
+4.22
+]
+]
+},
+{
+"id": "co_mano",
+"who": "relator",
+"text": "Una señora me agarró la *mano*.",
+"t": 5.4533,
+"voice": 1.899,
+"dur": 2.4,
+"mood": "nada",
+"w": [
+[
+"Una",
+5.453
+],
+[
+"señora",
+5.66
+],
+[
+"me",
+6.12
+],
+[
+"agarró",
+6.42
+],
+[
+"la",
+6.78
+],
+[
+"*mano*.",
+6.92
+]
+]
+},
+{
+"id": "co_senora",
+"who": "senora",
+"text": "No le digas dónde te *bajás*.",
+"t": 7.8533,
+"voice": 2.04,
+"dur": 2.6333,
+"mood": "nada",
+"w": [
+[
+"No",
+7.853
+],
+[
+"le",
+7.98
+],
+[
+"digas",
+8.14
+],
+[
+"dónde",
+8.56
+],
+[
+"te",
+8.9
+],
+[
+"*bajás*.",
+9.2
+]
+]
+},
+{
+"id": "co_ultimo",
+"who": "relator",
+"text": "Era el último de la noche. Y yo no conocía a *nadie*.",
+"t": 10.4867,
+"voice": 3.476,
+"dur": 3.9667,
+"mood": "miedo",
+"w": [
+[
+"Era",
+10.487
+],
+[
+"el",
+10.7
+],
+[
+"último",
+10.9
+],
+[
+"de",
+11.22
+],
+[
+"la",
+11.44
+],
+[
+"noche.",
+11.56
+],
+[
+"Y",
+12.38
+],
+[
+"yo",
+12.42
+],
+[
+"no",
+12.58
+],
+[
+"conocía",
+12.74
+],
+[
+"a",
+13.32
+],
+[
+"*nadie*.",
+13.46
+]
+]
+},
+{
+"id": "co_ventana",
+"who": "relator",
+"text": "Miré por la ventana. La escuela. El hotel. La *farmacia*.",
+"t": 14.4533,
+"voice": 3.566,
+"dur": 4.0667,
+"mood": "miedo",
+"w": [
+[
+"Miré",
+14.453
+],
+[
+"por",
+14.66
+],
+[
+"la",
+14.9
+],
+[
+"ventana.",
+15.0
+],
+[
+"La",
+15.74
+],
+[
+"escuela.",
+15.84
+],
+[
+"El",
+16.54
+],
+[
+"hotel.",
+16.62
+],
+[
+"La",
+17.3
+],
+[
+"*farmacia*.",
+17.34
+]
+]
+},
+{
+"id": "co_vueltas",
+"who": "relator",
+"text": "Y otra vez. La escuela. El hotel. La farmacia. Estábamos dando *vueltas*.",
+"t": 18.52,
+"voice": 4.879,
+"dur": 5.3667,
+"mood": "miedo",
+"w": [
+[
+"Y",
+18.52
+],
+[
+"otra",
+18.62
+],
+[
+"vez.",
+18.78
+],
+[
+"La",
+19.32
+],
+[
+"escuela.",
+19.48
+],
+[
+"El",
+20.22
+],
+[
+"hotel.",
+20.32
+],
+[
+"La",
+21.06
+],
+[
+"farmacia.",
+21.14
+],
+[
+"Estábamos",
+22.08
+],
+[
+"dando",
+22.38
+],
+[
+"*vueltas*.",
+22.66
+]
+]
+},
+{
+"id": "co_timbre",
+"who": "relator",
+"text": "Toqué el timbre. No *paró*.",
+"t": 23.8867,
+"voice": 2.014,
+"dur": 2.9,
+"mood": "nada",
+"w": [
+[
+"Toqué",
+23.887
+],
+[
+"el",
+24.2
+],
+[
+"timbre.",
+24.38
+],
+[
+"No",
+25.24
+],
+[
+"*paró*.",
+25.42
+]
+]
+},
+{
+"id": "co_chofer",
+"who": "vecino2",
+"text": "¿Dónde te bajás, *nene*?",
+"t": 26.7867,
+"voice": 1.69,
+"dur": 2.7,
+"mood": "nada",
+"w": [
+[
+"¿Dónde",
+26.787
+],
+[
+"te",
+27.06
+],
+[
+"bajás,",
+27.24
+],
+[
+"*nene*?",
+28.0
+]
+]
+},
+{
+"id": "co_digo",
+"who": "relator",
+"text": "Y se me ocurrió una sola cosa. Donde se baje *usted*.",
+"t": 29.4867,
+"voice": 3.309,
+"dur": 4.4,
+"mood": "miedo",
+"w": [
+[
+"Y",
+29.487
+],
+[
+"se",
+29.6
+],
+[
+"me",
+29.72
+],
+[
+"ocurrió",
+29.88
+],
+[
+"una",
+30.21
+],
+[
+"sola",
+30.54
+],
+[
+"cosa.",
+30.87
+],
+[
+"Donde",
+31.2
+],
+[
+"se",
+31.84
+],
+[
+"baje",
+32.06
+],
+[
+"*usted*.",
+32.34
+]
+]
+},
+{
+"id": "co_freno",
+"who": "relator",
+"text": "Frenó de golpe. Se abrieron las *puertas*.",
+"t": 33.8867,
+"voice": 2.45,
+"dur": 2.9333,
+"mood": "pelea",
+"w": [
+[
+"Frenó",
+33.887
+],
+[
+"de",
+34.18
+],
+[
+"golpe.",
+34.28
+],
+[
+"Se",
+34.92
+],
+[
+"abrieron",
+35.02
+],
+[
+"las",
+35.4
+],
+[
+"*puertas*.",
+35.58
+]
+]
+},
+{
+"id": "co_salto",
+"who": "relator",
+"text": "Salté. Y el colectivo se fue... *vacío*.",
+"t": 36.82,
+"voice": 2.967,
+"dur": 3.8667,
+"mood": "pelea",
+"w": [
+[
+"Salté.",
+36.82
+],
+[
+"Y",
+37.74
+],
+[
+"el",
+37.8
+],
+[
+"colectivo",
+37.94
+],
+[
+"se",
+38.46
+],
+[
+"fue...",
+38.66
+],
+[
+"*vacío*.",
+38.9
+]
+]
+},
+{
+"id": "co_salvo",
+"who": "relator",
+"text": "Estaba a salvo. Hasta que vi el cartel de la *parada*.",
+"t": 40.6867,
+"voice": 3.373,
+"dur": 4.0667,
+"mood": "nada",
+"w": [
+[
+"Estaba",
+40.687
+],
+[
+"a",
+41.1
+],
+[
+"salvo.",
+41.28
+],
+[
+"Hasta",
+42.1
+],
+[
+"que",
+42.34
+],
+[
+"vi",
+42.54
+],
+[
+"el",
+42.68
+],
+[
+"cartel",
+42.84
+],
+[
+"de",
+43.24
+],
+[
+"la",
+43.38
+],
+[
+"*parada*.",
+43.48
+]
+]
+},
+{
+"id": "co_busca",
+"who": "relator",
+"text": "Se busca. Y la foto era *mía*.",
+"t": 44.7533,
+"voice": 2.054,
+"dur": 2.9667,
+"mood": "miedo",
+"w": [
+[
+"Se",
+44.753
+],
+[
+"busca.",
+44.84
+],
+[
+"Y",
+45.62
+],
+[
+"la",
+45.7
+],
+[
+"foto",
+45.84
+],
+[
+"era",
+46.1
+],
+[
+"*mía*.",
+46.34
+]
+]
+},
+{
+"id": "co_fin",
+"who": "relator",
+"text": "Abajo decía: desaparecido hace *diez años*.",
+"t": 47.72,
+"voice": 2.94,
+"dur": 6.1333,
+"mood": "miedo",
+"w": [
+[
+"Abajo",
+47.72
+],
+[
+"decía:",
+48.1
+],
+[
+"desaparecido",
+48.86
+],
+[
+"hace",
+49.5
+],
+[
+"*diez",
+49.72
+],
+[
+"años*.",
+50.0
+]
+]
+}
+]

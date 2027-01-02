@@ -134,3 +134,16 @@ Serie aparte: terror suave, de noche, sin la fórmula "En este pueblo". Milo es 
 - **Los vecinos quietos** (`masa`; lámina `laminas/vecinos-quietos.jpg`): grises, sonríen, ojos blancos que brillan. No corren ni atacan: miran y piden que les abran.
 - **Papá**: todavía no se lo vio. Solo escribe.
 - Primera persona: `encam` pega el celular, los brazos o la bengala a la cámara; `tel` dibuja los mensajes.
+
+## Leo y las historias de terror (11 a 15)
+Personaje pedido por el usuario para la serie de terror. Cinco historias sueltas: no comparten final ni continúan una a la otra. Motor: `web/leo.js`. Lámina: `laminas/leo.jpg`.
+
+Bloque canónico: Leo, chico en estilo de bloques redondeados, pelo rubio corto, ojos celestes, buzo rojo con capucha, pantalón corto azul oscuro, medias blancas a tres cuartos y zapatillas negras.
+
+- **Voz:** `relator` en `motor/tts.py` (muestra `voces/milo.wav`, más grave y lenta).
+- **El doble** (`LEO2`; El ascensor): igual a Leo, con ojos blancos que se encienden.
+- **La señora del colectivo y el chofer** (`escenas12.js`; lámina `laminas/chofer.jpg`): ella, pelo blanco y saco violeta, avisa. Él, gorra y uniforme azul, ojos blancos.
+- **El hombre del sombrero** (`escenas13.js`; lámina `laminas/hombre-sombrero.jpg`): traje y galera negros. Solo se ve por cámara. No es malo: avisa.
+- **La criatura del techo** (`escenas13.js`): pelo negro largo, cuelga boca abajo. Es la amenaza de verdad.
+- **Los maniquíes** (`escenas14.js`; lámina `laminas/maniquies.jpg`): blancos, ojos huecos. Solo se mueven sin luz.
+- **El edificio trece y el edificio de Leo** (`escenas15.js`; lámina `laminas/edificios.jpg`): el primero marrón con ojos naranjas; el segundo azul con ojos celestes, lo construyó el papá de Leo.

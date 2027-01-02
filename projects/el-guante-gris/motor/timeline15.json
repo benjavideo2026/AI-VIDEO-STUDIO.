@@ -1,0 +1,556 @@
+[
+{
+"id": "ed_abre",
+"who": "relator",
+"text": "Ese edificio ayer no estaba. Y cada vez que parpadeo... está más *cerca*.",
+"t": 0.12,
+"voice": 4.591,
+"dur": 5.4,
+"mood": "miedo",
+"w": [
+[
+"Ese",
+0.12
+],
+[
+"edificio",
+0.4
+],
+[
+"ayer",
+1.06
+],
+[
+"no",
+1.36
+],
+[
+"estaba.",
+1.58
+],
+[
+"Y",
+1.94
+],
+[
+"cada",
+2.4
+],
+[
+"vez",
+2.58
+],
+[
+"que",
+2.76
+],
+[
+"parpadeo...",
+2.94
+],
+[
+"está",
+3.62
+],
+[
+"más",
+3.98
+],
+[
+"*cerca*.",
+4.24
+]
+]
+},
+{
+"id": "ed_doce",
+"who": "relator",
+"text": "Todas las noches cuento los edificios desde mi ventana. Siempre son *doce*.",
+"t": 5.52,
+"voice": 4.74,
+"dur": 5.1333,
+"mood": "miedo",
+"w": [
+[
+"Todas",
+5.52
+],
+[
+"las",
+5.86
+],
+[
+"noches",
+6.0
+],
+[
+"cuento",
+6.46
+],
+[
+"los",
+6.9
+],
+[
+"edificios",
+7.14
+],
+[
+"desde",
+7.8
+],
+[
+"mi",
+8.04
+],
+[
+"ventana.",
+8.36
+],
+[
+"Siempre",
+9.22
+],
+[
+"son",
+9.48
+],
+[
+"*doce*.",
+9.74
+]
+]
+},
+{
+"id": "ed_trece",
+"who": "relator",
+"text": "Hoy conté *trece*.",
+"t": 10.6533,
+"voice": 1.253,
+"dur": 2.1667,
+"mood": "nada",
+"w": [
+[
+"Hoy",
+10.653
+],
+[
+"conté",
+10.86
+],
+[
+"*trece*.",
+11.32
+]
+]
+},
+{
+"id": "ed_rieron",
+"who": "relator",
+"text": "Se lo conté a mis amigos. Se *rieron*.",
+"t": 12.82,
+"voice": 2.61,
+"dur": 3.1,
+"mood": "miedo",
+"w": [
+[
+"Se",
+12.82
+],
+[
+"lo",
+12.96
+],
+[
+"conté",
+13.08
+],
+[
+"a",
+13.56
+],
+[
+"mis",
+13.8
+],
+[
+"amigos.",
+13.96
+],
+[
+"Se",
+14.76
+],
+[
+"*rieron*.",
+14.82
+]
+]
+},
+{
+"id": "ed_foto",
+"who": "relator",
+"text": "Le saqué una foto, y se la mandé a *papá*.",
+"t": 15.92,
+"voice": 2.781,
+"dur": 3.3667,
+"mood": "miedo",
+"w": [
+[
+"Le",
+15.92
+],
+[
+"saqué",
+16.04
+],
+[
+"una",
+16.38
+],
+[
+"foto,",
+16.6
+],
+[
+"y",
+16.9
+],
+[
+"se",
+17.56
+],
+[
+"la",
+17.7
+],
+[
+"mandé",
+17.82
+],
+[
+"a",
+18.16
+],
+[
+"*papá*.",
+18.26
+]
+]
+},
+{
+"id": "ed_papa",
+"who": "relator",
+"text": "Me contestó enseguida. Cerrá la cortina. *Ahora*.",
+"t": 19.2867,
+"voice": 3.668,
+"dur": 4.2667,
+"mood": "miedo",
+"w": [
+[
+"Me",
+19.287
+],
+[
+"contestó",
+19.4
+],
+[
+"enseguida.",
+19.96
+],
+[
+"Cerrá",
+20.8
+],
+[
+"la",
+21.1
+],
+[
+"cortina.",
+21.26
+],
+[
+"*Ahora*.",
+22.02
+]
+]
+},
+{
+"id": "ed_espie",
+"who": "relator",
+"text": "Espié. Estaba más *cerca*.",
+"t": 23.5533,
+"voice": 1.653,
+"dur": 2.6667,
+"mood": "miedo",
+"w": [
+[
+"Espié.",
+23.553
+],
+[
+"Estaba",
+24.24
+],
+[
+"más",
+24.5
+],
+[
+"*cerca*.",
+24.72
+]
+]
+},
+{
+"id": "ed_ojos",
+"who": "relator",
+"text": "Se prendieron dos ventanas. Como dos *ojos*.",
+"t": 26.22,
+"voice": 2.82,
+"dur": 3.8333,
+"mood": "nada",
+"w": [
+[
+"Se",
+26.22
+],
+[
+"prendieron",
+26.36
+],
+[
+"dos",
+26.9
+],
+[
+"ventanas.",
+27.2
+],
+[
+"Como",
+27.98
+],
+[
+"dos",
+28.24
+],
+[
+"*ojos*.",
+28.46
+]
+]
+},
+{
+"id": "ed_parpadeo",
+"who": "relator",
+"text": "Y *parpadearon*.",
+"t": 30.0533,
+"voice": 0.967,
+"dur": 2.2667,
+"mood": "nada",
+"w": [
+[
+"Y",
+30.053
+],
+[
+"*parpadearon*.",
+30.18
+]
+]
+},
+{
+"id": "ed_paso",
+"who": "relator",
+"text": "Empezó a temblar el piso. Un paso. Otro *paso*.",
+"t": 32.32,
+"voice": 3.041,
+"dur": 3.9333,
+"mood": "pelea",
+"w": [
+[
+"Empezó",
+32.32
+],
+[
+"a",
+32.72
+],
+[
+"temblar",
+32.84
+],
+[
+"el",
+33.1
+],
+[
+"piso.",
+33.3
+],
+[
+"Un",
+33.96
+],
+[
+"paso.",
+34.06
+],
+[
+"Otro",
+34.66
+],
+[
+"*paso*.",
+34.82
+]
+]
+},
+{
+"id": "ed_ojo",
+"who": "relator",
+"text": "Su ojo ocupaba toda mi *ventana*.",
+"t": 36.2533,
+"voice": 2.512,
+"dur": 3.9,
+"mood": "miedo",
+"w": [
+[
+"Su",
+36.253
+],
+[
+"ojo",
+36.4
+],
+[
+"ocupaba",
+36.7
+],
+[
+"toda",
+37.26
+],
+[
+"mi",
+37.54
+],
+[
+"*ventana*.",
+37.76
+]
+]
+},
+{
+"id": "ed_abajo",
+"who": "relator",
+"text": "Y ahí escuché otro golpe. Pero venía de *abajo*.",
+"t": 40.1533,
+"voice": 2.989,
+"dur": 3.8,
+"mood": "nada",
+"w": [
+[
+"Y",
+40.153
+],
+[
+"ahí",
+40.28
+],
+[
+"escuché",
+40.46
+],
+[
+"otro",
+41.0
+],
+[
+"golpe.",
+41.18
+],
+[
+"Pero",
+41.98
+],
+[
+"venía",
+42.2
+],
+[
+"de",
+42.54
+],
+[
+"*abajo*.",
+42.66
+]
+]
+},
+{
+"id": "ed_parando",
+"who": "relator",
+"text": "Mi edificio... se estaba *parando*.",
+"t": 43.9533,
+"voice": 2.028,
+"dur": 4.4333,
+"mood": "epico",
+"w": [
+[
+"Mi",
+43.953
+],
+[
+"edificio...",
+44.08
+],
+[
+"se",
+44.74
+],
+[
+"estaba",
+45.02
+],
+[
+"*parando*.",
+45.3
+]
+]
+},
+{
+"id": "ed_fin",
+"who": "relator",
+"text": "Papá me escribió: agarrate *fuerte*.",
+"t": 48.3867,
+"voice": 2.612,
+"dur": 6.6,
+"mood": "epico",
+"w": [
+[
+"Papá",
+48.387
+],
+[
+"me",
+48.66
+],
+[
+"escribió:",
+48.8
+],
+[
+"agarrate",
+49.88
+],
+[
+"*fuerte*.",
+50.3
+]
+]
+}
+]

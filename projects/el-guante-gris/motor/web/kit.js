@@ -63,6 +63,7 @@ const styles={
  // endY por azimut (0=frente): devuelve {phi final, caida extra, vuelo}
  teo:{n:26,w:.2,f:a=>Math.abs(a)<.9?{e:1.02+.22*Math.sin(a*5),d:0,o:.13}:Math.abs(a)<1.7?{e:1.55,d:.05,o:.06}:{e:1.95,d:.12,o:.07},vol:1.13,j:.5,top:5},
  corto:{n:24,w:.19,f:a=>Math.abs(a)<1?{e:.93+.1*Math.sin(a*4),d:0,o:.1}:Math.abs(a)<1.8?{e:1.5,d:0,o:.03}:{e:1.9,d:.05,o:.04},vol:1.09,j:.25,top:3},
+ rapado:{n:30,w:.17,f:a=>Math.abs(a)<1?{e:.78+.07*Math.sin(a*5),d:0,o:.12}:Math.abs(a)<1.9?{e:1.12,d:0,o:.02}:{e:1.42,d:0,o:.02},vol:1.05,j:.3,top:7},
  jopo:{n:26,w:.22,f:a=>Math.abs(a)<1?{e:.6,d:-.2-.16*Math.cos(a*1.5),o:.3}:Math.abs(a)<1.8?{e:1.35,d:0,o:.02}:{e:1.85,d:0,o:.03},vol:1.12,j:.18,top:6},
  largo:{n:34,w:.21,f:a=>Math.abs(a)<.62?{e:1.0-.18*a,d:0,o:.07}:Math.abs(a)<1.15?{e:1.55,d:.75,o:.05}:{e:1.75,d:1.5,o:.1},vol:1.1,j:.14,top:0},
  bob:{n:30,w:.2,f:a=>Math.abs(a)<.75?{e:1.02+.1*a,d:0,o:.08}:Math.abs(a)<1.2?{e:1.6,d:.35,o:.08}:{e:1.8,d:.5,o:.12},vol:1.12,j:.12,top:0},

@@ -1,6 +1,6 @@
 ---
 name: universo-milo
-description: "Personajes fijos (Milo, Sofi y Ramiro; Teo, Luna y Bruno), con su vestuario y sus voces, e historias guardadas del canal. Usar al crear una historia nueva, una parte 2 o cualquier video, portada o imagen con ellos."
+description: "Personajes fijos (Milo, Sofi y Ramiro; Teo, Luna y Bruno; Leo, para terror), con su vestuario y sus voces, e historias guardadas del canal. Usar al crear una historia nueva, una parte 2 o cualquier video, portada o imagen con ellos."
 ---
 
 # Universo Milo
@@ -9,7 +9,7 @@ description: "Personajes fijos (Milo, Sofi y Ramiro; Teo, Luna y Bruno), con su 
 **Salida:** `projects/<slug>/` con los mismos personajes de siempre
 
 ## Qué hay guardado
-- `personajes.md`: los dos elencos, con cara, colores, carácter, textos canónicos y vestuario. Leer siempre.
+- `personajes.md`: los dos elencos y Leo, con cara, colores, carácter, textos canónicos y vestuario. Leer siempre.
 - `laminas/`: cada personaje de frente, 3/4, perfil y espalda.
 - `voces/`: muestra de voz de cada uno.
 - `estructura.md`: el esquema de las historias. Leer para escribir una nueva.

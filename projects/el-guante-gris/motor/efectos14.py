@@ -1,0 +1,18 @@
+exec(open('fxterror.py').read())
+def corta(t):return [(clac(),t,1.1),(apagon(.45),t,.8)]
+def vuelve(t):return [(clac(),t,.9),(tubo(.4,1.3),t,1)]
+E=[(tubo(at('ma_bateria')-.1,.8),.05,.5)]
+for t in(.75,1.55,2.35):E+=corta(.12+t)+vuelve(.12+t+.2)+[(chirr(.3,420),.12+t,.9)]
+q=at('ma_abre','y');E+=[(nudillo(),q+.1+k*.3,.9) for k in range(7)]+[(agitado(1.8),q,.4)]
+q=at('ma_hermana','y',-.1);E+=[(viento(1.3),at('ma_hermana'),.4),(tela(),at('ma_hermana','mochila',-.1),.7),(steps(.6),q,.5),(rumble(.6),q,.5),(clac(),q+.55,1.5),(boom(1.2),q+.55,.8),(metal(),q+.57,.5)]
+q=at('ma_corte','luz',.18);v=at('ma_corte','segundo',.5)+.45;E+=corta(q)+vuelve(v)+[(chirr(1.1,360),q+.3,.8),(pasos(v-q,.19,.5),q+.25,.9)]
+q=at('ma_cerca','más',-.15);E+=[(susto(),q,.8),(latido(),V_('ma_cerca')+.05,1.1)]
+q=at('ma_otra','vez',.1);E+=corta(q)+[(chirr(.9,330),q+.2,1),(chirr(.7,480),q+.55,.8),(agitado(1.2),q,.5),(cuerda(1),q+.2,.5)]
+q=at('ma_mirando','mirando',.1);E+=vuelve(at('ma_mirando')+.15)+[(boom(1.2),at('ma_mirando')+.18,.8),(susto(),q,.8),(susurro(1),q,.6)]
+E+=[(latido(),at('ma_juego')+.8,.8),(chirr(.35,520),V_('ma_juego')+.05,.6)]
+q=at('ma_bateria');E+=corta(q)+[(clac(),q+.35,.5),(zumb(at('ma_manana')-q),q,.9),(notif(),at('ma_bateria','me',0),.6),(vibra(),at('ma_bateria','cuatro',-.1),.8)]
+c=at('ma_despacio');E+=[(pasos(d('ma_despacio'),.6,.8),c,.7),(agitado(d('ma_despacio')),c,.35),(chirr(.5,390),at('ma_despacio','sin'),.5),(cuerda(1.2),V_('ma_despacio')-.6,.4)]
+E+=[(bip((84,)),at('ma_cuenta',k,-.05),.6) for k in('tres','dos','uno')]+[(latido(),at('ma_cuenta',k,.1),1.1) for k in('tres','dos','uno')]+corta(V_('ma_cuenta')+.12)
+q=at('ma_mano','mano',-.1);E+=[(chirr(.8,300),at('ma_mano'),.7),(tela(),q,1),(susto(),V_('ma_mano')+.05,1),(boom(1.3),at('ma_mano')+d('ma_mano')-.2,1)]
+c=at('ma_manana');E+=[(rumble(1),c,.3),(pajaros(2),c,.2)]+[(pop(),at('ma_manana','y')+k*.2,.25) for k in range(9)]
+v=V_('ma_fin');E+=[(boom(1.2),at('ma_fin','más',-.05),.7),(latido(),v+.7,1),(latido(),v+1.05,1.1),(cuerda(1.3),v+.5,.5),(susto(),v+1.6,.9),(susurro(1.5),v+1.6,.8),(chirr(.5,420),v+2.3,1)]+corta(at('ma_fin')+d('ma_fin')-.5)+[(boom(1.3),at('ma_fin')+d('ma_fin')-.48,.9)]

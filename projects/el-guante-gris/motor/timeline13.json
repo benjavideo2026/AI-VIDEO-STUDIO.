@@ -1,0 +1,627 @@
+[
+{
+"id": "ca_abre",
+"who": "relator",
+"text": "Hay un hombre en la cámara uno. Y si llega a la cuatro... ahí estoy *yo*.",
+"t": 0.12,
+"voice": 4.591,
+"dur": 5.2,
+"mood": "miedo",
+"w": [
+[
+"Hay",
+0.12
+],
+[
+"un",
+0.3
+],
+[
+"hombre",
+0.46
+],
+[
+"en",
+0.74
+],
+[
+"la",
+0.9
+],
+[
+"cámara",
+0.98
+],
+[
+"uno.",
+1.28
+],
+[
+"Y",
+2.02
+],
+[
+"si",
+2.26
+],
+[
+"llega",
+2.42
+],
+[
+"a",
+2.68
+],
+[
+"la",
+2.84
+],
+[
+"cuatro...",
+2.9
+],
+[
+"ahí",
+3.82
+],
+[
+"estoy",
+3.96
+],
+[
+"*yo*.",
+4.22
+]
+]
+},
+{
+"id": "ca_pagan",
+"who": "relator",
+"text": "Me pagan por mirar cámaras, toda la noche. Nunca pasa *nada*.",
+"t": 5.32,
+"voice": 3.822,
+"dur": 4.2333,
+"mood": "miedo",
+"w": [
+[
+"Me",
+5.32
+],
+[
+"pagan",
+5.46
+],
+[
+"por",
+5.78
+],
+[
+"mirar",
+6.06
+],
+[
+"cámaras,",
+6.44
+],
+[
+"toda",
+7.08
+],
+[
+"la",
+7.32
+],
+[
+"noche.",
+7.54
+],
+[
+"Nunca",
+8.04
+],
+[
+"pasa",
+8.2
+],
+[
+"*nada*.",
+8.68
+]
+]
+},
+{
+"id": "ca_uno",
+"who": "relator",
+"text": "Cámara uno, la *calle*. Cámara dos, la *entrada*.",
+"t": 9.5533,
+"voice": 2.925,
+"dur": 3.3333,
+"mood": "miedo",
+"w": [
+[
+"Cámara",
+9.553
+],
+[
+"uno,",
+9.84
+],
+[
+"la",
+10.46
+],
+[
+"*calle*.",
+10.5
+],
+[
+"Cámara",
+11.16
+],
+[
+"dos,",
+11.42
+],
+[
+"la",
+11.9
+],
+[
+"*entrada*.",
+11.94
+]
+]
+},
+{
+"id": "ca_tres",
+"who": "relator",
+"text": "Cámara tres, el *pasillo*. Cámara cuatro, *yo*.",
+"t": 12.8867,
+"voice": 2.796,
+"dur": 3.4,
+"mood": "miedo",
+"w": [
+[
+"Cámara",
+12.887
+],
+[
+"tres,",
+13.16
+],
+[
+"el",
+13.76
+],
+[
+"*pasillo*.",
+13.82
+],
+[
+"Cámara",
+14.66
+],
+[
+"cuatro,",
+14.88
+],
+[
+"*yo*.",
+15.26
+]
+]
+},
+{
+"id": "ca_jefe",
+"who": "relator",
+"text": "Cuando lo vi, llamé a mi jefe. Se *rió*.",
+"t": 16.2867,
+"voice": 2.956,
+"dur": 3.5667,
+"mood": "miedo",
+"w": [
+[
+"Cuando",
+16.287
+],
+[
+"lo",
+16.46
+],
+[
+"vi,",
+16.68
+],
+[
+"llamé",
+17.38
+],
+[
+"a",
+17.82
+],
+[
+"mi",
+17.92
+],
+[
+"jefe.",
+18.06
+],
+[
+"Se",
+18.68
+],
+[
+"*rió*.",
+18.84
+]
+]
+},
+{
+"id": "ca_dos",
+"who": "relator",
+"text": "Parpadeé. Estaba en la *dos*.",
+"t": 19.8533,
+"voice": 2.034,
+"dur": 2.9333,
+"mood": "nada",
+"w": [
+[
+"Parpadeé.",
+19.853
+],
+[
+"Estaba",
+20.78
+],
+[
+"en",
+21.14
+],
+[
+"la",
+21.34
+],
+[
+"*dos*.",
+21.4
+]
+]
+},
+{
+"id": "ca_llave",
+"who": "relator",
+"text": "Corrí y cerré con *llave*.",
+"t": 22.7867,
+"voice": 1.727,
+"dur": 2.2333,
+"mood": "pelea",
+"w": [
+[
+"Corrí",
+22.787
+],
+[
+"y",
+23.18
+],
+[
+"cerré",
+23.42
+],
+[
+"con",
+23.76
+],
+[
+"*llave*.",
+24.0
+]
+]
+},
+{
+"id": "ca_puerta",
+"who": "relator",
+"text": "Ahora estaba en la tres. Del otro lado de mi *puerta*.",
+"t": 25.02,
+"voice": 3.373,
+"dur": 4.3667,
+"mood": "miedo",
+"w": [
+[
+"Ahora",
+25.02
+],
+[
+"estaba",
+25.32
+],
+[
+"en",
+25.7
+],
+[
+"la",
+25.92
+],
+[
+"tres.",
+26.02
+],
+[
+"Del",
+26.7
+],
+[
+"otro",
+26.84
+],
+[
+"lado",
+27.08
+],
+[
+"de",
+27.4
+],
+[
+"mi",
+27.6
+],
+[
+"*puerta*.",
+27.72
+]
+]
+},
+{
+"id": "ca_ninguna",
+"who": "relator",
+"text": "Y de golpe, no estaba en *ninguna*.",
+"t": 29.3867,
+"voice": 2.155,
+"dur": 3.1667,
+"mood": "nada",
+"w": [
+[
+"Y",
+29.387
+],
+[
+"de",
+29.46
+],
+[
+"golpe,",
+29.58
+],
+[
+"no",
+30.26
+],
+[
+"estaba",
+30.36
+],
+[
+"en",
+30.78
+],
+[
+"*ninguna*.",
+30.98
+]
+]
+},
+{
+"id": "ca_falta",
+"who": "relator",
+"text": "Me faltaba mirar una sola. La *cuatro*.",
+"t": 32.5533,
+"voice": 2.485,
+"dur": 3.7,
+"mood": "nada",
+"w": [
+[
+"Me",
+32.553
+],
+[
+"faltaba",
+32.68
+],
+[
+"mirar",
+33.06
+],
+[
+"una",
+33.42
+],
+[
+"sola.",
+33.68
+],
+[
+"La",
+34.34
+],
+[
+"*cuatro*.",
+34.5
+]
+]
+},
+{
+"id": "ca_atras",
+"who": "relator",
+"text": "Estaba *atrás mío*.",
+"t": 36.2533,
+"voice": 1.184,
+"dur": 2.8,
+"mood": "miedo",
+"w": [
+[
+"Estaba",
+36.253
+],
+[
+"*atrás",
+36.62
+],
+[
+"mío*.",
+36.96
+]
+]
+},
+{
+"id": "ca_vuelta",
+"who": "relator",
+"text": "Me di vuelta. No había *nadie*.",
+"t": 39.0533,
+"voice": 1.899,
+"dur": 2.8,
+"mood": "nada",
+"w": [
+[
+"Me",
+39.053
+],
+[
+"di",
+39.16
+],
+[
+"vuelta.",
+39.3
+],
+[
+"No",
+40.06
+],
+[
+"había",
+40.16
+],
+[
+"*nadie*.",
+40.36
+]
+]
+},
+{
+"id": "ca_senas",
+"who": "relator",
+"text": "Volví a la pantalla. Seguía ahí. Y me hacía *señas*.",
+"t": 41.8533,
+"voice": 3.814,
+"dur": 4.5,
+"mood": "miedo",
+"w": [
+[
+"Volví",
+41.853
+],
+[
+"a",
+42.28
+],
+[
+"la",
+42.4
+],
+[
+"pantalla.",
+42.46
+],
+[
+"Seguía",
+43.4
+],
+[
+"ahí.",
+43.82
+],
+[
+"Y",
+44.14
+],
+[
+"me",
+44.62
+],
+[
+"hacía",
+44.74
+],
+[
+"*señas*.",
+44.98
+]
+]
+},
+{
+"id": "ca_aviso",
+"who": "relator",
+"text": "No me quería asustar. Me estaba *avisando*.",
+"t": 46.3533,
+"voice": 2.557,
+"dur": 3.2667,
+"mood": "miedo",
+"w": [
+[
+"No",
+46.353
+],
+[
+"me",
+46.5
+],
+[
+"quería",
+46.64
+],
+[
+"asustar.",
+46.92
+],
+[
+"Me",
+47.7
+],
+[
+"estaba",
+47.8
+],
+[
+"*avisando*.",
+48.06
+]
+]
+},
+{
+"id": "ca_fin",
+"who": "relator",
+"text": "Señalaba el *techo*.",
+"t": 49.62,
+"voice": 1.194,
+"dur": 5.0,
+"mood": "nada",
+"w": [
+[
+"Señalaba",
+49.62
+],
+[
+"el",
+50.12
+],
+[
+"*techo*.",
+50.34
+]
+]
+}
+]

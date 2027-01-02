@@ -1,0 +1,5 @@
+// H=n node hoja.js salida ancho paso [desde hasta] : toda la historia en una hoja
+const {chromium}=require('playwright');const {execSync}=require('child_process');const fs=require('fs');
+(async()=>{const [out,W,st,a,b0]=process.argv.slice(2);const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('http://127.0.0.1:8125/web/index.html?h='+process.env.H+'&w='+W);await p.waitForFunction('window.ready',null,{timeout:110000});const D=await p.evaluate('TL.at(-1).t+TL.at(-1).dur');const d=out+'_d';fs.rmSync(d,{recursive:true,force:true});fs.mkdirSync(d);let n=0;
+for(let t=+(a||0);t<Math.min(D,+(b0||999));t+=+st){const j=await p.evaluate(u=>{try{return jpg(u)}catch(e){return 'E'+e.stack.slice(0,300)}},t);if(j[0]=='E')console.log(t,j);else fs.writeFileSync(`${d}/${String(n++).padStart(3,0)}.jpg`,Buffer.from(j,'base64'))}
+await b.close();execSync(`ffmpeg -v error -y -pattern_type glob -i "${d}/*.jpg" -vf tile=12x${Math.ceil(n/12)} -frames:v 1 ${out}`)})()

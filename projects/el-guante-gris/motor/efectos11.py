@@ -1,0 +1,15 @@
+exec(open('fxterror.py').read())
+T=lambda i:at(i)
+E=[(tubo(at('as_corri')-.1,.8),.1,.55),(zumb(at('as_corri')-.1),.1,.45),(ding2(),.12,.5),(clac(),at('as_gancho','dos',-.2),.8),(susto(),at('as_gancho','dos',-.15),.45)]
+c=T('as_aviso');E+=[(cuerda(1.6),at('as_aviso','si',-.1),.35),(latido(),at('as_aviso','no',-.1),.8)]
+c=T('as_piso');E+=[(viento(1.7),c,.6),(clac(),at('as_piso','dos',-.15),.6)]
+a=at('as_tres','se',-.1);v=V_('as_tres');E+=[(ding2(),a-.1,.8),(cajon(),a+.05,.9),(latido(),at('as_tres','nadie',.1),.8)]+[(clac(),v+.13+i*.166,.9) for i in range(5)]+[(susurro(.7),v+.2,.5)]
+c=T('as_cambio');E+=[(cajon(),c+.15,.8)]+[(pisada(),c+.15+i*.24,.28) for i in range(5)]+[(clac(),at('as_cambio','tres',-.15),.9),(boom(1.1),at('as_cambio','tres',-.1),.7),(latido(),V_('as_cambio')+.1,1)]
+c=T('as_siete');q=at('as_siete','nadie',-.1);E+=[(ding2(),c,.7),(cajon(),c+.15,.9),(boom(1),q+.45,.6),(metal(),q+.45,.25),(clac(),at('as_siete','cinco',-.15),.9),(boom(1.2),at('as_siete','cinco',-.2),.8)]
+c=T('as_frio');g=at('as_frio','capucha',-.25);E+=[(viento(d('as_frio')),c,.8),(ice(),at('as_frio','frío',-.1),.35),(agitado(2),c+.3,.35),(cuerda(g-at('as_frio','y')),at('as_frio','y'),.35),(tela(),g-.15,.5),(susurro(1),V_('as_frio')-.05,.7)]
+c=T('as_mama');E+=[(vibra(),c+.05,.8),(notif(),c+.55,.6),(notif(),at('as_mama','no',-.15),.9),(latido(),V_('as_mama'),1)]
+c=T('as_mire');E+=[(cuerda(d('as_mire')),c,.75),(latido(),c+.2,1),(latido(),c+.95,1.1),(latido(),c+1.6,1.2)]
+q=at('as_diez','lleno',-.15);E+=[(susto(),q,.9),(susurro(1.4),q+.1,.8),(clac(),at('as_diez','diez',-.15),1),(boom(1.3),at('as_diez','diez',-.1),.9),(susurro(1.3),V_('as_diez')+.1,.9)]
+c=T('as_corri');E+=[(ding2(),c,.8),(cajon(),c+.1,1),(steps(1.5),at('as_corri','y'),.7),(agitado(1.5),at('as_corri','y'),.4)]
+q=at('as_cero','cero',-.2);E+=[(zumb(d('as_cero')),T('as_cero'),.8),(clac(),q,1.1),(boom(1.3),q+.05,.9),(cuerda(1),q+.6,.4)]
+c=T('as_fin');q=at('as_fin','no',-.25);E+=[(cuerda(q-c),c,.4),(susto(),q-.5,.25)]+[(nudillo(),q+k,1.5*(.5 if k<1 else 1)) for k in(.75,1.05,1.35,2,2.25,2.5)]+[(susto(),V_('as_fin')+.1,.6),(susurro(2),q+1,.7),(apagon(.8),c+d('as_fin')-1.35,.9),(boom(1.4),c+d('as_fin')-1.3,.8)]
