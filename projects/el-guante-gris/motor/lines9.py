@@ -8,7 +8,7 @@ LINES=[
 ('so_soltaron','milo','Y una noche, todas las sombras se *soltaron*.',.6,'miedo'),
 ('so_quietos','milo','La gente se quedó *quieta*. Gris. Como *apagada*.',.45,'miedo'),
 ('so_solo','milo','El único que se podía mover... era *yo*.',.4,'misterio'),
-('so_sigo','milo','Así que corrí. Y las seguí hasta el *reloj*.',.4,'pelea'),
+('so_sigo','milo','Así que corrí. Y las seguí hasta el *reloj*.',.4,'miedo'),
 ('so_enorme','milo','Y ahí la vi. Una sombra *enorme*, que no las dejaba *irse*.',.6,'epico'),
 ('so_mia','milo','Era la *mía*.',.8,'rey'),
 ('so_perdon','gigante','Perdón, Milo. De noche, cuido a *todos*.',.5,'triste'),

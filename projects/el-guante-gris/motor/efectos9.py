@@ -6,10 +6,10 @@ E=[(pajaros(q-at('so_gancho')),at('so_gancho'),.35),(multitud(q-at('so_gancho'))
 (multitud(d('so_ramiro')),at('so_ramiro'),.18),(pop(),at('so_ramiro','vos',-.1),.4),(pajaros(1),b[0],.3),(trueno(),b[1]-.35,.5),(lluv(max(.5,b[2]-b[1]),.5,.1),b[1]-.35,.9),(grillos(1.6),b[2]-.3,.4),(puff(),at('so_busco','vela',-.2),.4),
 (toc(),at('so_cartel')+.1,1),(toc(),at('so_cartel')+.5,1),(toc(),at('so_cartel')+.9,1),(ding(),at('so_cartel','sombra',-.1),.3),
 (grillos(st-at('so_soltaron')),at('so_soltaron'),.4),(crack(),st+.1,.5),(susurro(fin('so_soltaron')-st),st,1),(boom(1.3),st+.1,.7),(rumble(1.5),st,.5),(viento(d('so_quietos')),at('so_quietos'),.5),(apagon(1.2),at('so_quietos','apagada',-.2),.6),(latido(),at('so_solo'),.9),(latido(),at('so_solo')+.9,.9),(w(.4),at('so_solo','yo',-.15),.5),
-(steps(d('so_sigo')),at('so_sigo'),.8),(susurro(d('so_sigo')),at('so_sigo'),.7),(campana(),at('so_sigo','reloj',-.1),.5),(rumble(d('so_enorme')-.1),at('so_enorme'),.9),(boom(1.4),en,1),(fantasma(1.6),en,.6),(pisada(),en+.1,.8),
+(steps(d('so_sigo')),at('so_sigo'),.35),(susurro(d('so_sigo')),at('so_sigo'),.25),(campana(),at('so_sigo')+O['so_sigo']['voice']-.05,.4),(rumble(d('so_enorme')-.1),at('so_enorme'),.9),(boom(1.4),en,1),(fantasma(1.6),en,.6),(pisada(),en+.1,.8),
 (rise(.6),mi-.6,.35),(boom(1),mi+.1,.5),(coro([57,60,64,69],1.5),mi,.4),(fantasma(1.4),at('so_perdon'),.35),(rumble(d('so_perdon')-.1),at('so_perdon'),.4),
 (toc(),at('so_mano','mano',-.1),.7),(rise(.9),lz-.9,.45),(boom(1),lz,.5),(brillo(),lz,1),(coro([60,64,67,72],2),lz,.45),
-(pajaros(d('so_vuelven')),at('so_vuelven'),.4),(multitud(1.4),at('so_vuelven')+1.1,.5),(pajaros(1.5),at('so_ramiro2'),.3),(pop(),at('so_ramiro2','dónde',-.1),.5),
+(pajaros(d('so_vuelven')),at('so_vuelven'),.4),(multitud(1),at('so_vuelven')+O['so_vuelven']['voice']-.1,.45),(pajaros(1.5),at('so_ramiro2'),.3),(pop(),at('so_ramiro2','dónde',-.1),.5),
 (w(1),at('so_final','abajo',.1),.9),(rumble(2),at('so_final','abajo',.1),.8),(susurro(2.2),at('so_final','abajo',.1),.6),(boom(1.4),at('so_final','abajo',1.5),.9),(coro([62,65,69,74],2.6),at('so_final','abajo',.9),.5)]
 E+=[(aletazo(),L[1]-.1+i*.3,.6) for i in range(4)]
-E+=[(pop(),at('so_vuelven')+1.05+i*.16,.5) for i in range(6)]+[(brillo(),at('so_vuelven')+1.05+i*.32,.4) for i in range(3)]
+E+=[(pop(),at('so_vuelven')+1.05+i*.16,.25) for i in range(6)]+[(brillo(),at('so_vuelven')+1.05+i*.32,.15) for i in range(3)]
