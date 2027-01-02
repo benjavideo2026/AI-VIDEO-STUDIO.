@@ -10,7 +10,7 @@ E+=[(boom(1.2),at('co_vueltas','estábamos',-.1),.7),(cuerda(1.6),at('co_vueltas
 q=at('co_timbre','timbre',-.05);E+=[(pito(),q,1.2),(pito(),q+.42,1),(latido(),at('co_timbre','paró'),1),(zumb(1.4),at('co_timbre','no'),.9)]
 E+=[(chirr(.9,300),at('co_chofer')+.1,.6),(zumb(d('co_chofer')),at('co_chofer'),1),(susto(),at('co_chofer','bajás',-.3),.55),(susurro(1),V_('co_chofer'),.7)]
 v=V_('co_digo');E+=[(latido(),at('co_digo')+.6,.7),(latido(),at('co_digo','donde',-.55),.8),(apagon(.8),v+.45,1),(boom(1.3),v+.45,.9)]
-E+=[(frena(1.2),f-.25,.5),(boom(.8),f+.75,.5),(aire(),at('co_freno','se',-.1),1.1)]
+E+=[(frena(1.2),f+.3,.35),(boom(.8),f+1,.4),(aire(),at('co_freno','se',-.1),1.1)]
 c=at('co_salto');E+=[(w(.5),c,.7),(pisada(),c+.45,.6),(motor(2.6,52,92),at('co_salto','y',-.1),.8),(trueno(),V_('co_salto')+.2,.5)]
 E+=[(steps(.9),at('co_salvo'),.5),(tubo(d('co_salvo'),1),at('co_salvo'),.8),(cuerda(1.3),at('co_salvo','hasta'),.45)]
 E+=[(boom(1.2),at('co_busca','se',-.05),.7),(susto(),at('co_busca','mía',-.1),.6),(latido(),V_('co_busca')+.2,1)]
