@@ -1,5 +1,18 @@
 {
-  "nombre": "no-le-abras",
-  "etapa": "00-brief",
-  "completadas": []
+  "nombre": "No le abras a nadie",
+  "etapa": "11-entrega",
+  "completadas": [
+    "00-brief",
+    "01-investigacion",
+    "02-historia",
+    "03-guion",
+    "04-storyboard",
+    "05-prompts",
+    "06-generacion",
+    "07-voz",
+    "08-sonido",
+    "09-edicion",
+    "10-qa"
+  ],
+  "nota": "Video terminado; falta opinión del usuario"
 }

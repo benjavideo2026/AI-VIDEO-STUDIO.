@@ -1,6 +1,7 @@
 # 11-entrega
 
-Responsable: editor. Skill: platform-delivery.
-
 | Plataforma | Archivo | Resolución | Verificación |
 |---|---|---|---|
+| TikTok / Reels / Shorts | `renders/no-le-abras.mp4` (no versionado) | 1080x1920 | Ver 10-qa.md |
+
+No se publicó en ningún lado.

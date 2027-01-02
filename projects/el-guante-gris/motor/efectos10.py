@@ -27,7 +27,7 @@ g0=at('na_gancho');ps=at('na_gancho','persecución',-.45);po=at('na_policia');W=
 E=[(viento(ps-g0+.3),g0,.35),(pisada(),g0+.3,.25),(pisada(),g0+.7,.25),(sirena(ps-g0+.4,1,.35),g0,.5),(sirena(po-ps+.3),ps-.1,.5),(auto(),ps+.42,.9),(auto(),ps+.85,.7),(chirrido(.5),ps+.3,.25),
 (sirena(P2-po,1.02),po,.34),(motor(P2-po,58,92),po,.55),(sirena(1,.86,.4),P2,.3),(zumb(d('na_policia')-(P2-po)),P2,1)]
 E+=[(apagon(.5),P2+.1+i*.25,.4) for i in range(5)]+[(susto(),P2+.95,.55)]
-m=at('na_mensaje');E+=[(vibra(),m+.05,.7),(vibra(),m+.6,.5),(notif(),at('na_mensaje','andá',-.1),.8),(notif(),at('na_mensaje','y',-.1),.8),(latido(),at('na_mensaje','nadie',-.1),.9),(viento(d('na_mensaje')),m,.45),(trueno(),at('na_mensaje','nadie',.1),.6)]
+m=at('na_mensaje');E+=[(vibra(),m+.05,.7),(vibra(),m+.6,.5),(notif(),at('na_mensaje','andá',-.1),.8),(notif(),at('na_mensaje','y',-.1),.8),(latido(),at('na_mensaje')+O['na_mensaje']['voice'],.9),(viento(d('na_mensaje')),m,.25),(trueno(),at('na_mensaje')+O['na_mensaje']['voice']+.1,.5)]
 c=at('na_corro');E+=[(lluv(d('na_corro')+.5,.5,.15),c,.5),(steps(d('na_corro')),c,.4),(agitado(d('na_corro')),c,.25),(apagon(.5),c+1.2,.35),(apagon(.5),c+2.4,.35),(apagon(.5),c+3.4,.35)]
 c=at('na_cierro');q=at('na_cierro','cerré',.15);E+=[(lluv(q-c,.45,.05),c,.5),(lluv(at('na_toc')+d('na_toc')-q,.14,.05),q,.8),(puerta(),q,1.3),(tela(),at('na_cierro','las',0),.9),(tela(),at('na_cierro','las',.35),.7),(cerrojo(),at('na_cierro','todo',-.15),1),(cerrojo(),at('na_cierro','todo',.08),1),(agitado(1.5),c+.6,.25)]
 v=V_('na_toc');E+=[(zumb(d('na_toc')),at('na_toc'),.6),(latido(),at('na_toc')+.3,.8)]+[(nudillo(),v+k,1.25) for k in(.2,.5,.8)]+[(cuerda(1),v+.9,.5)]
@@ -44,4 +44,4 @@ q=V_('na_disparo')+.12;E+=[(rise(.5),q-.5,.3),(tiro(),q,1.1),(bengala(2.4),q+.03
 c=at('na_todos');q=at('na_todos','mirándome',-.1);E+=[(zumb(at('na_final')-c),c,.9),(susurro(d('na_todos')),c,.5),(susto(),q,.9),(cuerda(1.3),q,.5)]
 c=at('na_mama');E+=[(vibra(),c+.05,.8),(notif(),at('na_mama','ya',-.1),.9),(notif(),at('na_mama','abrime',-.1),.9),(latido(),at('na_mama','abrime',.1),1)]
 v=V_('na_abajo');E+=[(cuerda(2.4),at('na_abajo'),.5),(boom(1),at('na_abajo','abajo',-.3),.6),(susto(),v+.45,.95),(susurro(1),v+.4,.7)]
-c=at('na_final','disparó',-.05);n=V_('na_final')+.55;E+=[(tiro(),c,.45),(bengala(1.6),c,.3),(coro([57,60,64,69],2.2),c+.2,.5),(vibra(),n-.05,.9),(notif(),n,1),(viento(d('na_final')),at('na_final'),.5)]+[(nudillo(),n+1.2+.15+k,1.4) for k in(0,.25,.5)]+[(susto(),n+1.85,.7)]
+c=at('na_final','disparó',-.05);n=V_('na_final')+.55;E+=[(tiro(),c,.2),(bengala(1.6),c,.1),(coro([57,60,64,69],2.2),n-.45,.45),(vibra(),n-.05,.9),(notif(),n,1),(viento(d('na_final')),at('na_final'),.2)]+[(nudillo(),n+1.2+.15+k,1.4) for k in(0,.25,.5)]+[(susto(),n+1.85,.7)]
